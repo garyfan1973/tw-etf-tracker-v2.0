@@ -1,5 +1,5 @@
 window.DATA = {
-  "generated_at": "2026-11-30T05:25:49+08:00",
+  "generated_at": "2026-11-30T06:22:08+08:00",
   "etfs": {
     "00981A": {
       "name": "主動統一台股增長",
@@ -151023,7 +151023,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T05:24:19+08:00",
+          "fetched_at": "2026-11-30T06:20:26+08:00",
           "count": 52,
           "self": {
             "open": 21.91,
@@ -153032,7 +153032,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:40+08:00",
+        "fetchedAt": "2026-11-30T06:21:59+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -323070,7 +323070,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T05:24:19+08:00",
+          "fetched_at": "2026-11-30T06:20:26+08:00",
           "count": 56,
           "self": {
             "open": 16.14,
@@ -325258,7 +325258,7 @@ window.DATA = {
           "中小型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:41+08:00",
+        "fetchedAt": "2026-11-30T06:22:00+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -408343,7 +408343,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-25",
-          "fetched_at": "2026-11-30T05:24:32+08:00",
+          "fetched_at": "2026-11-30T06:20:40+08:00",
           "count": 34,
           "self": {
             "open": 11.91,
@@ -409140,7 +409140,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:41+08:00",
+        "fetchedAt": "2026-11-30T06:22:01+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -532507,7 +532507,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T05:24:33+08:00",
+          "fetched_at": "2026-11-30T06:20:40+08:00",
           "count": 41,
           "self": {
             "open": 12.73,
@@ -534123,7 +534123,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:42+08:00",
+        "fetchedAt": "2026-11-30T06:22:02+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -683884,7 +683884,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T05:24:33+08:00",
+          "fetched_at": "2026-11-30T06:20:40+08:00",
           "count": 52,
           "self": {
             "open": 11.22,
@@ -685914,7 +685914,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:42+08:00",
+        "fetchedAt": "2026-11-30T06:22:02+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -843438,7 +843438,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T05:24:34+08:00",
+          "fetched_at": "2026-11-30T06:20:40+08:00",
           "count": 52,
           "self": {
             "open": 92.8,
@@ -845488,7 +845488,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:43+08:00",
+        "fetchedAt": "2026-11-30T06:22:03+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -1070097,7 +1070097,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T05:24:34+08:00",
+          "fetched_at": "2026-11-30T06:20:43+08:00",
           "count": 74,
           "self": {
             "open": 53.45,
@@ -1072991,7 +1072991,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:44+08:00",
+        "fetchedAt": "2026-11-30T06:22:03+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -1229736,7 +1229736,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T05:24:34+08:00",
+          "fetched_at": "2026-11-30T06:20:46+08:00",
           "count": 51,
           "self": {
             "open": 47.55,
@@ -1231804,7 +1231804,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:44+08:00",
+        "fetchedAt": "2026-11-30T06:22:04+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -1325017,7 +1325017,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T05:24:35+08:00",
+          "fetched_at": "2026-11-30T06:20:46+08:00",
           "count": 33,
           "self": {
             "open": 29.52,
@@ -1326366,11 +1326366,11 @@ window.DATA = {
         "fundSizeHundredMillion": 5936.38,
         "beneficiaryTenThousands": 182.2,
         "tags": [
-          "高股息",
-          "公司治理及ESG"
+          "公司治理及ESG",
+          "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:45+08:00",
+        "fetchedAt": "2026-11-30T06:22:04+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -1420726,7 +1420726,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T05:24:37+08:00",
+          "fetched_at": "2026-11-30T06:20:49+08:00",
           "count": 31,
           "self": {
             "open": 40.96,
@@ -1421965,7 +1421965,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:45+08:00",
+        "fetchedAt": "2026-11-30T06:22:05+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -1546892,7 +1546892,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T05:24:37+08:00",
+          "fetched_at": "2026-11-30T06:20:50+08:00",
           "count": 41,
           "self": {
             "open": 28.8,
@@ -1548554,7 +1548554,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:45+08:00",
+        "fetchedAt": "2026-11-30T06:22:05+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -1701796,7 +1701796,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T05:24:38+08:00",
+          "fetched_at": "2026-11-30T06:20:50+08:00",
           "count": 50,
           "self": {
             "open": 33.65,
@@ -1703783,7 +1703783,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:46+08:00",
+        "fetchedAt": "2026-11-30T06:22:06+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -1854021,7 +1854021,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T05:24:46+08:00",
+          "fetched_at": "2026-11-30T06:20:58+08:00",
           "count": 51,
           "self": {
             "open": 208.9,
@@ -1856061,7 +1856061,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:47+08:00",
+        "fetchedAt": "2026-11-30T06:22:07+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -1862479,7 +1862479,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T05:24:46+08:00",
+          "fetched_at": "2026-11-30T06:21:00+08:00",
           "count": 3,
           "self": {
             "open": 25.52,
@@ -1862589,7 +1862589,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:48+08:00",
+        "fetchedAt": "2026-11-30T06:22:08+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -1910569,7 +1910569,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-25",
-          "fetched_at": "2026-11-30T05:24:45+08:00",
+          "fetched_at": "2026-11-30T06:20:57+08:00",
           "count": 31,
           "self": {
             "open": 64.45,
@@ -1911210,11 +1911210,11 @@ window.DATA = {
         "fundSizeHundredMillion": 680.04,
         "beneficiaryTenThousands": 20.98,
         "tags": [
-          "大型權值",
-          "科技主題型"
+          "科技主題型",
+          "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T05:25:46+08:00",
+        "fetchedAt": "2026-11-30T06:22:06+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
