@@ -1,5 +1,5 @@
 window.DATA = {
-  "generated_at": "2026-11-30T23:32:29+08:00",
+  "generated_at": "2026-12-01T05:52:45+08:00",
   "etfs": {
     "00981A": {
       "name": "主動統一台股增長",
@@ -152999,7 +152999,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-30",
-          "fetched_at": "2026-11-30T23:30:37+08:00",
+          "fetched_at": "2026-12-01T05:20:49+08:00",
           "count": 52,
           "self": {
             "open": 22.43,
@@ -327177,7 +327177,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-30",
-          "fetched_at": "2026-11-30T23:30:37+08:00",
+          "fetched_at": "2026-12-01T05:20:49+08:00",
           "count": 56,
           "self": {
             "open": 16.45,
@@ -413241,7 +413241,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T23:30:55+08:00",
+          "fetched_at": "2026-12-01T05:21:24+08:00",
           "count": 34,
           "self": {
             "open": 12.08,
@@ -538980,7 +538980,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-30",
-          "fetched_at": "2026-11-30T23:30:55+08:00",
+          "fetched_at": "2026-12-01T05:21:24+08:00",
           "count": 39,
           "self": {
             "open": 12.99,
@@ -540512,19 +540512,14 @@ window.DATA = {
         "securityType": "主動式ETF",
         "issuer": "群益證券投資信託股份有限公司",
         "index": "無",
-        "fundSizeHundredMillion": 390.09,
+        "fundSizeHundredMillion": 420.1,
         "beneficiaryTenThousands": 20.63,
         "tags": [
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T23:32:17+08:00",
+        "fetchedAt": "2026-12-01T05:46:53+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-16",
-            "nav": 18.33,
-            "premiumPct": 0.49
-          },
           {
             "date": "2026-10-19",
             "nav": 17.53,
@@ -692260,7 +692255,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-30",
-          "fetched_at": "2026-11-30T23:30:55+08:00",
+          "fetched_at": "2026-12-01T05:21:24+08:00",
           "count": 53,
           "self": {
             "open": 11.49,
@@ -694323,19 +694318,14 @@ window.DATA = {
         "securityType": "主動式ETF",
         "issuer": "國泰證券投資信託股份有限公司",
         "index": "無",
-        "fundSizeHundredMillion": 287.18,
+        "fundSizeHundredMillion": 305.08,
         "beneficiaryTenThousands": 14.96,
         "tags": [
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T23:32:17+08:00",
+        "fetchedAt": "2026-12-01T05:46:54+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-16",
-            "nav": 14.93,
-            "premiumPct": 0.54
-          },
           {
             "date": "2026-10-19",
             "nav": 14.83,
@@ -853868,7 +853858,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-30",
-          "fetched_at": "2026-11-30T23:30:56+08:00",
+          "fetched_at": "2026-12-01T05:21:25+08:00",
           "count": 52,
           "self": {
             "open": 95.35,
@@ -855912,19 +855902,14 @@ window.DATA = {
         "securityType": "台股ETF",
         "issuer": "元大證券投資信託股份有限公司",
         "index": "富時臺灣證券交易所臺灣50指數",
-        "fundSizeHundredMillion": 24642.12,
+        "fundSizeHundredMillion": 25828.12,
         "beneficiaryTenThousands": 412.15,
         "tags": [
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T23:32:18+08:00",
+        "fetchedAt": "2026-12-01T05:46:54+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-16",
-            "nav": 108.62,
-            "premiumPct": 0.35
-          },
           {
             "date": "2026-10-19",
             "nav": 108.24,
@@ -1083400,7 +1083385,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-30",
-          "fetched_at": "2026-11-30T23:30:56+08:00",
+          "fetched_at": "2026-12-01T05:21:26+08:00",
           "count": 74,
           "self": {
             "open": 55.05,
@@ -1086288,13 +1086273,13 @@ window.DATA = {
         "securityType": "台股ETF",
         "issuer": "富邦證券投資信託股份有限公司",
         "index": "臺灣證券交易所臺灣資訊科技指數",
-        "fundSizeHundredMillion": 1457.56,
+        "fundSizeHundredMillion": 1533.96,
         "beneficiaryTenThousands": 47.24,
         "tags": [
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-11-30T23:32:19+08:00",
+        "fetchedAt": "2026-12-01T05:46:55+08:00",
         "navHistory": [
           {
             "date": "2026-10-16",
@@ -1245044,7 +1245029,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-30",
-          "fetched_at": "2026-11-30T23:30:56+08:00",
+          "fetched_at": "2026-12-01T05:21:26+08:00",
           "count": 51,
           "self": {
             "open": 48.2,
@@ -1341614,7 +1341599,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-30",
-          "fetched_at": "2026-11-30T23:30:56+08:00",
+          "fetched_at": "2026-12-01T05:21:28+08:00",
           "count": 33,
           "self": {
             "open": 29.92,
@@ -1438527,7 +1438512,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-30",
-          "fetched_at": "2026-11-30T23:30:57+08:00",
+          "fetched_at": "2026-12-01T05:21:28+08:00",
           "count": 31,
           "self": {
             "open": 42.12,
@@ -1566292,7 +1566277,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-30",
-          "fetched_at": "2026-11-30T23:30:57+08:00",
+          "fetched_at": "2026-12-01T05:21:28+08:00",
           "count": 41,
           "self": {
             "open": 29.24,
@@ -1723155,7 +1723140,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-30",
-          "fetched_at": "2026-11-30T23:30:57+08:00",
+          "fetched_at": "2026-12-01T05:21:28+08:00",
           "count": 56,
           "self": {
             "open": 34.67,
@@ -1877612,7 +1877597,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-30",
-          "fetched_at": "2026-11-30T23:31:04+08:00",
+          "fetched_at": "2026-12-01T05:21:36+08:00",
           "count": 51,
           "self": {
             "open": 214.5,
@@ -1886174,7 +1886159,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-30",
-          "fetched_at": "2026-11-30T23:31:04+08:00",
+          "fetched_at": "2026-12-01T05:21:36+08:00",
           "count": 4,
           "self": {
             "open": 26.89,
@@ -1934897,7 +1934882,7 @@ window.DATA = {
         },
         {
           "date": "2026-11-27",
-          "fetched_at": "2026-11-30T23:31:04+08:00",
+          "fetched_at": "2026-12-01T05:21:35+08:00",
           "count": 31,
           "self": {
             "open": 65.1,
