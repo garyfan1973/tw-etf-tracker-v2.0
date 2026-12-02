@@ -663,7 +663,7 @@ def parse_twse_institutional_amounts(payload, date):
 
 
 def update_twse_institutional_amounts(previous, trading_dates):
-    dates = sorted(set(trading_dates))[-7:]
+    dates = sorted(set(trading_dates))[-90:]
     old_rows = {row["date"]: row for row in (previous or {}).get("rows", []) if row.get("date") in dates}
     rows, failures = [], []
     for date in dates:

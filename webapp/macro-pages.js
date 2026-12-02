@@ -150,15 +150,26 @@
 
   function initMarketInstitutional(data) {
     const block=data.marketInstitutional||{},rows=(block.rows||[]).slice().sort((a,b)=>a.date.localeCompare(b.date));
-    const summary=$("marketInstitutionalSummary"),table=$("marketInstitutionalTable"),date=$("marketInstitutionalDate");
-    if(!rows.length){date.textContent="目前沒有上市大盤三大法人資料";summary.innerHTML="";table.innerHTML='<div class="chart-empty">證交所法人資料尚未取得</div>';return;}
+    const summary=$("marketInstitutionalSummary"),chart=$("marketInstitutionalChart"),table=$("marketInstitutionalTable"),date=$("marketInstitutionalDate");
+    if(!rows.length){date.textContent="目前沒有上市大盤三大法人資料";summary.innerHTML="";chart.innerHTML='<div class="chart-empty">證交所法人資料尚未取得</div>';table.innerHTML="";return;}
     const amount=value=>number(value/100000000,2),signed=value=>`${value>0?"+":""}${amount(value)}`,latest=rows.at(-1);
     const investors=[{key:"foreign",label:"外資（不含外資自營商）"},{key:"trust",label:"投信"},{key:"dealer",label:"自營商"}];
     date.textContent=`證交所三大法人買賣金額統計表・資料日 ${block.asOf||latest.date}`;
     summary.innerHTML=investors.map(item=>{const buy=latest[`${item.key}BuyTwd`],sell=latest[`${item.key}SellTwd`],net=latest[`${item.key}NetTwd`];return `<div class="market-margin-card"><span>${item.label}・買進／賣出</span><strong>${amount(buy)}／${amount(sell)} 億</strong><small>買賣超 <b class="${tone(net)}">${signed(net)} 億元</b></small></div>`;}).join("")+`<div class="market-margin-card"><span>三大法人合計買賣超</span><strong class="${tone(latest.totalNetTwd)}">${signed(latest.totalNetTwd)} 億元</strong><small>${latest.date}・買進 ${amount(latest.totalBuyTwd)} 億／賣出 ${amount(latest.totalSellTwd)} 億</small></div>`;
     const cols=[...investors.map(item=>[item.label,`${item.key}NetTwd`]),["三大法人合計","totalNetTwd"]];
-    table.innerHTML='<table><thead><tr><th>交易日</th>'+cols.map(([label])=>`<th>${esc(label)}淨額（億元）</th>`).join("")+'</tr></thead><tbody>'+rows.slice(-7).reverse().map(row=>`<tr><td>${esc(row.date)}</td>${cols.map(([,key])=>`<td class="${tone(row[key])}">${signed(row[key])}</td>`).join("")}</tr>`).join("")+'</tbody></table>';
+    table.innerHTML='<table><thead><tr><th>交易日</th>'+cols.map(([label])=>`<th>${esc(label)}淨額（億元）</th>`).join("")+'</tr></thead><tbody>'+rows.slice(-10).reverse().map(row=>`<tr><td>${esc(row.date)}</td>${cols.map(([,key])=>`<td class="${tone(row[key])}">${signed(row[key])}</td>`).join("")}</tr>`).join("")+'</tbody></table>';
+    const metrics={foreign:{key:"foreignNetTwd",label:"外資買賣超"},trust:{key:"trustNetTwd",label:"投信買賣超"},dealer:{key:"dealerNetTwd",label:"自營商買賣超"},total:{key:"totalNetTwd",label:"三大法人合計買賣超"}};
+    let metric="foreign",days=20,chartView=null;
+    function renderChart(){
+      document.querySelectorAll("[data-institutional-metric]").forEach(button=>button.classList.toggle("active",button.dataset.institutionalMetric===metric));
+      document.querySelectorAll("[data-institutional-days]").forEach(button=>button.classList.toggle("active",Number(button.dataset.institutionalDays)===days));
+      const selectedMetric=metrics[metric],shown=rows.slice(-days),series=shown.map(row=>({date:row.date,close:row[selectedMetric.key]/100000000})),view=chartView||{start:0,end:series.length};
+      interactiveLineChart(chart,series,view,`${selectedMetric.label}走勢`,{digits:2,ySuffix:" 億元",valueLabel:`${selectedMetric.label}（億元）`},next=>{chartView=next;renderChart();});
+    }
+    $("marketInstitutionalPanel").addEventListener("click",event=>{const metricButton=event.target.closest("[data-institutional-metric]"),daysButton=event.target.closest("[data-institutional-days]");if(metricButton){metric=metricButton.dataset.institutionalMetric;chartView=null;renderChart();}if(daysButton){days=Number(daysButton.dataset.institutionalDays);chartView=null;renderChart();}});
+    renderChart();
   }
+
 
   function initIndices(data) {
     const cards=$("indexCards"),chart=$("indexChart"),title=$("chartTitle"),meta=$("chartMeta"),latest=$("indexLatest"),move=$("indexMove"),volume=$("indexVolume"),weekRange=$("indexWeekRange"),asOf=$("quoteAsOf"),panel=$("indexChartPanel");
