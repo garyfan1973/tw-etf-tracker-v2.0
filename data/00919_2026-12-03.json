@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "fetched_at": "2026-12-03T21:31:19+08:00",
+  "fetched_at": "2026-12-03T23:30:58+08:00",
   "count": 41,
   "self": {
     "open": 28.53,
@@ -522,16 +522,16 @@
       "volume": 1426000.0,
       "quoteDate": "2026-12-03",
       "margin": {
-        "marginBuy": 74,
-        "marginSell": 34,
+        "marginBuy": 71,
+        "marginSell": 58,
         "marginCashRedemption": 0,
-        "marginPrevBalance": 1399,
-        "marginBalance": 1439,
+        "marginPrevBalance": 1439,
+        "marginBalance": 1452,
         "shortBuy": 0,
         "shortSell": 0,
-        "shortStockRedemption": 0,
+        "shortStockRedemption": 4,
         "shortPrevBalance": 11,
-        "shortBalance": 11,
+        "shortBalance": 7,
         "offsetting": 0,
         "date": "2026-12-03"
       }
@@ -1178,11 +1178,11 @@
       "volume": 379000.0,
       "quoteDate": "2026-12-03",
       "margin": {
-        "marginBuy": 21,
-        "marginSell": 8,
+        "marginBuy": 10,
+        "marginSell": 11,
         "marginCashRedemption": 0,
-        "marginPrevBalance": 521,
-        "marginBalance": 534,
+        "marginPrevBalance": 534,
+        "marginBalance": 533,
         "shortBuy": 0,
         "shortSell": 0,
         "shortStockRedemption": 0,
