@@ -1,5 +1,5 @@
 window.DATA = {
-  "generated_at": "2026-12-04T23:32:35+08:00",
+  "generated_at": "2026-12-05T05:21:55+08:00",
   "etfs": {
     "00981A": {
       "name": "主動統一台股增長",
@@ -160960,7 +160960,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-04",
-          "fetched_at": "2026-12-04T23:30:34+08:00",
+          "fetched_at": "2026-12-05T05:20:33+08:00",
           "count": 52,
           "self": {
             "open": 24.48,
@@ -162976,13 +162976,8 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:28+08:00",
+        "fetchedAt": "2026-12-05T05:21:49+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 28.62,
-            "premiumPct": 0.38
-          },
           {
             "date": "2026-10-21",
             "nav": 28.77,
@@ -163141,114 +163136,114 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 1038004,
-        "totalShares": 13050709000,
+        "date": "2026-12-04",
+        "totalHolders": 1026223,
+        "totalShares": 12428209000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 183525,
-            "shares": 59524134,
-            "peoplePct": 17.68,
-            "holdingPct": 0.46
+            "holders": 181366,
+            "shares": 58766558,
+            "peoplePct": 17.67,
+            "holdingPct": 0.47
           },
           {
             "label": "1-5張",
-            "holders": 511537,
-            "shares": 1209051658,
-            "peoplePct": 49.28,
-            "holdingPct": 9.26
+            "holders": 506731,
+            "shares": 1196305643,
+            "peoplePct": 49.38,
+            "holdingPct": 9.63
           },
           {
             "label": "5-10張",
-            "holders": 143555,
-            "shares": 1136255931,
-            "peoplePct": 13.83,
-            "holdingPct": 8.71
+            "holders": 141627,
+            "shares": 1120335939,
+            "peoplePct": 13.8,
+            "holdingPct": 9.01
           },
           {
             "label": "10-15張",
-            "holders": 58072,
-            "shares": 743577211,
-            "peoplePct": 5.59,
-            "holdingPct": 5.7
+            "holders": 57426,
+            "shares": 734799927,
+            "peoplePct": 5.6,
+            "holdingPct": 5.91
           },
           {
             "label": "15-20張",
-            "holders": 38996,
-            "shares": 716809188,
-            "peoplePct": 3.76,
-            "holdingPct": 5.49
+            "holders": 38479,
+            "shares": 706976257,
+            "peoplePct": 3.75,
+            "holdingPct": 5.69
           },
           {
             "label": "20-30張",
-            "holders": 37732,
-            "shares": 964556259,
-            "peoplePct": 3.64,
-            "holdingPct": 7.39
+            "holders": 37272,
+            "shares": 952723007,
+            "peoplePct": 3.63,
+            "holdingPct": 7.67
           },
           {
             "label": "30-40張",
-            "holders": 19199,
-            "shares": 685479966,
-            "peoplePct": 1.85,
-            "holdingPct": 5.25
+            "holders": 18877,
+            "shares": 673888569,
+            "peoplePct": 1.84,
+            "holdingPct": 5.42
           },
           {
             "label": "40-50張",
-            "holders": 12303,
-            "shares": 572430927,
-            "peoplePct": 1.19,
-            "holdingPct": 4.39
+            "holders": 12065,
+            "shares": 560890466,
+            "peoplePct": 1.18,
+            "holdingPct": 4.51
           },
           {
             "label": "50-100張",
-            "holders": 20965,
-            "shares": 1504409815,
-            "peoplePct": 2.02,
-            "holdingPct": 11.53
+            "holders": 20596,
+            "shares": 1476877081,
+            "peoplePct": 2.01,
+            "holdingPct": 11.88
           },
           {
             "label": "100-200張",
-            "holders": 8106,
-            "shares": 1133517815,
-            "peoplePct": 0.78,
-            "holdingPct": 8.69
+            "holders": 7893,
+            "shares": 1102717026,
+            "peoplePct": 0.77,
+            "holdingPct": 8.87
           },
           {
             "label": "200-400張",
-            "holders": 2669,
-            "shares": 736675419,
-            "peoplePct": 0.26,
-            "holdingPct": 5.64
+            "holders": 2598,
+            "shares": 714533347,
+            "peoplePct": 0.25,
+            "holdingPct": 5.75
           },
           {
             "label": "400-600張",
-            "holders": 654,
-            "shares": 322102139,
+            "holders": 636,
+            "shares": 313955794,
             "peoplePct": 0.06,
-            "holdingPct": 2.47
+            "holdingPct": 2.53
           },
           {
             "label": "600-800張",
-            "holders": 205,
-            "shares": 145194121,
+            "holders": 197,
+            "shares": 139545107,
             "peoplePct": 0.02,
-            "holdingPct": 1.11
+            "holdingPct": 1.12
           },
           {
             "label": "800-1千張",
-            "holders": 157,
-            "shares": 144762740,
+            "holders": 154,
+            "shares": 141933899,
             "peoplePct": 0.02,
-            "holdingPct": 1.11
+            "holdingPct": 1.14
           },
           {
             "label": "1千張以上",
-            "holders": 329,
-            "shares": 2976370677,
+            "holders": 306,
+            "shares": 2533994380,
             "peoplePct": 0.03,
-            "holdingPct": 22.81
+            "holdingPct": 20.39
           }
         ],
         "source": "TDCC 集保戶股權分散表"
@@ -343694,7 +343689,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-04",
-          "fetched_at": "2026-12-04T23:30:34+08:00",
+          "fetched_at": "2026-12-05T05:20:33+08:00",
           "count": 56,
           "self": {
             "open": 18.14,
@@ -345878,17 +345873,12 @@ window.DATA = {
         "fundSizeHundredMillion": 426.51,
         "beneficiaryTenThousands": 18.29,
         "tags": [
-          "中小型權值",
-          "大型權值"
+          "大型權值",
+          "中小型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:28+08:00",
+        "fetchedAt": "2026-12-05T05:21:50+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 21.57,
-            "premiumPct": 0.09
-          },
           {
             "date": "2026-10-21",
             "nav": 22.04,
@@ -346047,114 +346037,114 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 182923,
-        "totalShares": 2441936000,
+        "date": "2026-12-04",
+        "totalHolders": 181922,
+        "totalShares": 2464436000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 16843,
-            "shares": 5675191,
+            "holders": 16763,
+            "shares": 5619078,
             "peoplePct": 9.21,
             "holdingPct": 0.23
           },
           {
             "label": "1-5張",
-            "holders": 87938,
-            "shares": 219709289,
-            "peoplePct": 48.07,
-            "holdingPct": 9.0
+            "holders": 87545,
+            "shares": 218683931,
+            "peoplePct": 48.12,
+            "holdingPct": 8.87
           },
           {
             "label": "5-10張",
-            "holders": 31020,
-            "shares": 254825684,
-            "peoplePct": 16.96,
-            "holdingPct": 10.44
+            "holders": 30821,
+            "shares": 253277298,
+            "peoplePct": 16.94,
+            "holdingPct": 10.28
           },
           {
             "label": "10-15張",
-            "holders": 12685,
-            "shares": 164352232,
+            "holders": 12602,
+            "shares": 163284803,
             "peoplePct": 6.93,
-            "holdingPct": 6.73
+            "holdingPct": 6.63
           },
           {
             "label": "15-20張",
-            "holders": 9957,
-            "shares": 186140541,
-            "peoplePct": 5.44,
-            "holdingPct": 7.62
+            "holders": 9861,
+            "shares": 184339338,
+            "peoplePct": 5.42,
+            "holdingPct": 7.48
           },
           {
             "label": "20-30張",
-            "holders": 9336,
-            "shares": 242377992,
-            "peoplePct": 5.1,
-            "holdingPct": 9.93
+            "holders": 9290,
+            "shares": 241076287,
+            "peoplePct": 5.11,
+            "holdingPct": 9.78
           },
           {
             "label": "30-40張",
-            "holders": 4439,
-            "shares": 160182518,
-            "peoplePct": 2.43,
-            "holdingPct": 6.56
+            "holders": 4397,
+            "shares": 158599550,
+            "peoplePct": 2.42,
+            "holdingPct": 6.44
           },
           {
             "label": "40-50張",
-            "holders": 3326,
-            "shares": 156861261,
+            "holders": 3305,
+            "shares": 156024678,
             "peoplePct": 1.82,
-            "holdingPct": 6.42
+            "holdingPct": 6.33
           },
           {
             "label": "50-100張",
-            "holders": 5127,
-            "shares": 374688739,
+            "holders": 5095,
+            "shares": 372551229,
             "peoplePct": 2.8,
-            "holdingPct": 15.34
+            "holdingPct": 15.12
           },
           {
             "label": "100-200張",
-            "holders": 1648,
-            "shares": 229123751,
+            "holders": 1637,
+            "shares": 227548871,
             "peoplePct": 0.9,
-            "holdingPct": 9.38
+            "holdingPct": 9.23
           },
           {
             "label": "200-400張",
-            "holders": 421,
-            "shares": 115470958,
+            "holders": 416,
+            "shares": 113596629,
             "peoplePct": 0.23,
-            "holdingPct": 4.73
+            "holdingPct": 4.61
           },
           {
             "label": "400-600張",
-            "holders": 92,
-            "shares": 45052788,
+            "holders": 98,
+            "shares": 48027766,
             "peoplePct": 0.05,
-            "holdingPct": 1.84
+            "holdingPct": 1.95
           },
           {
             "label": "600-800張",
-            "holders": 30,
-            "shares": 21516000,
-            "peoplePct": 0.02,
-            "holdingPct": 0.88
+            "holders": 27,
+            "shares": 19257000,
+            "peoplePct": 0.01,
+            "holdingPct": 0.78
           },
           {
             "label": "800-1千張",
-            "holders": 16,
-            "shares": 14578025,
+            "holders": 21,
+            "shares": 19230025,
             "peoplePct": 0.01,
-            "holdingPct": 0.6
+            "holdingPct": 0.78
           },
           {
             "label": "1千張以上",
-            "holders": 45,
-            "shares": 251381031,
+            "holders": 44,
+            "shares": 283321517,
             "peoplePct": 0.02,
-            "holdingPct": 10.29
+            "holdingPct": 11.5
           }
         ],
         "source": "TDCC 集保戶股權分散表"
@@ -433140,7 +433130,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-03",
-          "fetched_at": "2026-12-04T23:30:48+08:00",
+          "fetched_at": "2026-12-05T05:20:47+08:00",
           "count": 39,
           "self": {
             "open": 12.83,
@@ -433191,7 +433181,7 @@ window.DATA = {
               "change": 0.08,
               "changePct": 0.03,
               "amplitude": 1.16,
-              "volume": 27683700,
+              "volume": 27739300,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433210,7 +433200,7 @@ window.DATA = {
               "change": -18.79,
               "changePct": -2.91,
               "amplitude": 1.85,
-              "volume": 10486500,
+              "volume": 10509200,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433268,7 +433258,7 @@ window.DATA = {
               "change": -3.69,
               "changePct": -1.41,
               "amplitude": 2.2,
-              "volume": 34695800,
+              "volume": 34739100,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433287,7 +433277,7 @@ window.DATA = {
               "change": -15.14,
               "changePct": -5.07,
               "amplitude": 9.18,
-              "volume": 16948300,
+              "volume": 16977000,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433306,7 +433296,7 @@ window.DATA = {
               "change": 32.37,
               "changePct": 13.53,
               "amplitude": 7.82,
-              "volume": 23004000,
+              "volume": 23052300,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433325,7 +433315,7 @@ window.DATA = {
               "change": 57.33,
               "changePct": 14.17,
               "amplitude": 7.26,
-              "volume": 20013300,
+              "volume": 20055900,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433344,7 +433334,7 @@ window.DATA = {
               "change": 43.67,
               "changePct": 13.23,
               "amplitude": 7.85,
-              "volume": 9911100,
+              "volume": 9933300,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433363,7 +433353,7 @@ window.DATA = {
               "change": -2.07,
               "changePct": -1.13,
               "amplitude": 2.15,
-              "volume": 15373000,
+              "volume": 15447400,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433382,7 +433372,7 @@ window.DATA = {
               "change": 1.39,
               "changePct": 0.62,
               "amplitude": 4.4,
-              "volume": 12956800,
+              "volume": 13031700,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433401,7 +433391,7 @@ window.DATA = {
               "change": 3.72,
               "changePct": 1.09,
               "amplitude": 2.31,
-              "volume": 16518900,
+              "volume": 16564700,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433535,7 +433525,7 @@ window.DATA = {
               "change": 9.26,
               "changePct": 8.28,
               "amplitude": 6.89,
-              "volume": 177462600,
+              "volume": 178704600,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433554,7 +433544,7 @@ window.DATA = {
               "change": 32.68,
               "changePct": 7.14,
               "amplitude": 6.13,
-              "volume": 28118500,
+              "volume": 28221400,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433669,7 +433659,7 @@ window.DATA = {
               "change": 9.4,
               "changePct": 3.61,
               "amplitude": 6.34,
-              "volume": 6076500,
+              "volume": 6095200,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433688,7 +433678,7 @@ window.DATA = {
               "change": -9.43,
               "changePct": -1.98,
               "amplitude": 1.01,
-              "volume": 20373000,
+              "volume": 20402300,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433802,7 +433792,7 @@ window.DATA = {
               "change": 9.96,
               "changePct": 4.8,
               "amplitude": 7.69,
-              "volume": 4476200,
+              "volume": 4487700,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433821,7 +433811,7 @@ window.DATA = {
               "change": 41.59,
               "changePct": 5.78,
               "amplitude": 5.39,
-              "volume": 34572600,
+              "volume": 34951600,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433957,7 +433947,7 @@ window.DATA = {
               "change": 19.03,
               "changePct": 5.33,
               "amplitude": 6.3,
-              "volume": 7324300,
+              "volume": 7371100,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433976,7 +433966,7 @@ window.DATA = {
               "change": 4.31,
               "changePct": 0.75,
               "amplitude": 6.74,
-              "volume": 4260900,
+              "volume": 4274300,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -433995,7 +433985,7 @@ window.DATA = {
               "change": 7.53,
               "changePct": 4.89,
               "amplitude": 6.66,
-              "volume": 35934900,
+              "volume": 36056900,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -434072,13 +434062,8 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:28+08:00",
+        "fetchedAt": "2026-12-05T05:21:50+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 14.76,
-            "premiumPct": -0.34
-          },
           {
             "date": "2026-10-21",
             "nav": 15.05,
@@ -434232,114 +434217,114 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 112354,
-        "totalShares": 2196022000,
+        "date": "2026-12-04",
+        "totalHolders": 111412,
+        "totalShares": 2174022000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 10728,
-            "shares": 3688442,
-            "peoplePct": 9.55,
+            "holders": 10603,
+            "shares": 3641008,
+            "peoplePct": 9.52,
             "holdingPct": 0.17
           },
           {
             "label": "1-5張",
-            "holders": 55091,
-            "shares": 138047164,
-            "peoplePct": 49.03,
-            "holdingPct": 6.29
+            "holders": 54695,
+            "shares": 137080429,
+            "peoplePct": 49.09,
+            "holdingPct": 6.31
           },
           {
             "label": "5-10張",
-            "holders": 18675,
-            "shares": 155231052,
-            "peoplePct": 16.62,
+            "holders": 18502,
+            "shares": 153770848,
+            "peoplePct": 16.61,
             "holdingPct": 7.07
           },
           {
             "label": "10-15張",
-            "holders": 6664,
-            "shares": 86567681,
-            "peoplePct": 5.93,
+            "holders": 6586,
+            "shares": 85586491,
+            "peoplePct": 5.91,
             "holdingPct": 3.94
           },
           {
             "label": "15-20張",
-            "holders": 5667,
-            "shares": 106921602,
+            "holders": 5615,
+            "shares": 105915612,
             "peoplePct": 5.04,
             "holdingPct": 4.87
           },
           {
             "label": "20-30張",
-            "holders": 4963,
-            "shares": 131014640,
-            "peoplePct": 4.42,
-            "holdingPct": 5.97
+            "holders": 4942,
+            "shares": 130441880,
+            "peoplePct": 4.44,
+            "holdingPct": 6.0
           },
           {
             "label": "30-40張",
-            "holders": 2288,
-            "shares": 83358595,
+            "holders": 2269,
+            "shares": 82639050,
             "peoplePct": 2.04,
             "holdingPct": 3.8
           },
           {
             "label": "40-50張",
-            "holders": 2381,
-            "shares": 114263846,
+            "holders": 2364,
+            "shares": 113462636,
             "peoplePct": 2.12,
-            "holdingPct": 5.2
+            "holdingPct": 5.22
           },
           {
             "label": "50-100張",
-            "holders": 3561,
-            "shares": 277788321,
+            "holders": 3528,
+            "shares": 275272086,
             "peoplePct": 3.17,
-            "holdingPct": 12.65
+            "holdingPct": 12.66
           },
           {
             "label": "100-200張",
-            "holders": 1468,
-            "shares": 218496164,
-            "peoplePct": 1.31,
-            "holdingPct": 9.95
+            "holders": 1444,
+            "shares": 215070922,
+            "peoplePct": 1.3,
+            "holdingPct": 9.89
           },
           {
             "label": "200-400張",
-            "holders": 516,
-            "shares": 148300822,
+            "holders": 513,
+            "shares": 147123611,
             "peoplePct": 0.46,
-            "holdingPct": 6.75
+            "holdingPct": 6.77
           },
           {
             "label": "400-600張",
-            "holders": 163,
-            "shares": 81399665,
+            "holders": 167,
+            "shares": 83709665,
             "peoplePct": 0.15,
-            "holdingPct": 3.71
+            "holdingPct": 3.85
           },
           {
             "label": "600-800張",
-            "holders": 42,
-            "shares": 29209200,
+            "holders": 39,
+            "shares": 26950200,
             "peoplePct": 0.04,
-            "holdingPct": 1.33
+            "holdingPct": 1.24
           },
           {
             "label": "800-1千張",
-            "holders": 60,
-            "shares": 57569541,
+            "holders": 61,
+            "shares": 58428556,
             "peoplePct": 0.05,
-            "holdingPct": 2.62
+            "holdingPct": 2.69
           },
           {
             "label": "1千張以上",
-            "holders": 87,
-            "shares": 564165265,
+            "holders": 84,
+            "shares": 554929006,
             "peoplePct": 0.08,
-            "holdingPct": 25.69
+            "holdingPct": 25.53
           }
         ],
         "source": "TDCC 集保戶股權分散表"
@@ -565773,7 +565758,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-04",
-          "fetched_at": "2026-12-04T23:30:48+08:00",
+          "fetched_at": "2026-12-05T05:20:47+08:00",
           "count": 45,
           "self": {
             "open": 14.37,
@@ -567538,13 +567523,8 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:29+08:00",
+        "fetchedAt": "2026-12-05T05:21:50+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 17.19,
-            "premiumPct": 0.23
-          },
           {
             "date": "2026-10-21",
             "nav": 17.42,
@@ -567703,114 +567683,114 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 206334,
-        "totalShares": 3143455000,
+        "date": "2026-12-04",
+        "totalHolders": 205967,
+        "totalShares": 3214455000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 16096,
-            "shares": 5468150,
-            "peoplePct": 7.8,
+            "holders": 15935,
+            "shares": 5404787,
+            "peoplePct": 7.74,
             "holdingPct": 0.17
           },
           {
             "label": "1-5張",
-            "holders": 98109,
-            "shares": 248029532,
-            "peoplePct": 47.55,
-            "holdingPct": 7.89
+            "holders": 97871,
+            "shares": 247591710,
+            "peoplePct": 47.52,
+            "holdingPct": 7.7
           },
           {
             "label": "5-10張",
-            "holders": 35941,
-            "shares": 300334583,
-            "peoplePct": 17.42,
-            "holdingPct": 9.55
+            "holders": 35903,
+            "shares": 300008960,
+            "peoplePct": 17.43,
+            "holdingPct": 9.33
           },
           {
             "label": "10-15張",
-            "holders": 14217,
-            "shares": 185217707,
-            "peoplePct": 6.89,
-            "holdingPct": 5.89
+            "holders": 14264,
+            "shares": 185887530,
+            "peoplePct": 6.93,
+            "holdingPct": 5.78
           },
           {
             "label": "15-20張",
-            "holders": 11754,
-            "shares": 221361839,
+            "holders": 11737,
+            "shares": 221218282,
             "peoplePct": 5.7,
-            "holdingPct": 7.04
+            "holdingPct": 6.88
           },
           {
             "label": "20-30張",
-            "holders": 11118,
-            "shares": 291305387,
-            "peoplePct": 5.39,
-            "holdingPct": 9.27
+            "holders": 11117,
+            "shares": 291504713,
+            "peoplePct": 5.4,
+            "holdingPct": 9.07
           },
           {
             "label": "30-40張",
-            "holders": 5173,
-            "shares": 187652092,
-            "peoplePct": 2.51,
-            "holdingPct": 5.97
+            "holders": 5202,
+            "shares": 188625500,
+            "peoplePct": 2.53,
+            "holdingPct": 5.87
           },
           {
             "label": "40-50張",
-            "holders": 4152,
-            "shares": 197254319,
-            "peoplePct": 2.01,
-            "holdingPct": 6.28
+            "holders": 4161,
+            "shares": 197845269,
+            "peoplePct": 2.02,
+            "holdingPct": 6.15
           },
           {
             "label": "50-100張",
-            "holders": 6406,
-            "shares": 476430610,
-            "peoplePct": 3.1,
-            "holdingPct": 15.16
+            "holders": 6417,
+            "shares": 477472295,
+            "peoplePct": 3.12,
+            "holdingPct": 14.85
           },
           {
             "label": "100-200張",
-            "holders": 2290,
-            "shares": 325936612,
+            "holders": 2281,
+            "shares": 324575805,
             "peoplePct": 1.11,
-            "holdingPct": 10.37
+            "holdingPct": 10.1
           },
           {
             "label": "200-400張",
-            "holders": 739,
-            "shares": 204914339,
+            "holders": 740,
+            "shares": 205364143,
             "peoplePct": 0.36,
-            "holdingPct": 6.52
+            "holdingPct": 6.39
           },
           {
             "label": "400-600張",
-            "holders": 170,
-            "shares": 84642208,
+            "holders": 174,
+            "shares": 86926528,
             "peoplePct": 0.08,
-            "holdingPct": 2.69
+            "holdingPct": 2.7
           },
           {
             "label": "600-800張",
             "holders": 45,
-            "shares": 32081004,
+            "shares": 32103004,
             "peoplePct": 0.02,
-            "holdingPct": 1.02
+            "holdingPct": 1.0
           },
           {
             "label": "800-1千張",
-            "holders": 39,
-            "shares": 36678995,
+            "holders": 35,
+            "shares": 33289995,
             "peoplePct": 0.02,
-            "holdingPct": 1.17
+            "holdingPct": 1.04
           },
           {
             "label": "1千張以上",
             "holders": 85,
-            "shares": 346147623,
+            "shares": 416661479,
             "peoplePct": 0.04,
-            "holdingPct": 11.01
+            "holdingPct": 12.96
           }
         ],
         "source": "TDCC 集保戶股權分散表"
@@ -727467,7 +727447,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-04",
-          "fetched_at": "2026-12-04T23:30:49+08:00",
+          "fetched_at": "2026-12-05T05:20:48+08:00",
           "count": 54,
           "self": {
             "open": 12.49,
@@ -729575,13 +729555,8 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:29+08:00",
+        "fetchedAt": "2026-12-05T05:21:51+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 14.56,
-            "premiumPct": 0.34
-          },
           {
             "date": "2026-10-21",
             "nav": 14.8,
@@ -729740,114 +729715,114 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 149570,
-        "totalShares": 2600140000,
+        "date": "2026-12-04",
+        "totalHolders": 147328,
+        "totalShares": 2545640000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 14920,
-            "shares": 4446552,
-            "peoplePct": 9.98,
+            "holders": 14751,
+            "shares": 4421001,
+            "peoplePct": 10.01,
             "holdingPct": 0.17
           },
           {
             "label": "1-5張",
-            "holders": 70031,
-            "shares": 173076274,
-            "peoplePct": 46.82,
-            "holdingPct": 6.66
+            "holders": 69247,
+            "shares": 171044777,
+            "peoplePct": 47.0,
+            "holdingPct": 6.72
           },
           {
             "label": "5-10張",
-            "holders": 24074,
-            "shares": 203703016,
-            "peoplePct": 16.1,
-            "holdingPct": 7.83
+            "holders": 23657,
+            "shares": 200224065,
+            "peoplePct": 16.06,
+            "holdingPct": 7.87
           },
           {
             "label": "10-15張",
-            "holders": 8991,
-            "shares": 116761509,
-            "peoplePct": 6.01,
-            "holdingPct": 4.49
+            "holders": 8869,
+            "shares": 115104785,
+            "peoplePct": 6.02,
+            "holdingPct": 4.52
           },
           {
             "label": "15-20張",
-            "holders": 8205,
-            "shares": 155411109,
-            "peoplePct": 5.49,
+            "holders": 8030,
+            "shares": 152114460,
+            "peoplePct": 5.45,
             "holdingPct": 5.98
           },
           {
             "label": "20-30張",
-            "holders": 7492,
-            "shares": 197440369,
-            "peoplePct": 5.01,
+            "holders": 7330,
+            "shares": 193267325,
+            "peoplePct": 4.98,
             "holdingPct": 7.59
           },
           {
             "label": "30-40張",
-            "holders": 3692,
-            "shares": 134294594,
-            "peoplePct": 2.47,
-            "holdingPct": 5.16
+            "holders": 3587,
+            "shares": 130391662,
+            "peoplePct": 2.43,
+            "holdingPct": 5.12
           },
           {
             "label": "40-50張",
-            "holders": 3218,
-            "shares": 153504347,
+            "holders": 3172,
+            "shares": 151290680,
             "peoplePct": 2.15,
-            "holdingPct": 5.9
+            "holdingPct": 5.94
           },
           {
             "label": "50-100張",
-            "holders": 5541,
-            "shares": 413893727,
-            "peoplePct": 3.7,
-            "holdingPct": 15.92
+            "holders": 5402,
+            "shares": 402815812,
+            "peoplePct": 3.67,
+            "holdingPct": 15.82
           },
           {
             "label": "100-200張",
-            "holders": 2337,
-            "shares": 331410580,
-            "peoplePct": 1.56,
-            "holdingPct": 12.75
+            "holders": 2260,
+            "shares": 321229721,
+            "peoplePct": 1.53,
+            "holdingPct": 12.62
           },
           {
             "label": "200-400張",
-            "holders": 742,
-            "shares": 206530009,
-            "peoplePct": 0.5,
-            "holdingPct": 7.94
+            "holders": 711,
+            "shares": 197687516,
+            "peoplePct": 0.48,
+            "holdingPct": 7.77
           },
           {
             "label": "400-600張",
-            "holders": 166,
-            "shares": 81751045,
+            "holders": 164,
+            "shares": 80511656,
             "peoplePct": 0.11,
-            "holdingPct": 3.14
+            "holdingPct": 3.16
           },
           {
             "label": "600-800張",
-            "holders": 55,
-            "shares": 37801723,
-            "peoplePct": 0.04,
-            "holdingPct": 1.45
+            "holders": 51,
+            "shares": 35473634,
+            "peoplePct": 0.03,
+            "holdingPct": 1.39
           },
           {
             "label": "800-1千張",
-            "holders": 34,
-            "shares": 31379324,
+            "holders": 28,
+            "shares": 25960324,
             "peoplePct": 0.02,
-            "holdingPct": 1.21
+            "holdingPct": 1.02
           },
           {
             "label": "1千張以上",
-            "holders": 72,
-            "shares": 358735822,
+            "holders": 69,
+            "shares": 364102582,
             "peoplePct": 0.05,
-            "holdingPct": 13.8
+            "holdingPct": 14.3
           }
         ],
         "source": "TDCC 集保戶股權分散表"
@@ -897164,7 +897139,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-04",
-          "fetched_at": "2026-12-04T23:30:49+08:00",
+          "fetched_at": "2026-12-05T05:20:48+08:00",
           "count": 52,
           "self": {
             "open": 99.75,
@@ -899214,13 +899189,8 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:30+08:00",
+        "fetchedAt": "2026-12-05T05:21:51+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 107.11,
-            "premiumPct": 0.13
-          },
           {
             "date": "2026-10-21",
             "nav": 108.27,
@@ -899379,114 +899349,114 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 4121503,
-        "totalShares": 26488500000,
+        "date": "2026-12-04",
+        "totalHolders": 4093111,
+        "totalShares": 26556500000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 1650835,
-            "shares": 507312435,
-            "peoplePct": 40.05,
-            "holdingPct": 1.92
+            "holders": 1645319,
+            "shares": 505522792,
+            "peoplePct": 40.2,
+            "holdingPct": 1.9
           },
           {
             "label": "1-5張",
-            "holders": 1600749,
-            "shares": 3679204785,
-            "peoplePct": 38.84,
-            "holdingPct": 13.89
+            "holders": 1583823,
+            "shares": 3640188726,
+            "peoplePct": 38.69,
+            "holdingPct": 13.71
           },
           {
             "label": "5-10張",
-            "holders": 410036,
-            "shares": 3014080185,
-            "peoplePct": 9.95,
-            "holdingPct": 11.38
+            "holders": 406730,
+            "shares": 2988620263,
+            "peoplePct": 9.94,
+            "holdingPct": 11.25
           },
           {
             "label": "10-15張",
-            "holders": 167610,
-            "shares": 2078123038,
+            "holders": 166560,
+            "shares": 2064286290,
             "peoplePct": 4.07,
-            "holdingPct": 7.85
+            "holdingPct": 7.77
           },
           {
             "label": "15-20張",
-            "holders": 90864,
-            "shares": 1605296606,
+            "holders": 90222,
+            "shares": 1593837052,
             "peoplePct": 2.2,
-            "holdingPct": 6.06
+            "holdingPct": 6.0
           },
           {
             "label": "20-30張",
-            "holders": 86364,
-            "shares": 2126952512,
+            "holders": 85915,
+            "shares": 2115664899,
             "peoplePct": 2.1,
-            "holdingPct": 8.03
+            "holdingPct": 7.97
           },
           {
             "label": "30-40張",
-            "holders": 40426,
-            "shares": 1411708498,
+            "holders": 40276,
+            "shares": 1405899514,
             "peoplePct": 0.98,
-            "holdingPct": 5.33
+            "holdingPct": 5.29
           },
           {
             "label": "40-50張",
-            "holders": 22305,
-            "shares": 1006771140,
+            "holders": 22184,
+            "shares": 1001273603,
             "peoplePct": 0.54,
-            "holdingPct": 3.8
+            "holdingPct": 3.77
           },
           {
             "label": "50-100張",
-            "holders": 36629,
-            "shares": 2507578816,
+            "holders": 36456,
+            "shares": 2496736386,
             "peoplePct": 0.89,
-            "holdingPct": 9.47
+            "holdingPct": 9.4
           },
           {
             "label": "100-200張",
-            "holders": 11648,
-            "shares": 1563784813,
+            "holders": 11581,
+            "shares": 1553748859,
             "peoplePct": 0.28,
-            "holdingPct": 5.9
+            "holdingPct": 5.85
           },
           {
             "label": "200-400張",
-            "holders": 2970,
-            "shares": 794784536,
+            "holders": 2961,
+            "shares": 792599632,
             "peoplePct": 0.07,
-            "holdingPct": 3.0
+            "holdingPct": 2.98
           },
           {
             "label": "400-600張",
-            "holders": 535,
-            "shares": 258909460,
+            "holders": 548,
+            "shares": 264977721,
             "peoplePct": 0.01,
-            "holdingPct": 0.98
+            "holdingPct": 1.0
           },
           {
             "label": "600-800張",
-            "holders": 160,
-            "shares": 111567330,
+            "holders": 156,
+            "shares": 108845650,
             "peoplePct": 0.0,
-            "holdingPct": 0.42
+            "holdingPct": 0.41
           },
           {
             "label": "800-1千張",
-            "holders": 73,
-            "shares": 66143742,
+            "holders": 71,
+            "shares": 64204062,
             "peoplePct": 0.0,
-            "holdingPct": 0.25
+            "holdingPct": 0.24
           },
           {
             "label": "1千張以上",
-            "holders": 299,
-            "shares": 5756283104,
+            "holders": 309,
+            "shares": 5960097551,
             "peoplePct": 0.01,
-            "holdingPct": 21.73
+            "holdingPct": 22.44
           }
         ],
         "source": "TDCC 集保戶股權分散表"
@@ -1138178,7 +1138148,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-04",
-          "fetched_at": "2026-12-04T23:30:49+08:00",
+          "fetched_at": "2026-12-05T05:20:48+08:00",
           "count": 74,
           "self": {
             "open": 58.0,
@@ -1141072,13 +1141042,8 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:30+08:00",
+        "fetchedAt": "2026-12-05T05:21:51+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 62.15,
-            "premiumPct": 0.16
-          },
           {
             "date": "2026-10-21",
             "nav": 62.8,
@@ -1141237,114 +1141202,114 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 472418,
-        "totalShares": 2716500000,
+        "date": "2026-12-04",
+        "totalHolders": 469099,
+        "totalShares": 2714000000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 131315,
-            "shares": 39417292,
-            "peoplePct": 27.8,
-            "holdingPct": 1.45
+            "holders": 130331,
+            "shares": 39210500,
+            "peoplePct": 27.78,
+            "holdingPct": 1.44
           },
           {
             "label": "1-5張",
-            "holders": 245916,
-            "shares": 531314847,
-            "peoplePct": 52.05,
-            "holdingPct": 19.56
+            "holders": 244219,
+            "shares": 527484657,
+            "peoplePct": 52.06,
+            "holdingPct": 19.44
           },
           {
             "label": "5-10張",
-            "holders": 50233,
-            "shares": 387959159,
-            "peoplePct": 10.63,
-            "holdingPct": 14.28
+            "holders": 49932,
+            "shares": 385661566,
+            "peoplePct": 10.64,
+            "holdingPct": 14.21
           },
           {
             "label": "10-15張",
-            "holders": 17323,
-            "shares": 220728013,
-            "peoplePct": 3.67,
-            "holdingPct": 8.13
+            "holders": 17175,
+            "shares": 218795142,
+            "peoplePct": 3.66,
+            "holdingPct": 8.06
           },
           {
             "label": "15-20張",
-            "holders": 9316,
-            "shares": 169347064,
-            "peoplePct": 1.97,
-            "holdingPct": 6.23
+            "holders": 9278,
+            "shares": 168646894,
+            "peoplePct": 1.98,
+            "holdingPct": 6.21
           },
           {
             "label": "20-30張",
-            "holders": 8307,
-            "shares": 208080331,
+            "holders": 8233,
+            "shares": 206305649,
             "peoplePct": 1.76,
-            "holdingPct": 7.66
+            "holdingPct": 7.6
           },
           {
             "label": "30-40張",
-            "holders": 3527,
-            "shares": 124770611,
-            "peoplePct": 0.75,
-            "holdingPct": 4.59
+            "holders": 3490,
+            "shares": 123283468,
+            "peoplePct": 0.74,
+            "holdingPct": 4.54
           },
           {
             "label": "40-50張",
-            "holders": 2014,
-            "shares": 92728031,
+            "holders": 2015,
+            "shares": 92827478,
             "peoplePct": 0.43,
-            "holdingPct": 3.41
+            "holdingPct": 3.42
           },
           {
             "label": "50-100張",
-            "holders": 3160,
-            "shares": 221365436,
-            "peoplePct": 0.67,
-            "holdingPct": 8.15
+            "holders": 3115,
+            "shares": 218106171,
+            "peoplePct": 0.66,
+            "holdingPct": 8.04
           },
           {
             "label": "100-200張",
-            "holders": 887,
-            "shares": 120707130,
+            "holders": 888,
+            "shares": 120489478,
             "peoplePct": 0.19,
             "holdingPct": 4.44
           },
           {
             "label": "200-400張",
-            "holders": 246,
-            "shares": 67531448,
+            "holders": 249,
+            "shares": 68294324,
             "peoplePct": 0.05,
-            "holdingPct": 2.49
+            "holdingPct": 2.52
           },
           {
             "label": "400-600張",
-            "holders": 57,
-            "shares": 28316073,
+            "holders": 54,
+            "shares": 26747915,
             "peoplePct": 0.01,
-            "holdingPct": 1.04
+            "holdingPct": 0.99
           },
           {
             "label": "600-800張",
-            "holders": 30,
-            "shares": 20703245,
+            "holders": 33,
+            "shares": 22917403,
             "peoplePct": 0.01,
-            "holdingPct": 0.76
+            "holdingPct": 0.84
           },
           {
             "label": "800-1千張",
             "holders": 16,
-            "shares": 14497147,
+            "shares": 14445147,
             "peoplePct": 0.0,
             "holdingPct": 0.53
           },
           {
             "label": "1千張以上",
             "holders": 71,
-            "shares": 469034173,
+            "shares": 480785208,
             "peoplePct": 0.02,
-            "holdingPct": 17.27
+            "holdingPct": 17.72
           }
         ],
         "source": "TDCC 集保戶股權分散表"
@@ -1307832,7 +1307797,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-04",
-          "fetched_at": "2026-12-04T23:30:49+08:00",
+          "fetched_at": "2026-12-05T05:20:49+08:00",
           "count": 51,
           "self": {
             "open": 49.23,
@@ -1309900,13 +1309865,8 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:31+08:00",
+        "fetchedAt": "2026-12-05T05:21:52+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 57.3,
-            "premiumPct": 0.26
-          },
           {
             "date": "2026-10-21",
             "nav": 58.69,
@@ -1310065,114 +1310025,114 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 1835357,
-        "totalShares": 15662034000,
+        "date": "2026-12-04",
+        "totalHolders": 1839548,
+        "totalShares": 15703034000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 421222,
-            "shares": 121673293,
-            "peoplePct": 22.95,
-            "holdingPct": 0.78
+            "holders": 421293,
+            "shares": 121647422,
+            "peoplePct": 22.9,
+            "holdingPct": 0.77
           },
           {
             "label": "1-5張",
-            "holders": 849002,
-            "shares": 1979660592,
-            "peoplePct": 46.26,
-            "holdingPct": 12.64
+            "holders": 850326,
+            "shares": 1983473776,
+            "peoplePct": 46.22,
+            "holdingPct": 12.63
           },
           {
             "label": "5-10張",
-            "holders": 246899,
-            "shares": 1904744210,
-            "peoplePct": 13.45,
-            "holdingPct": 12.16
+            "holders": 247799,
+            "shares": 1911362112,
+            "peoplePct": 13.47,
+            "holdingPct": 12.17
           },
           {
             "label": "10-15張",
-            "holders": 106889,
-            "shares": 1347136049,
-            "peoplePct": 5.82,
-            "holdingPct": 8.6
+            "holders": 107387,
+            "shares": 1353293491,
+            "peoplePct": 5.84,
+            "holdingPct": 8.62
           },
           {
             "label": "15-20張",
-            "holders": 62744,
-            "shares": 1135433736,
-            "peoplePct": 3.42,
-            "holdingPct": 7.25
+            "holders": 63079,
+            "shares": 1141535322,
+            "peoplePct": 3.43,
+            "holdingPct": 7.27
           },
           {
             "label": "20-30張",
-            "holders": 60559,
-            "shares": 1522539954,
-            "peoplePct": 3.3,
-            "holdingPct": 9.72
+            "holders": 60923,
+            "shares": 1531607890,
+            "peoplePct": 3.31,
+            "holdingPct": 9.75
           },
           {
             "label": "30-40張",
-            "holders": 28876,
-            "shares": 1020096670,
-            "peoplePct": 1.57,
-            "holdingPct": 6.51
+            "holders": 29041,
+            "shares": 1025875605,
+            "peoplePct": 1.58,
+            "holdingPct": 6.53
           },
           {
             "label": "40-50張",
-            "holders": 17604,
-            "shares": 809576945,
+            "holders": 17740,
+            "shares": 815767423,
             "peoplePct": 0.96,
-            "holdingPct": 5.17
+            "holdingPct": 5.19
           },
           {
             "label": "50-100張",
-            "holders": 28903,
-            "shares": 2026821407,
-            "peoplePct": 1.57,
-            "holdingPct": 12.94
+            "holders": 29200,
+            "shares": 2048268198,
+            "peoplePct": 1.59,
+            "holdingPct": 13.04
           },
           {
             "label": "100-200張",
-            "holders": 9528,
-            "shares": 1289905903,
+            "holders": 9584,
+            "shares": 1298081853,
             "peoplePct": 0.52,
-            "holdingPct": 8.24
+            "holdingPct": 8.27
           },
           {
             "label": "200-400張",
-            "holders": 2325,
-            "shares": 632404927,
+            "holders": 2353,
+            "shares": 639776935,
             "peoplePct": 0.13,
-            "holdingPct": 4.04
+            "holdingPct": 4.07
           },
           {
             "label": "400-600張",
-            "holders": 429,
-            "shares": 209895030,
+            "holders": 433,
+            "shares": 211456333,
             "peoplePct": 0.02,
-            "holdingPct": 1.34
+            "holdingPct": 1.35
           },
           {
             "label": "600-800張",
-            "holders": 134,
-            "shares": 93683312,
+            "holders": 142,
+            "shares": 98633765,
             "peoplePct": 0.01,
-            "holdingPct": 0.6
+            "holdingPct": 0.63
           },
           {
             "label": "800-1千張",
-            "holders": 71,
-            "shares": 64721642,
+            "holders": 72,
+            "shares": 65573949,
             "peoplePct": 0.0,
-            "holdingPct": 0.41
+            "holdingPct": 0.42
           },
           {
             "label": "1千張以上",
-            "holders": 172,
-            "shares": 1503740330,
+            "holders": 176,
+            "shares": 1456679926,
             "peoplePct": 0.01,
-            "holdingPct": 9.6
+            "holdingPct": 9.28
           }
         ],
         "source": "TDCC 集保戶股權分散表"
@@ -1409392,7 +1409352,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-04",
-          "fetched_at": "2026-12-04T23:30:50+08:00",
+          "fetched_at": "2026-12-05T05:20:49+08:00",
           "count": 31,
           "self": {
             "open": 29.86,
@@ -1410663,17 +1410623,12 @@ window.DATA = {
         "fundSizeHundredMillion": 5933.74,
         "beneficiaryTenThousands": 182.2,
         "tags": [
-          "高股息",
-          "公司治理及ESG"
+          "公司治理及ESG",
+          "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:31+08:00",
+        "fetchedAt": "2026-12-05T05:21:52+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 34.8,
-            "premiumPct": 0.23
-          },
           {
             "date": "2026-10-21",
             "nav": 35.47,
@@ -1410832,114 +1410787,114 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 1821957,
-        "totalShares": 20292790000,
+        "date": "2026-12-04",
+        "totalHolders": 1828147,
+        "totalShares": 20363790000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 328517,
-            "shares": 98317963,
-            "peoplePct": 18.03,
+            "holders": 329727,
+            "shares": 98719847,
+            "peoplePct": 18.04,
             "holdingPct": 0.48
           },
           {
             "label": "1-5張",
-            "holders": 808640,
-            "shares": 1946216278,
-            "peoplePct": 44.38,
-            "holdingPct": 9.59
+            "holders": 810876,
+            "shares": 1951613994,
+            "peoplePct": 44.36,
+            "holdingPct": 9.58
           },
           {
             "label": "5-10張",
-            "holders": 268548,
-            "shares": 2095846166,
+            "holders": 269513,
+            "shares": 2103438577,
             "peoplePct": 14.74,
             "holdingPct": 10.33
           },
           {
             "label": "10-15張",
-            "holders": 120770,
-            "shares": 1527448857,
+            "holders": 121185,
+            "shares": 1532637380,
             "peoplePct": 6.63,
             "holdingPct": 7.53
           },
           {
             "label": "15-20張",
-            "holders": 78666,
-            "shares": 1429100950,
+            "holders": 79005,
+            "shares": 1435211963,
             "peoplePct": 4.32,
-            "holdingPct": 7.04
+            "holdingPct": 7.05
           },
           {
             "label": "20-30張",
-            "holders": 82848,
-            "shares": 2095108635,
+            "holders": 83150,
+            "shares": 2103029794,
             "peoplePct": 4.55,
-            "holdingPct": 10.32
+            "holdingPct": 10.33
           },
           {
             "label": "30-40張",
-            "holders": 41538,
-            "shares": 1469487664,
+            "holders": 41736,
+            "shares": 1476653450,
             "peoplePct": 2.28,
-            "holdingPct": 7.24
+            "holdingPct": 7.25
           },
           {
             "label": "40-50張",
-            "holders": 27561,
-            "shares": 1271863279,
+            "holders": 27657,
+            "shares": 1276448599,
             "peoplePct": 1.51,
             "holdingPct": 6.27
           },
           {
             "label": "50-100張",
-            "holders": 46336,
-            "shares": 3270998768,
-            "peoplePct": 2.54,
-            "holdingPct": 16.12
+            "holders": 46622,
+            "shares": 3291527115,
+            "peoplePct": 2.55,
+            "holdingPct": 16.16
           },
           {
             "label": "100-200張",
-            "holders": 14311,
-            "shares": 1915179878,
+            "holders": 14417,
+            "shares": 1928967563,
             "peoplePct": 0.79,
-            "holdingPct": 9.44
+            "holdingPct": 9.47
           },
           {
             "label": "200-400張",
-            "holders": 3288,
-            "shares": 882433222,
+            "holders": 3304,
+            "shares": 886339677,
             "peoplePct": 0.18,
             "holdingPct": 4.35
           },
           {
             "label": "400-600張",
-            "holders": 560,
-            "shares": 271636002,
+            "holders": 580,
+            "shares": 281745632,
             "peoplePct": 0.03,
-            "holdingPct": 1.34
+            "holdingPct": 1.38
           },
           {
             "label": "600-800張",
-            "holders": 137,
-            "shares": 96767708,
+            "holders": 134,
+            "shares": 94756148,
             "peoplePct": 0.01,
-            "holdingPct": 0.48
+            "holdingPct": 0.47
           },
           {
             "label": "800-1千張",
-            "holders": 64,
-            "shares": 58932039,
+            "holders": 66,
+            "shares": 60746217,
             "peoplePct": 0.0,
-            "holdingPct": 0.29
+            "holdingPct": 0.3
           },
           {
             "label": "1千張以上",
-            "holders": 173,
-            "shares": 1863452591,
+            "holders": 175,
+            "shares": 1843454044,
             "peoplePct": 0.01,
-            "holdingPct": 9.18
+            "holdingPct": 9.05
           }
         ],
         "source": "TDCC 集保戶股權分散表"
@@ -1511033,7 +1510988,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-04",
-          "fetched_at": "2026-12-04T23:30:50+08:00",
+          "fetched_at": "2026-12-05T05:20:49+08:00",
           "count": 31,
           "self": {
             "open": 44.5,
@@ -1512279,13 +1512234,8 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:32+08:00",
+        "fetchedAt": "2026-12-05T05:21:52+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 49.07,
-            "premiumPct": 0.08
-          },
           {
             "date": "2026-10-21",
             "nav": 49.52,
@@ -1512444,114 +1512394,114 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 416713,
-        "totalShares": 3122903000,
+        "date": "2026-12-04",
+        "totalHolders": 416229,
+        "totalShares": 3127903000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 80024,
-            "shares": 22751494,
-            "peoplePct": 19.2,
+            "holders": 79839,
+            "shares": 22747568,
+            "peoplePct": 19.18,
             "holdingPct": 0.73
           },
           {
             "label": "1-5張",
-            "holders": 223833,
-            "shares": 515066858,
-            "peoplePct": 53.71,
-            "holdingPct": 16.49
+            "holders": 223507,
+            "shares": 514342940,
+            "peoplePct": 53.7,
+            "holdingPct": 16.44
           },
           {
             "label": "5-10張",
-            "holders": 54240,
-            "shares": 425347622,
-            "peoplePct": 13.02,
-            "holdingPct": 13.62
+            "holders": 54274,
+            "shares": 425670157,
+            "peoplePct": 13.04,
+            "holdingPct": 13.61
           },
           {
             "label": "10-15張",
-            "holders": 20446,
-            "shares": 259296042,
-            "peoplePct": 4.91,
-            "holdingPct": 8.3
+            "holders": 20397,
+            "shares": 258778002,
+            "peoplePct": 4.9,
+            "holdingPct": 8.27
           },
           {
             "label": "15-20張",
-            "holders": 12389,
-            "shares": 226670049,
-            "peoplePct": 2.97,
+            "holders": 12420,
+            "shares": 227159046,
+            "peoplePct": 2.98,
             "holdingPct": 7.26
           },
           {
             "label": "20-30張",
-            "holders": 11176,
-            "shares": 282751016,
-            "peoplePct": 2.68,
-            "holdingPct": 9.05
+            "holders": 11199,
+            "shares": 283438106,
+            "peoplePct": 2.69,
+            "holdingPct": 9.06
           },
           {
             "label": "30-40張",
-            "holders": 5133,
-            "shares": 181685478,
+            "holders": 5123,
+            "shares": 181417171,
             "peoplePct": 1.23,
-            "holdingPct": 5.82
+            "holdingPct": 5.8
           },
           {
             "label": "40-50張",
-            "holders": 3026,
-            "shares": 139841098,
+            "holders": 3035,
+            "shares": 140261930,
             "peoplePct": 0.73,
             "holdingPct": 4.48
           },
           {
             "label": "50-100張",
-            "holders": 4609,
-            "shares": 324888715,
+            "holders": 4600,
+            "shares": 324418823,
             "peoplePct": 1.11,
-            "holdingPct": 10.4
+            "holdingPct": 10.37
           },
           {
             "label": "100-200張",
-            "holders": 1353,
-            "shares": 183660668,
+            "holders": 1344,
+            "shares": 181883137,
             "peoplePct": 0.32,
-            "holdingPct": 5.88
+            "holdingPct": 5.81
           },
           {
             "label": "200-400張",
-            "holders": 347,
-            "shares": 94745001,
+            "holders": 352,
+            "shares": 96090881,
             "peoplePct": 0.08,
-            "holdingPct": 3.03
+            "holdingPct": 3.07
           },
           {
             "label": "400-600張",
-            "holders": 57,
-            "shares": 28213293,
+            "holders": 59,
+            "shares": 29336987,
             "peoplePct": 0.01,
-            "holdingPct": 0.9
+            "holdingPct": 0.94
           },
           {
             "label": "600-800張",
-            "holders": 24,
-            "shares": 16736927,
+            "holders": 23,
+            "shares": 15999268,
             "peoplePct": 0.01,
-            "holdingPct": 0.54
+            "holdingPct": 0.51
           },
           {
             "label": "800-1千張",
-            "holders": 8,
-            "shares": 7268000,
+            "holders": 7,
+            "shares": 6434000,
             "peoplePct": 0.0,
-            "holdingPct": 0.23
+            "holdingPct": 0.21
           },
           {
             "label": "1千張以上",
-            "holders": 48,
-            "shares": 413980739,
+            "holders": 50,
+            "shares": 419924984,
             "peoplePct": 0.01,
-            "holdingPct": 13.26
+            "holdingPct": 13.43
           }
         ],
         "source": "TDCC 集保戶股權分散表"
@@ -1645191,7 +1645141,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-04",
-          "fetched_at": "2026-12-04T23:30:50+08:00",
+          "fetched_at": "2026-12-05T05:20:49+08:00",
           "count": 41,
           "self": {
             "open": 28.55,
@@ -1646860,13 +1646810,8 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:32+08:00",
+        "fetchedAt": "2026-12-05T05:21:53+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 31.96,
-            "premiumPct": 0.41
-          },
           {
             "date": "2026-10-21",
             "nav": 32.68,
@@ -1647025,114 +1646970,114 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 1552435,
-        "totalShares": 19893635000,
+        "date": "2026-12-04",
+        "totalHolders": 1585675,
+        "totalShares": 20322635000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 229266,
-            "shares": 70284854,
-            "peoplePct": 14.77,
+            "holders": 231562,
+            "shares": 71024593,
+            "peoplePct": 14.6,
             "holdingPct": 0.35
           },
           {
             "label": "1-5張",
-            "holders": 683127,
-            "shares": 1661210142,
-            "peoplePct": 44.0,
-            "holdingPct": 8.35
+            "holders": 699334,
+            "shares": 1699610379,
+            "peoplePct": 44.1,
+            "holdingPct": 8.36
           },
           {
             "label": "5-10張",
-            "holders": 235871,
-            "shares": 1888236249,
-            "peoplePct": 15.19,
-            "holdingPct": 9.49
+            "holders": 241455,
+            "shares": 1933596571,
+            "peoplePct": 15.23,
+            "holdingPct": 9.51
           },
           {
             "label": "10-15張",
-            "holders": 108892,
-            "shares": 1395174215,
-            "peoplePct": 7.01,
-            "holdingPct": 7.01
+            "holders": 111539,
+            "shares": 1429419538,
+            "peoplePct": 7.03,
+            "holdingPct": 7.03
           },
           {
             "label": "15-20張",
-            "holders": 78768,
-            "shares": 1449275184,
+            "holders": 80363,
+            "shares": 1478135222,
             "peoplePct": 5.07,
-            "holdingPct": 7.29
+            "holdingPct": 7.27
           },
           {
             "label": "20-30張",
-            "holders": 80428,
-            "shares": 2055444747,
+            "holders": 82104,
+            "shares": 2098258482,
             "peoplePct": 5.18,
-            "holdingPct": 10.33
+            "holdingPct": 10.32
           },
           {
             "label": "30-40張",
-            "holders": 42052,
-            "shares": 1500158039,
-            "peoplePct": 2.71,
-            "holdingPct": 7.54
+            "holders": 43093,
+            "shares": 1537088869,
+            "peoplePct": 2.72,
+            "holdingPct": 7.56
           },
           {
             "label": "40-50張",
-            "holders": 27519,
-            "shares": 1276726724,
+            "holders": 28098,
+            "shares": 1303464779,
             "peoplePct": 1.77,
-            "holdingPct": 6.42
+            "holdingPct": 6.41
           },
           {
             "label": "50-100張",
-            "holders": 46146,
-            "shares": 3303068582,
+            "holders": 47152,
+            "shares": 3374784122,
             "peoplePct": 2.97,
-            "holdingPct": 16.6
+            "holdingPct": 16.61
           },
           {
             "label": "100-200張",
-            "holders": 15365,
-            "shares": 2097105971,
-            "peoplePct": 0.99,
-            "holdingPct": 10.54
+            "holders": 15838,
+            "shares": 2161854692,
+            "peoplePct": 1.0,
+            "holdingPct": 10.64
           },
           {
             "label": "200-400張",
-            "holders": 3893,
-            "shares": 1048189511,
+            "holders": 4003,
+            "shares": 1078543074,
             "peoplePct": 0.25,
-            "holdingPct": 5.27
+            "holdingPct": 5.31
           },
           {
             "label": "400-600張",
-            "holders": 662,
-            "shares": 321868970,
+            "holders": 670,
+            "shares": 325924246,
             "peoplePct": 0.04,
-            "holdingPct": 1.62
+            "holdingPct": 1.6
           },
           {
             "label": "600-800張",
-            "holders": 175,
-            "shares": 120931994,
+            "holders": 187,
+            "shares": 129107341,
             "peoplePct": 0.01,
-            "holdingPct": 0.61
+            "holdingPct": 0.64
           },
           {
             "label": "800-1千張",
-            "holders": 103,
-            "shares": 94575830,
+            "holders": 105,
+            "shares": 96487277,
             "peoplePct": 0.01,
-            "holdingPct": 0.48
+            "holdingPct": 0.47
           },
           {
             "label": "1千張以上",
-            "holders": 168,
-            "shares": 1611573053,
+            "holders": 172,
+            "shares": 1611894815,
             "peoplePct": 0.01,
-            "holdingPct": 8.1
+            "holdingPct": 7.93
           }
         ],
         "source": "TDCC 集保戶股權分散表"
@@ -1810235,7 +1810180,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-04",
-          "fetched_at": "2026-12-04T23:30:50+08:00",
+          "fetched_at": "2026-12-05T05:20:50+08:00",
           "count": 51,
           "self": {
             "open": 36.13,
@@ -1812261,13 +1812206,8 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:32+08:00",
+        "fetchedAt": "2026-12-05T05:21:53+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 39.5,
-            "premiumPct": 0.15
-          },
           {
             "date": "2026-10-21",
             "nav": 39.99,
@@ -1812426,100 +1812366,100 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 203271,
-        "totalShares": 2183186000,
+        "date": "2026-12-04",
+        "totalHolders": 202817,
+        "totalShares": 2180186000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 32166,
-            "shares": 10153339,
-            "peoplePct": 15.82,
-            "holdingPct": 0.47
+            "holders": 32023,
+            "shares": 10123606,
+            "peoplePct": 15.79,
+            "holdingPct": 0.46
           },
           {
             "label": "1-5張",
-            "holders": 103015,
-            "shares": 243262717,
-            "peoplePct": 50.68,
-            "holdingPct": 11.14
+            "holders": 102725,
+            "shares": 242533897,
+            "peoplePct": 50.65,
+            "holdingPct": 11.12
           },
           {
             "label": "5-10張",
-            "holders": 29907,
-            "shares": 235138703,
-            "peoplePct": 14.71,
+            "holders": 29853,
+            "shares": 234711202,
+            "peoplePct": 14.72,
             "holdingPct": 10.77
           },
           {
             "label": "10-15張",
-            "holders": 12358,
-            "shares": 156541191,
-            "peoplePct": 6.08,
-            "holdingPct": 7.17
+            "holders": 12377,
+            "shares": 156770725,
+            "peoplePct": 6.1,
+            "holdingPct": 7.19
           },
           {
             "label": "15-20張",
-            "holders": 7623,
-            "shares": 138912281,
-            "peoplePct": 3.75,
-            "holdingPct": 6.36
+            "holders": 7637,
+            "shares": 139147402,
+            "peoplePct": 3.77,
+            "holdingPct": 6.38
           },
           {
             "label": "20-30張",
-            "holders": 7415,
-            "shares": 187202554,
+            "holders": 7402,
+            "shares": 186880832,
             "peoplePct": 3.65,
             "holdingPct": 8.57
           },
           {
             "label": "30-40張",
-            "holders": 3491,
-            "shares": 123522146,
+            "holders": 3490,
+            "shares": 123476536,
             "peoplePct": 1.72,
             "holdingPct": 5.66
           },
           {
             "label": "40-50張",
-            "holders": 2202,
-            "shares": 101812946,
+            "holders": 2192,
+            "shares": 101405308,
             "peoplePct": 1.08,
-            "holdingPct": 4.66
+            "holdingPct": 4.65
           },
           {
             "label": "50-100張",
-            "holders": 3660,
-            "shares": 257663195,
-            "peoplePct": 1.8,
-            "holdingPct": 11.8
+            "holders": 3671,
+            "shares": 258414890,
+            "peoplePct": 1.81,
+            "holdingPct": 11.85
           },
           {
             "label": "100-200張",
-            "holders": 1060,
-            "shares": 144321467,
-            "peoplePct": 0.52,
-            "holdingPct": 6.61
+            "holders": 1067,
+            "shares": 144843361,
+            "peoplePct": 0.53,
+            "holdingPct": 6.64
           },
           {
             "label": "200-400張",
-            "holders": 250,
-            "shares": 68134476,
-            "peoplePct": 0.12,
-            "holdingPct": 3.12
+            "holders": 256,
+            "shares": 69585050,
+            "peoplePct": 0.13,
+            "holdingPct": 3.19
           },
           {
             "label": "400-600張",
-            "holders": 55,
-            "shares": 26894100,
+            "holders": 51,
+            "shares": 24851684,
             "peoplePct": 0.03,
-            "holdingPct": 1.23
+            "holdingPct": 1.14
           },
           {
             "label": "600-800張",
-            "holders": 22,
-            "shares": 15096231,
+            "holders": 25,
+            "shares": 17104236,
             "peoplePct": 0.01,
-            "holdingPct": 0.69
+            "holdingPct": 0.78
           },
           {
             "label": "800-1千張",
@@ -1812530,10 +1812470,10 @@ window.DATA = {
           },
           {
             "label": "1千張以上",
-            "holders": 41,
-            "shares": 469078470,
+            "holders": 42,
+            "shares": 464885087,
             "peoplePct": 0.02,
-            "holdingPct": 21.49
+            "holdingPct": 21.32
           }
         ],
         "source": "TDCC 集保戶股權分散表"
@@ -1972514,7 +1972454,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-04",
-          "fetched_at": "2026-12-04T23:30:58+08:00",
+          "fetched_at": "2026-12-05T05:20:57+08:00",
           "count": 51,
           "self": {
             "open": 224.0,
@@ -1974554,13 +1974494,8 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:33+08:00",
+        "fetchedAt": "2026-12-05T05:21:54+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 245.37,
-            "premiumPct": -0.03
-          },
           {
             "date": "2026-10-21",
             "nav": 248.03,
@@ -1974719,112 +1974654,112 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 761130,
-        "totalShares": 1964040000,
+        "date": "2026-12-04",
+        "totalHolders": 761821,
+        "totalShares": 1967040000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 408364,
-            "shares": 113852157,
-            "peoplePct": 53.65,
-            "holdingPct": 5.8
+            "holders": 408541,
+            "shares": 113856876,
+            "peoplePct": 53.63,
+            "holdingPct": 5.79
           },
           {
             "label": "1-5張",
-            "holders": 273931,
-            "shares": 580684191,
-            "peoplePct": 35.99,
-            "holdingPct": 29.57
+            "holders": 274388,
+            "shares": 581372876,
+            "peoplePct": 36.02,
+            "holdingPct": 29.56
           },
           {
             "label": "5-10張",
-            "holders": 45935,
-            "shares": 328481151,
-            "peoplePct": 6.04,
-            "holdingPct": 16.72
+            "holders": 45959,
+            "shares": 328642019,
+            "peoplePct": 6.03,
+            "holdingPct": 16.71
           },
           {
             "label": "10-15張",
-            "holders": 15100,
-            "shares": 185656645,
+            "holders": 15116,
+            "shares": 185849473,
             "peoplePct": 1.98,
             "holdingPct": 9.45
           },
           {
             "label": "15-20張",
             "holders": 6960,
-            "shares": 122381327,
+            "shares": 122373634,
             "peoplePct": 0.91,
-            "holdingPct": 6.23
+            "holdingPct": 6.22
           },
           {
             "label": "20-30張",
-            "holders": 5750,
-            "shares": 140355480,
-            "peoplePct": 0.76,
-            "holdingPct": 7.15
+            "holders": 5738,
+            "shares": 140072013,
+            "peoplePct": 0.75,
+            "holdingPct": 7.12
           },
           {
             "label": "30-40張",
             "holders": 2142,
-            "shares": 74384019,
+            "shares": 74384119,
             "peoplePct": 0.28,
-            "holdingPct": 3.79
+            "holdingPct": 3.78
           },
           {
             "label": "40-50張",
-            "holders": 1063,
-            "shares": 47852684,
+            "holders": 1062,
+            "shares": 47828736,
             "peoplePct": 0.14,
-            "holdingPct": 2.44
+            "holdingPct": 2.43
           },
           {
             "label": "50-100張",
-            "holders": 1415,
-            "shares": 94749837,
+            "holders": 1439,
+            "shares": 96224489,
             "peoplePct": 0.19,
-            "holdingPct": 4.82
+            "holdingPct": 4.89
           },
           {
             "label": "100-200張",
-            "holders": 343,
-            "shares": 44693479,
+            "holders": 348,
+            "shares": 45346092,
             "peoplePct": 0.05,
-            "holdingPct": 2.28
+            "holdingPct": 2.31
           },
           {
             "label": "200-400張",
-            "holders": 63,
-            "shares": 17158207,
+            "holders": 64,
+            "shares": 17662704,
             "peoplePct": 0.01,
-            "holdingPct": 0.87
+            "holdingPct": 0.9
           },
           {
             "label": "400-600張",
             "holders": 16,
-            "shares": 7667958,
+            "shares": 7681874,
             "peoplePct": 0.0,
             "holdingPct": 0.39
           },
           {
             "label": "600-800張",
-            "holders": 4,
-            "shares": 2597000,
+            "holders": 3,
+            "shares": 1868000,
             "peoplePct": 0.0,
-            "holdingPct": 0.13
+            "holdingPct": 0.09
           },
           {
             "label": "800-1千張",
             "holders": 3,
-            "shares": 2773061,
+            "shares": 2772062,
             "peoplePct": 0.0,
             "holdingPct": 0.14
           },
           {
             "label": "1千張以上",
-            "holders": 41,
-            "shares": 200752804,
+            "holders": 42,
+            "shares": 201105033,
             "peoplePct": 0.01,
             "holdingPct": 10.22
           }
@@ -1981522,7 +1981457,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-04",
-          "fetched_at": "2026-12-04T23:30:58+08:00",
+          "fetched_at": "2026-12-05T05:20:57+08:00",
           "count": 4,
           "self": {
             "open": 29.39,
@@ -1981642,13 +1981577,8 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:34+08:00",
+        "fetchedAt": "2026-12-05T05:21:54+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 35.85,
-            "premiumPct": 0.06
-          },
           {
             "date": "2026-10-21",
             "nav": 36.56,
@@ -1981807,114 +1981737,114 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 432062,
-        "totalShares": 11284348000,
+        "date": "2026-12-04",
+        "totalHolders": 412623,
+        "totalShares": 11027848000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 41616,
-            "shares": 14239594,
-            "peoplePct": 9.63,
+            "holders": 40831,
+            "shares": 13807841,
+            "peoplePct": 9.9,
             "holdingPct": 0.13
           },
           {
             "label": "1-5張",
-            "holders": 172956,
-            "shares": 442300122,
-            "peoplePct": 40.03,
-            "holdingPct": 3.92
+            "holders": 164138,
+            "shares": 418674903,
+            "peoplePct": 39.78,
+            "holdingPct": 3.8
           },
           {
             "label": "5-10張",
-            "holders": 67674,
-            "shares": 528634381,
-            "peoplePct": 15.66,
-            "holdingPct": 4.68
+            "holders": 64382,
+            "shares": 502521276,
+            "peoplePct": 15.6,
+            "holdingPct": 4.56
           },
           {
             "label": "10-15張",
-            "holders": 33745,
-            "shares": 431887766,
-            "peoplePct": 7.81,
-            "holdingPct": 3.83
+            "holders": 32178,
+            "shares": 411660640,
+            "peoplePct": 7.8,
+            "holdingPct": 3.73
           },
           {
             "label": "15-20張",
-            "holders": 22942,
-            "shares": 416694347,
-            "peoplePct": 5.31,
-            "holdingPct": 3.69
+            "holders": 21730,
+            "shares": 394128784,
+            "peoplePct": 5.27,
+            "holdingPct": 3.57
           },
           {
             "label": "20-30張",
-            "holders": 26968,
-            "shares": 682637959,
-            "peoplePct": 6.24,
-            "holdingPct": 6.05
+            "holders": 25796,
+            "shares": 652642520,
+            "peoplePct": 6.25,
+            "holdingPct": 5.92
           },
           {
             "label": "30-40張",
-            "holders": 15401,
-            "shares": 547578302,
-            "peoplePct": 3.56,
-            "holdingPct": 4.85
-          },
-          {
-            "label": "40-50張",
-            "holders": 10448,
-            "shares": 479871349,
-            "peoplePct": 2.42,
-            "holdingPct": 4.25
-          },
-          {
-            "label": "50-100張",
-            "holders": 21968,
-            "shares": 1569425301,
-            "peoplePct": 5.08,
-            "holdingPct": 13.91
-          },
-          {
-            "label": "100-200張",
-            "holders": 11294,
-            "shares": 1581450988,
-            "peoplePct": 2.61,
-            "holdingPct": 14.01
-          },
-          {
-            "label": "200-400張",
-            "holders": 4828,
-            "shares": 1323117453,
-            "peoplePct": 1.12,
-            "holdingPct": 11.73
-          },
-          {
-            "label": "400-600張",
-            "holders": 1096,
-            "shares": 536952564,
-            "peoplePct": 0.25,
+            "holders": 14782,
+            "shares": 524995559,
+            "peoplePct": 3.58,
             "holdingPct": 4.76
           },
           {
+            "label": "40-50張",
+            "holders": 9970,
+            "shares": 457566413,
+            "peoplePct": 2.42,
+            "holdingPct": 4.15
+          },
+          {
+            "label": "50-100張",
+            "holders": 21105,
+            "shares": 1507283961,
+            "peoplePct": 5.11,
+            "holdingPct": 13.67
+          },
+          {
+            "label": "100-200張",
+            "holders": 10911,
+            "shares": 1527233794,
+            "peoplePct": 2.64,
+            "holdingPct": 13.85
+          },
+          {
+            "label": "200-400張",
+            "holders": 4642,
+            "shares": 1270378043,
+            "peoplePct": 1.12,
+            "holdingPct": 11.52
+          },
+          {
+            "label": "400-600張",
+            "holders": 1081,
+            "shares": 529640985,
+            "peoplePct": 0.26,
+            "holdingPct": 4.8
+          },
+          {
             "label": "600-800張",
-            "holders": 459,
-            "shares": 316770921,
-            "peoplePct": 0.11,
-            "holdingPct": 2.81
+            "holders": 430,
+            "shares": 296680020,
+            "peoplePct": 0.1,
+            "holdingPct": 2.69
           },
           {
             "label": "800-1千張",
-            "holders": 236,
-            "shares": 212720669,
-            "peoplePct": 0.05,
-            "holdingPct": 1.89
+            "holders": 228,
+            "shares": 205531372,
+            "peoplePct": 0.06,
+            "holdingPct": 1.86
           },
           {
             "label": "1千張以上",
-            "holders": 431,
-            "shares": 2200066284,
+            "holders": 419,
+            "shares": 2315153889,
             "peoplePct": 0.1,
-            "holdingPct": 19.5
+            "holdingPct": 20.99
           }
         ],
         "source": "TDCC 集保戶股權分散表"
@@ -2032727,7 +2032657,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-03",
-          "fetched_at": "2026-12-04T23:30:57+08:00",
+          "fetched_at": "2026-12-05T05:20:57+08:00",
           "count": 31,
           "self": {
             "open": 69.8,
@@ -2032778,7 +2032708,7 @@ window.DATA = {
               "change": 3.72,
               "changePct": 1.09,
               "amplitude": 2.31,
-              "volume": 16518900,
+              "volume": 16564700,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -2032797,7 +2032727,7 @@ window.DATA = {
               "change": -1.15,
               "changePct": -0.76,
               "amplitude": 4.11,
-              "volume": 264097100,
+              "volume": 265504100,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -2032816,7 +2032746,7 @@ window.DATA = {
               "change": 41.59,
               "changePct": 5.78,
               "amplitude": 5.39,
-              "volume": 34572600,
+              "volume": 34951600,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -2032854,7 +2032784,7 @@ window.DATA = {
               "change": 32.68,
               "changePct": 7.14,
               "amplitude": 6.13,
-              "volume": 28118500,
+              "volume": 28221400,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -2032892,7 +2032822,7 @@ window.DATA = {
               "change": 2.43,
               "changePct": 1.46,
               "amplitude": 3.24,
-              "volume": 8621700,
+              "volume": 8632400,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -2032911,7 +2032841,7 @@ window.DATA = {
               "change": 5.44,
               "changePct": 1.47,
               "amplitude": 2.63,
-              "volume": 9638900,
+              "volume": 9660200,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -2033006,7 +2032936,7 @@ window.DATA = {
               "change": 7.53,
               "changePct": 4.89,
               "amplitude": 6.66,
-              "volume": 35934900,
+              "volume": 36056900,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -2033044,7 +2032974,7 @@ window.DATA = {
               "change": 2.56,
               "changePct": 4.23,
               "amplitude": 5.06,
-              "volume": 100819300,
+              "volume": 101198600,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -2033082,7 +2033012,7 @@ window.DATA = {
               "change": 9.4,
               "changePct": 3.61,
               "amplitude": 6.34,
-              "volume": 6076500,
+              "volume": 6095200,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -2033120,7 +2033050,7 @@ window.DATA = {
               "change": 9.96,
               "changePct": 4.8,
               "amplitude": 7.69,
-              "volume": 4476200,
+              "volume": 4487700,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -2033196,7 +2033126,7 @@ window.DATA = {
               "change": 5.81,
               "changePct": 3.34,
               "amplitude": 6.77,
-              "volume": 8212400,
+              "volume": 8224300,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -2033253,7 +2033183,7 @@ window.DATA = {
               "change": 0.53,
               "changePct": 0.47,
               "amplitude": 6.74,
-              "volume": 11408800,
+              "volume": 11460900,
               "currency": "USD",
               "quoteDate": "2026-12-03"
             },
@@ -2033372,13 +2033302,8 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-04T23:32:33+08:00",
+        "fetchedAt": "2026-12-05T05:21:54+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-20",
-            "nav": 81.51,
-            "premiumPct": -0.63
-          },
           {
             "date": "2026-10-21",
             "nav": 82.55,
@@ -2033532,114 +2033457,114 @@ window.DATA = {
         ]
       },
       "shareholderDistribution": {
-        "date": "2026-11-27",
-        "totalHolders": 209783,
-        "totalShares": 1055965000,
+        "date": "2026-12-04",
+        "totalHolders": 209480,
+        "totalShares": 1062465000,
         "buckets": [
           {
             "label": "<1張",
-            "holders": 78483,
-            "shares": 22558428,
-            "peoplePct": 37.41,
-            "holdingPct": 2.14
+            "holders": 77853,
+            "shares": 22351359,
+            "peoplePct": 37.16,
+            "holdingPct": 2.1
           },
           {
             "label": "1-5張",
-            "holders": 97865,
-            "shares": 207753963,
-            "peoplePct": 46.65,
-            "holdingPct": 19.67
+            "holders": 97820,
+            "shares": 207849920,
+            "peoplePct": 46.7,
+            "holdingPct": 19.56
           },
           {
             "label": "5-10張",
-            "holders": 17516,
-            "shares": 131862909,
-            "peoplePct": 8.35,
-            "holdingPct": 12.49
+            "holders": 17651,
+            "shares": 132817952,
+            "peoplePct": 8.43,
+            "holdingPct": 12.5
           },
           {
             "label": "10-15張",
-            "holders": 6119,
-            "shares": 76840126,
-            "peoplePct": 2.92,
-            "holdingPct": 7.28
+            "holders": 6180,
+            "shares": 77583627,
+            "peoplePct": 2.95,
+            "holdingPct": 7.3
           },
           {
             "label": "15-20張",
-            "holders": 3180,
-            "shares": 56954492,
-            "peoplePct": 1.52,
-            "holdingPct": 5.39
+            "holders": 3231,
+            "shares": 57885092,
+            "peoplePct": 1.54,
+            "holdingPct": 5.45
           },
           {
             "label": "20-30張",
-            "holders": 2917,
-            "shares": 72997794,
-            "peoplePct": 1.39,
-            "holdingPct": 6.91
+            "holders": 2962,
+            "shares": 73995176,
+            "peoplePct": 1.41,
+            "holdingPct": 6.96
           },
           {
             "label": "30-40張",
-            "holders": 1288,
-            "shares": 45455713,
-            "peoplePct": 0.61,
-            "holdingPct": 4.3
+            "holders": 1305,
+            "shares": 45998079,
+            "peoplePct": 0.62,
+            "holdingPct": 4.33
           },
           {
             "label": "40-50張",
-            "holders": 716,
-            "shares": 32807858,
-            "peoplePct": 0.34,
-            "holdingPct": 3.11
+            "holders": 741,
+            "shares": 34001708,
+            "peoplePct": 0.35,
+            "holdingPct": 3.2
           },
           {
             "label": "50-100張",
-            "holders": 1170,
-            "shares": 81091455,
-            "peoplePct": 0.56,
-            "holdingPct": 7.68
+            "holders": 1200,
+            "shares": 83229577,
+            "peoplePct": 0.57,
+            "holdingPct": 7.83
           },
           {
             "label": "100-200張",
-            "holders": 356,
-            "shares": 48846677,
+            "holders": 357,
+            "shares": 48918514,
             "peoplePct": 0.17,
-            "holdingPct": 4.63
+            "holdingPct": 4.6
           },
           {
             "label": "200-400張",
-            "holders": 104,
-            "shares": 29569983,
+            "holders": 108,
+            "shares": 30546123,
             "peoplePct": 0.05,
-            "holdingPct": 2.8
+            "holdingPct": 2.88
           },
           {
             "label": "400-600張",
             "holders": 21,
-            "shares": 10690961,
+            "shares": 10844220,
             "peoplePct": 0.01,
-            "holdingPct": 1.01
+            "holdingPct": 1.02
           },
           {
             "label": "600-800張",
-            "holders": 11,
-            "shares": 7436615,
-            "peoplePct": 0.01,
-            "holdingPct": 0.7
+            "holders": 10,
+            "shares": 6796141,
+            "peoplePct": 0.0,
+            "holdingPct": 0.64
           },
           {
             "label": "800-1千張",
-            "holders": 10,
-            "shares": 8871000,
-            "peoplePct": 0.0,
-            "holdingPct": 0.84
+            "holders": 11,
+            "shares": 9757000,
+            "peoplePct": 0.01,
+            "holdingPct": 0.92
           },
           {
             "label": "1千張以上",
-            "holders": 27,
-            "shares": 222227026,
+            "holders": 30,
+            "shares": 219890512,
             "peoplePct": 0.01,
-            "holdingPct": 21.04
+            "holdingPct": 20.7
           }
         ],
         "source": "TDCC 集保戶股權分散表"
