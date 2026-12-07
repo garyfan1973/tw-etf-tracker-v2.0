@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "fetched_at": "2026-12-07T21:31:25+08:00",
+  "fetched_at": "2026-12-07T23:30:57+08:00",
   "count": 31,
   "self": {
     "open": 72.65,
@@ -593,18 +593,7 @@
       "market": "US",
       "assetType": "stock",
       "weight": 0.68,
-      "shares": 34884,
-      "open": 441.0,
-      "high": 448.52,
-      "low": 423.39,
-      "close": 141.44,
-      "prevClose": 472.5,
-      "change": -331.06,
-      "changePct": -70.07,
-      "amplitude": 5.32,
-      "volume": 741258,
-      "currency": "USD",
-      "quoteDate": "2026-12-04"
+      "shares": 34884
     },
     {
       "code": "",
