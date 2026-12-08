@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "fetched_at": "2026-12-08T17:31:12+08:00",
+  "fetched_at": "2026-12-08T18:31:23+08:00",
   "count": 4,
   "self": {
     "open": 24.07,
@@ -48,7 +48,7 @@
       "change": -10.0,
       "changePct": -0.47,
       "amplitude": 2.1,
-      "volume": 38580502.0,
+      "volume": 39129002.0,
       "quoteDate": "2026-12-08",
       "inst": {
         "foreign": -11325997,

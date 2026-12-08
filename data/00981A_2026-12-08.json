@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "fetched_at": "2026-12-08T17:30:36+08:00",
+  "fetched_at": "2026-12-08T18:30:51+08:00",
   "count": 51,
   "self": {
     "open": 20.87,
@@ -38,7 +38,7 @@
       "change": -10.0,
       "changePct": -0.47,
       "amplitude": 2.1,
-      "volume": 38580502.0,
+      "volume": 39129002.0,
       "quoteDate": "2026-12-08",
       "inst": {
         "foreign": -11325997,
@@ -77,7 +77,7 @@
       "change": 50.0,
       "changePct": 1.34,
       "amplitude": 5.5,
-      "volume": 8094263.0,
+      "volume": 8641263.0,
       "quoteDate": "2026-12-08",
       "inst": {
         "foreign": -543078,
@@ -155,7 +155,7 @@
       "change": 45.0,
       "changePct": 1.75,
       "amplitude": 8.17,
-      "volume": 3371974.0,
+      "volume": 3408974.0,
       "quoteDate": "2026-12-08",
       "inst": {
         "foreign": -251213,
@@ -194,7 +194,7 @@
       "change": -4.0,
       "changePct": -0.74,
       "amplitude": 3.87,
-      "volume": 16653238.0,
+      "volume": 16687238.0,
       "quoteDate": "2026-12-08",
       "inst": {
         "foreign": -3555273,
@@ -233,7 +233,7 @@
       "change": -33.0,
       "changePct": -4.65,
       "amplitude": 6.62,
-      "volume": 32281209.0,
+      "volume": 32307209.0,
       "quoteDate": "2026-12-08",
       "inst": {
         "foreign": 1101580,
@@ -470,7 +470,7 @@
       "change": -70.0,
       "changePct": -1.08,
       "amplitude": 8.13,
-      "volume": 2207957.0,
+      "volume": 2254957.0,
       "quoteDate": "2026-12-08",
       "inst": {
         "foreign": -166519,
@@ -736,7 +736,7 @@
       "change": 65.0,
       "changePct": 4.51,
       "amplitude": 8.33,
-      "volume": 3572533.0,
+      "volume": 3618533.0,
       "quoteDate": "2026-12-08",
       "inst": {
         "foreign": -83504,
@@ -956,7 +956,7 @@
       "change": 3.0,
       "changePct": 1.4,
       "amplitude": 3.27,
-      "volume": 30781989.0,
+      "volume": 31232989.0,
       "quoteDate": "2026-12-08",
       "inst": {
         "foreign": 2483236,
@@ -1144,7 +1144,7 @@
       "change": -0.5,
       "changePct": -1.12,
       "amplitude": 2.46,
-      "volume": 25530172.0,
+      "volume": 26031172.0,
       "quoteDate": "2026-12-08",
       "inst": {
         "foreign": -4120238,
