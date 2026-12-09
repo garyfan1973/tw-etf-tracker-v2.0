@@ -10,7 +10,7 @@
       "大型權值"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-09T17:37:02+08:00",
+    "fetchedAt": "2026-12-09T18:32:00+08:00",
     "navHistory": [
       {
         "date": "2026-10-27",
@@ -182,11 +182,11 @@
     "fundSizeHundredMillion": 402.46,
     "beneficiaryTenThousands": 18.19,
     "tags": [
-      "中小型權值",
-      "大型權值"
+      "大型權值",
+      "中小型權值"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-09T17:37:02+08:00",
+    "fetchedAt": "2026-12-09T18:32:04+08:00",
     "navHistory": [
       {
         "date": "2026-10-27",
@@ -361,7 +361,7 @@
       "科技主題型"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-09T17:37:03+08:00",
+    "fetchedAt": "2026-12-09T18:32:05+08:00",
     "navHistory": [
       {
         "date": "2026-10-27",
@@ -531,7 +531,7 @@
       "科技主題型"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-09T17:37:04+08:00",
+    "fetchedAt": "2026-12-09T18:32:08+08:00",
     "navHistory": [
       {
         "date": "2026-10-27",
@@ -706,7 +706,7 @@
       "高股息"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-09T17:37:04+08:00",
+    "fetchedAt": "2026-12-09T18:32:10+08:00",
     "navHistory": [
       {
         "date": "2026-10-27",
@@ -881,7 +881,7 @@
       "大型權值"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-09T17:37:05+08:00",
+    "fetchedAt": "2026-12-09T18:32:13+08:00",
     "navHistory": [
       {
         "date": "2026-10-27",
@@ -1056,7 +1056,7 @@
       "科技主題型"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-09T17:37:05+08:00",
+    "fetchedAt": "2026-12-09T18:32:13+08:00",
     "navHistory": [
       {
         "date": "2026-10-27",
@@ -1212,6 +1212,11 @@
         "date": "2026-12-08",
         "nav": 53.1,
         "premiumPct": -0.19
+      },
+      {
+        "date": "2026-12-09",
+        "nav": 52.59,
+        "premiumPct": -0.17
       }
     ]
   },
@@ -1226,7 +1231,7 @@
       "高股息"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-09T17:37:06+08:00",
+    "fetchedAt": "2026-12-09T18:32:14+08:00",
     "navHistory": [
       {
         "date": "2026-10-27",
@@ -1398,11 +1403,11 @@
     "fundSizeHundredMillion": 5819.56,
     "beneficiaryTenThousands": 182.81,
     "tags": [
-      "高股息",
-      "公司治理及ESG"
+      "公司治理及ESG",
+      "高股息"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-09T17:37:06+08:00",
+    "fetchedAt": "2026-12-09T18:32:15+08:00",
     "navHistory": [
       {
         "date": "2026-10-27",
@@ -1577,7 +1582,7 @@
       "科技主題型"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-09T17:37:07+08:00",
+    "fetchedAt": "2026-12-09T18:32:16+08:00",
     "navHistory": [
       {
         "date": "2026-10-27",
@@ -1752,7 +1757,7 @@
       "高股息"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-09T17:37:07+08:00",
+    "fetchedAt": "2026-12-09T18:32:17+08:00",
     "navHistory": [
       {
         "date": "2026-10-27",
@@ -1908,6 +1913,11 @@
         "date": "2026-12-08",
         "nav": 27.37,
         "premiumPct": 0.11
+      },
+      {
+        "date": "2026-12-09",
+        "nav": 27.08,
+        "premiumPct": 0.18
       }
     ]
   },
@@ -1922,7 +1932,7 @@
       "大型權值"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-09T17:37:08+08:00",
+    "fetchedAt": "2026-12-09T18:32:19+08:00",
     "navHistory": [
       {
         "date": "2026-10-27",
@@ -2094,11 +2104,11 @@
     "fundSizeHundredMillion": 689.08,
     "beneficiaryTenThousands": 20.95,
     "tags": [
-      "科技主題型",
-      "大型權值"
+      "大型權值",
+      "科技主題型"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-09T17:37:08+08:00",
+    "fetchedAt": "2026-12-09T18:32:19+08:00",
     "navHistory": [
       {
         "date": "2026-10-27",
@@ -2268,7 +2278,7 @@
       "大型權值"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-09T17:37:09+08:00",
+    "fetchedAt": "2026-12-09T18:32:19+08:00",
     "navHistory": [
       {
         "date": "2026-10-27",
