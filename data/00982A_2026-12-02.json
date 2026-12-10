@@ -56,7 +56,17 @@
         "shortBalance": 1153,
         "offsetting": 0,
         "date": "2026-12-02"
-      }
+      },
+      "open": 563.0,
+      "high": 590.0,
+      "low": 552.0,
+      "close": 564.0,
+      "prevClose": 537.0,
+      "change": 27.0,
+      "changePct": 5.03,
+      "amplitude": 7.08,
+      "volume": 50856000.0,
+      "quoteDate": "2026-12-02"
     },
     {
       "code": "2454",
@@ -234,7 +244,17 @@
         "shortBalance": 99,
         "offsetting": 0,
         "date": "2026-12-02"
-      }
+      },
+      "open": 1770.0,
+      "high": 1845.0,
+      "low": 1595.0,
+      "close": 1635.0,
+      "prevClose": 1720.0,
+      "change": -85.0,
+      "changePct": -4.94,
+      "amplitude": 14.53,
+      "volume": 4200000.0,
+      "quoteDate": "2026-12-02"
     },
     {
       "code": "2383",
@@ -295,7 +315,17 @@
         "shortBalance": 5,
         "offsetting": 0,
         "date": "2026-12-02"
-      }
+      },
+      "open": 5220.0,
+      "high": 5220.0,
+      "low": 4525.0,
+      "close": 4600.0,
+      "prevClose": 4750.0,
+      "change": -150.0,
+      "changePct": -3.16,
+      "amplitude": 14.63,
+      "volume": 1569000.0,
+      "quoteDate": "2026-12-02"
     },
     {
       "code": "3017",
@@ -746,7 +776,17 @@
         "shortBalance": 304,
         "offsetting": 7,
         "date": "2026-12-02"
-      }
+      },
+      "open": 859.0,
+      "high": 861.0,
+      "low": 770.0,
+      "close": 784.0,
+      "prevClose": 822.0,
+      "change": -38.0,
+      "changePct": -4.62,
+      "amplitude": 11.07,
+      "volume": 19207000.0,
+      "quoteDate": "2026-12-02"
     },
     {
       "code": "7788",
@@ -832,7 +872,17 @@
       "market": "TW",
       "assetType": "stock",
       "weight": 1.38,
-      "shares": 418000
+      "shares": 418000,
+      "open": 1465.0,
+      "high": 1515.0,
+      "low": 1330.0,
+      "close": 1390.0,
+      "prevClose": 1445.0,
+      "change": -55.0,
+      "changePct": -3.81,
+      "amplitude": 12.8,
+      "volume": 299000.0,
+      "quoteDate": "2026-12-02"
     },
     {
       "code": "2395",
@@ -1088,7 +1138,17 @@
         "shortBalance": 11,
         "offsetting": 1,
         "date": "2026-12-02"
-      }
+      },
+      "open": 3100.0,
+      "high": 3100.0,
+      "low": 2660.0,
+      "close": 2700.0,
+      "prevClose": 2865.0,
+      "change": -165.0,
+      "changePct": -5.76,
+      "amplitude": 15.36,
+      "volume": 682000.0,
+      "quoteDate": "2026-12-02"
     },
     {
       "code": "5536",
@@ -1110,7 +1170,17 @@
         "shortBalance": 4,
         "offsetting": 0,
         "date": "2026-12-02"
-      }
+      },
+      "open": 711.0,
+      "high": 730.0,
+      "low": 663.0,
+      "close": 674.0,
+      "prevClose": 692.0,
+      "change": -18.0,
+      "changePct": -2.6,
+      "amplitude": 9.68,
+      "volume": 596000.0,
+      "quoteDate": "2026-12-02"
     },
     {
       "code": "2441",
@@ -1327,7 +1397,17 @@
         "shortBalance": 1,
         "offsetting": 5,
         "date": "2026-12-02"
-      }
+      },
+      "open": 736.0,
+      "high": 736.0,
+      "low": 672.0,
+      "close": 681.0,
+      "prevClose": 709.0,
+      "change": -28.0,
+      "changePct": -3.95,
+      "amplitude": 9.03,
+      "volume": 1107000.0,
+      "quoteDate": "2026-12-02"
     },
     {
       "code": "2467",
@@ -1388,7 +1468,17 @@
         "shortBalance": 65,
         "offsetting": 0,
         "date": "2026-12-02"
-      }
+      },
+      "open": 88.7,
+      "high": 89.6,
+      "low": 82.5,
+      "close": 83.7,
+      "prevClose": 86.9,
+      "change": -3.2,
+      "changePct": -3.68,
+      "amplitude": 8.17,
+      "volume": 7240000.0,
+      "quoteDate": "2026-12-02"
     },
     {
       "code": "2885",
@@ -1839,7 +1929,17 @@
         "shortBalance": 18,
         "offsetting": 0,
         "date": "2026-12-02"
-      }
+      },
+      "open": 2350.0,
+      "high": 2375.0,
+      "low": 2140.0,
+      "close": 2170.0,
+      "prevClose": 2255.0,
+      "change": -85.0,
+      "changePct": -3.77,
+      "amplitude": 10.42,
+      "volume": 961000.0,
+      "quoteDate": "2026-12-02"
     },
     {
       "code": "4441",
@@ -2017,7 +2117,17 @@
         "shortBalance": 170,
         "offsetting": 0,
         "date": "2026-12-02"
-      }
+      },
+      "open": 337.0,
+      "high": 340.5,
+      "low": 307.5,
+      "close": 313.0,
+      "prevClose": 315.5,
+      "change": -2.5,
+      "changePct": -0.79,
+      "amplitude": 10.46,
+      "volume": 23950000.0,
+      "quoteDate": "2026-12-02"
     }
   ]
 }

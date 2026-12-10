@@ -1,5 +1,5 @@
 window.DATA = {
-  "generated_at": "2026-12-11T06:27:01+08:00",
+  "generated_at": "2026-12-11T07:21:50+08:00",
   "etfs": {
     "00981A": {
       "name": "主動統一台股增長",
@@ -157344,7 +157344,17 @@ window.DATA = {
                 "shortBalance": 5,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 5220.0,
+              "high": 5220.0,
+              "low": 4525.0,
+              "close": 4600.0,
+              "prevClose": 4750.0,
+              "change": -150.0,
+              "changePct": -3.16,
+              "amplitude": 14.63,
+              "volume": 1569000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2345",
@@ -157610,7 +157620,17 @@ window.DATA = {
                 "shortBalance": 304,
                 "offsetting": 7,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 859.0,
+              "high": 861.0,
+              "low": 770.0,
+              "close": 784.0,
+              "prevClose": 822.0,
+              "change": -38.0,
+              "changePct": -4.62,
+              "amplitude": 11.07,
+              "volume": 19207000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2303",
@@ -157827,7 +157847,17 @@ window.DATA = {
                 "shortBalance": 1,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 11885.0,
+              "high": 12030.0,
+              "low": 10860.0,
+              "close": 11165.0,
+              "prevClose": 11190.0,
+              "change": -25.0,
+              "changePct": -0.22,
+              "amplitude": 10.46,
+              "volume": 643000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2449",
@@ -157888,7 +157918,17 @@ window.DATA = {
                 "shortBalance": 11,
                 "offsetting": 1,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 3100.0,
+              "high": 3100.0,
+              "low": 2660.0,
+              "close": 2700.0,
+              "prevClose": 2865.0,
+              "change": -165.0,
+              "changePct": -5.76,
+              "amplitude": 15.36,
+              "volume": 682000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "8996",
@@ -157988,7 +158028,17 @@ window.DATA = {
                 "shortBalance": 74,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 176.5,
+              "high": 183.0,
+              "low": 172.5,
+              "close": 175.0,
+              "prevClose": 175.0,
+              "change": 0.0,
+              "changePct": 0.0,
+              "amplitude": 6.0,
+              "volume": 18776000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "6271",
@@ -158205,7 +158255,17 @@ window.DATA = {
                 "shortBalance": 1153,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 563.0,
+              "high": 590.0,
+              "low": 552.0,
+              "close": 564.0,
+              "prevClose": 537.0,
+              "change": 27.0,
+              "changePct": 5.03,
+              "amplitude": 7.08,
+              "volume": 50856000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "6278",
@@ -158305,7 +158365,17 @@ window.DATA = {
                 "shortBalance": 325,
                 "offsetting": 41,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 336.0,
+              "high": 340.0,
+              "low": 298.0,
+              "close": 304.0,
+              "prevClose": 325.5,
+              "change": -21.5,
+              "changePct": -6.61,
+              "amplitude": 12.9,
+              "volume": 10329000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "1560",
@@ -158405,7 +158475,17 @@ window.DATA = {
                 "shortBalance": 170,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 337.0,
+              "high": 340.5,
+              "low": 307.5,
+              "close": 313.0,
+              "prevClose": 315.5,
+              "change": -2.5,
+              "changePct": -0.79,
+              "amplitude": 10.46,
+              "volume": 23950000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2313",
@@ -158544,7 +158624,17 @@ window.DATA = {
                 "shortBalance": 28,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 921.0,
+              "high": 921.0,
+              "low": 795.0,
+              "close": 814.0,
+              "prevClose": 838.0,
+              "change": -24.0,
+              "changePct": -2.86,
+              "amplitude": 15.04,
+              "volume": 4818000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "5347",
@@ -158566,7 +158656,17 @@ window.DATA = {
                 "shortBalance": 27,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 130.5,
+              "high": 134.5,
+              "low": 123.0,
+              "close": 124.0,
+              "prevClose": 126.5,
+              "change": -2.5,
+              "changePct": -1.98,
+              "amplitude": 9.09,
+              "volume": 12713000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "1802",
@@ -168647,7 +168747,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T06:24:18+08:00",
+          "fetched_at": "2026-12-11T07:20:27+08:00",
           "count": 51,
           "self": {
             "open": 21.95,
@@ -170624,7 +170724,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:26:52+08:00",
+        "fetchedAt": "2026-12-11T07:21:44+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -347137,7 +347237,17 @@ window.DATA = {
                 "shortBalance": 1153,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 563.0,
+              "high": 590.0,
+              "low": 552.0,
+              "close": 564.0,
+              "prevClose": 537.0,
+              "change": 27.0,
+              "changePct": 5.03,
+              "amplitude": 7.08,
+              "volume": 50856000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2454",
@@ -347315,7 +347425,17 @@ window.DATA = {
                 "shortBalance": 99,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 1770.0,
+              "high": 1845.0,
+              "low": 1595.0,
+              "close": 1635.0,
+              "prevClose": 1720.0,
+              "change": -85.0,
+              "changePct": -4.94,
+              "amplitude": 14.53,
+              "volume": 4200000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2383",
@@ -347376,7 +347496,17 @@ window.DATA = {
                 "shortBalance": 5,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 5220.0,
+              "high": 5220.0,
+              "low": 4525.0,
+              "close": 4600.0,
+              "prevClose": 4750.0,
+              "change": -150.0,
+              "changePct": -3.16,
+              "amplitude": 14.63,
+              "volume": 1569000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "3017",
@@ -347827,7 +347957,17 @@ window.DATA = {
                 "shortBalance": 304,
                 "offsetting": 7,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 859.0,
+              "high": 861.0,
+              "low": 770.0,
+              "close": 784.0,
+              "prevClose": 822.0,
+              "change": -38.0,
+              "changePct": -4.62,
+              "amplitude": 11.07,
+              "volume": 19207000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "7788",
@@ -347913,7 +348053,17 @@ window.DATA = {
               "market": "TW",
               "assetType": "stock",
               "weight": 1.38,
-              "shares": 418000
+              "shares": 418000,
+              "open": 1465.0,
+              "high": 1515.0,
+              "low": 1330.0,
+              "close": 1390.0,
+              "prevClose": 1445.0,
+              "change": -55.0,
+              "changePct": -3.81,
+              "amplitude": 12.8,
+              "volume": 299000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2395",
@@ -348169,7 +348319,17 @@ window.DATA = {
                 "shortBalance": 11,
                 "offsetting": 1,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 3100.0,
+              "high": 3100.0,
+              "low": 2660.0,
+              "close": 2700.0,
+              "prevClose": 2865.0,
+              "change": -165.0,
+              "changePct": -5.76,
+              "amplitude": 15.36,
+              "volume": 682000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "5536",
@@ -348191,7 +348351,17 @@ window.DATA = {
                 "shortBalance": 4,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 711.0,
+              "high": 730.0,
+              "low": 663.0,
+              "close": 674.0,
+              "prevClose": 692.0,
+              "change": -18.0,
+              "changePct": -2.6,
+              "amplitude": 9.68,
+              "volume": 596000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2441",
@@ -348408,7 +348578,17 @@ window.DATA = {
                 "shortBalance": 1,
                 "offsetting": 5,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 736.0,
+              "high": 736.0,
+              "low": 672.0,
+              "close": 681.0,
+              "prevClose": 709.0,
+              "change": -28.0,
+              "changePct": -3.95,
+              "amplitude": 9.03,
+              "volume": 1107000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2467",
@@ -348469,7 +348649,17 @@ window.DATA = {
                 "shortBalance": 65,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 88.7,
+              "high": 89.6,
+              "low": 82.5,
+              "close": 83.7,
+              "prevClose": 86.9,
+              "change": -3.2,
+              "changePct": -3.68,
+              "amplitude": 8.17,
+              "volume": 7240000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2885",
@@ -348920,7 +349110,17 @@ window.DATA = {
                 "shortBalance": 18,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 2350.0,
+              "high": 2375.0,
+              "low": 2140.0,
+              "close": 2170.0,
+              "prevClose": 2255.0,
+              "change": -85.0,
+              "changePct": -3.77,
+              "amplitude": 10.42,
+              "volume": 961000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "4441",
@@ -349098,7 +349298,17 @@ window.DATA = {
                 "shortBalance": 170,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 337.0,
+              "high": 340.5,
+              "low": 307.5,
+              "close": 313.0,
+              "prevClose": 315.5,
+              "change": -2.5,
+              "changePct": -0.79,
+              "amplitude": 10.46,
+              "volume": 23950000.0,
+              "quoteDate": "2026-12-02"
             }
           ]
         },
@@ -359825,7 +360035,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T06:24:18+08:00",
+          "fetched_at": "2026-12-11T07:20:27+08:00",
           "count": 56,
           "self": {
             "open": 16.61,
@@ -362027,7 +362237,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:26:53+08:00",
+        "fetchedAt": "2026-12-11T07:21:44+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -453089,7 +453299,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-11T06:24:32+08:00",
+          "fetched_at": "2026-12-11T07:20:41+08:00",
           "count": 37,
           "self": {
             "open": 12.46,
@@ -453963,7 +454173,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:26:53+08:00",
+        "fetchedAt": "2026-12-11T07:21:45+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -582598,7 +582808,17 @@ window.DATA = {
                 "shortBalance": 5,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 5220.0,
+              "high": 5220.0,
+              "low": 4525.0,
+              "close": 4600.0,
+              "prevClose": 4750.0,
+              "change": -150.0,
+              "changePct": -3.16,
+              "amplitude": 14.63,
+              "volume": 1569000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "3443",
@@ -582659,7 +582879,17 @@ window.DATA = {
                 "shortBalance": 1257,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 131.5,
+              "high": 131.5,
+              "low": 118.0,
+              "close": 120.5,
+              "prevClose": 124.5,
+              "change": -4.0,
+              "changePct": -3.21,
+              "amplitude": 10.84,
+              "volume": 96812000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2454",
@@ -582954,7 +583184,17 @@ window.DATA = {
                 "shortBalance": 1,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 11885.0,
+              "high": 12030.0,
+              "low": 10860.0,
+              "close": 11165.0,
+              "prevClose": 11190.0,
+              "change": -25.0,
+              "changePct": -0.22,
+              "amplitude": 10.46,
+              "volume": 643000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "3653",
@@ -583015,7 +583255,17 @@ window.DATA = {
                 "shortBalance": 99,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 1770.0,
+              "high": 1845.0,
+              "low": 1595.0,
+              "close": 1635.0,
+              "prevClose": 1720.0,
+              "change": -85.0,
+              "changePct": -4.94,
+              "amplitude": 14.53,
+              "volume": 4200000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "7769",
@@ -583076,7 +583326,17 @@ window.DATA = {
                 "shortBalance": 172,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 1825.0,
+              "high": 1845.0,
+              "low": 1625.0,
+              "close": 1665.0,
+              "prevClose": 1680.0,
+              "change": -15.0,
+              "changePct": -0.89,
+              "amplitude": 13.1,
+              "volume": 5458000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2408",
@@ -583176,7 +583436,17 @@ window.DATA = {
                 "shortBalance": 304,
                 "offsetting": 7,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 859.0,
+              "high": 861.0,
+              "low": 770.0,
+              "close": 784.0,
+              "prevClose": 822.0,
+              "change": -38.0,
+              "changePct": -4.62,
+              "amplitude": 11.07,
+              "volume": 19207000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "3231",
@@ -583276,7 +583546,17 @@ window.DATA = {
                 "shortBalance": 74,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 176.5,
+              "high": 183.0,
+              "low": 172.5,
+              "close": 175.0,
+              "prevClose": 175.0,
+              "change": 0.0,
+              "changePct": 0.0,
+              "amplitude": 6.0,
+              "volume": 18776000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "8210",
@@ -583844,7 +584124,17 @@ window.DATA = {
                 "shortBalance": 212,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 1900.0,
+              "high": 1915.0,
+              "low": 1740.0,
+              "close": 1770.0,
+              "prevClose": 1830.0,
+              "change": -60.0,
+              "changePct": -3.28,
+              "amplitude": 9.56,
+              "volume": 3823000.0,
+              "quoteDate": "2026-12-02"
             }
           ]
         },
@@ -592545,7 +592835,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T06:24:32+08:00",
+          "fetched_at": "2026-12-11T07:20:41+08:00",
           "count": 45,
           "self": {
             "open": 12.95,
@@ -594310,7 +594600,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:26:54+08:00",
+        "fetchedAt": "2026-12-11T07:21:45+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -750553,7 +750843,17 @@ window.DATA = {
                 "shortBalance": 5,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 5220.0,
+              "high": 5220.0,
+              "low": 4525.0,
+              "close": 4600.0,
+              "prevClose": 4750.0,
+              "change": -150.0,
+              "changePct": -3.16,
+              "amplitude": 14.63,
+              "volume": 1569000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "3665",
@@ -750614,7 +750914,17 @@ window.DATA = {
                 "shortBalance": 1,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 11885.0,
+              "high": 12030.0,
+              "low": 10860.0,
+              "close": 11165.0,
+              "prevClose": 11190.0,
+              "change": -25.0,
+              "changePct": -0.22,
+              "amplitude": 10.46,
+              "volume": 643000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2368",
@@ -750870,7 +751180,17 @@ window.DATA = {
                 "shortBalance": 18,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 2350.0,
+              "high": 2375.0,
+              "low": 2140.0,
+              "close": 2170.0,
+              "prevClose": 2255.0,
+              "change": -85.0,
+              "changePct": -3.77,
+              "amplitude": 10.42,
+              "volume": 961000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2891",
@@ -751009,7 +751329,17 @@ window.DATA = {
                 "shortBalance": 28,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 921.0,
+              "high": 921.0,
+              "low": 795.0,
+              "close": 814.0,
+              "prevClose": 838.0,
+              "change": -24.0,
+              "changePct": -2.86,
+              "amplitude": 15.04,
+              "volume": 4818000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "6488",
@@ -751031,7 +751361,17 @@ window.DATA = {
                 "shortBalance": 140,
                 "offsetting": 1,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 641.0,
+              "high": 642.0,
+              "low": 560.0,
+              "close": 565.0,
+              "prevClose": 618.0,
+              "change": -53.0,
+              "changePct": -8.58,
+              "amplitude": 13.27,
+              "volume": 15994000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2301",
@@ -751365,7 +751705,17 @@ window.DATA = {
                 "shortBalance": 172,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 1825.0,
+              "high": 1845.0,
+              "low": 1625.0,
+              "close": 1665.0,
+              "prevClose": 1680.0,
+              "change": -15.0,
+              "changePct": -0.89,
+              "amplitude": 13.1,
+              "volume": 5458000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "6515",
@@ -751582,7 +751932,17 @@ window.DATA = {
                 "shortBalance": 7,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 817.0,
+              "high": 831.0,
+              "low": 801.0,
+              "close": 817.0,
+              "prevClose": 818.0,
+              "change": -1.0,
+              "changePct": -0.12,
+              "amplitude": 3.67,
+              "volume": 1959000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "4958",
@@ -751838,7 +752198,17 @@ window.DATA = {
                 "shortBalance": 1,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 290.0,
+              "high": 290.0,
+              "low": 278.5,
+              "close": 283.0,
+              "prevClose": 288.0,
+              "change": -5.0,
+              "changePct": -1.74,
+              "amplitude": 3.99,
+              "volume": 1421000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "3264",
@@ -751860,7 +752230,17 @@ window.DATA = {
                 "shortBalance": 74,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 176.5,
+              "high": 183.0,
+              "low": 172.5,
+              "close": 175.0,
+              "prevClose": 175.0,
+              "change": 0.0,
+              "changePct": 0.0,
+              "amplitude": 6.0,
+              "volume": 18776000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "6669",
@@ -762448,7 +762828,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T06:24:33+08:00",
+          "fetched_at": "2026-12-11T07:20:42+08:00",
           "count": 57,
           "self": {
             "open": 11.34,
@@ -764689,7 +765069,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:26:55+08:00",
+        "fetchedAt": "2026-12-11T07:21:46+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -940323,7 +940703,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T06:24:33+08:00",
+          "fetched_at": "2026-12-11T07:20:42+08:00",
           "count": 52,
           "self": {
             "open": 92.75,
@@ -942373,7 +942753,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:26:55+08:00",
+        "fetchedAt": "2026-12-11T07:21:46+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -1192814,7 +1193194,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T06:24:33+08:00",
+          "fetched_at": "2026-12-11T07:20:42+08:00",
           "count": 74,
           "self": {
             "open": 53.7,
@@ -1195708,7 +1196088,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:26:56+08:00",
+        "fetchedAt": "2026-12-11T07:21:46+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -1370473,7 +1370853,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T06:24:34+08:00",
+          "fetched_at": "2026-12-11T07:20:42+08:00",
           "count": 51,
           "self": {
             "open": 47.09,
@@ -1372541,7 +1372921,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:26:56+08:00",
+        "fetchedAt": "2026-12-11T07:21:47+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -1470189,7 +1470569,17 @@ window.DATA = {
                 "shortBalance": 212,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 1900.0,
+              "high": 1915.0,
+              "low": 1740.0,
+              "close": 1770.0,
+              "prevClose": 1830.0,
+              "change": -60.0,
+              "changePct": -3.28,
+              "amplitude": 9.56,
+              "volume": 3823000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2885",
@@ -1470650,7 +1471040,17 @@ window.DATA = {
                 "shortBalance": 27,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 130.5,
+              "high": 134.5,
+              "low": 123.0,
+              "close": 124.0,
+              "prevClose": 126.5,
+              "change": -2.5,
+              "changePct": -1.98,
+              "amplitude": 9.09,
+              "volume": 12713000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2892",
@@ -1476842,7 +1477242,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T06:24:34+08:00",
+          "fetched_at": "2026-12-11T07:20:43+08:00",
           "count": 31,
           "self": {
             "open": 28.55,
@@ -1478117,7 +1478517,7 @@ window.DATA = {
           "公司治理及ESG"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:26:57+08:00",
+        "fetchedAt": "2026-12-11T07:21:47+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -1576663,7 +1577063,17 @@ window.DATA = {
                 "shortBalance": 5,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 5220.0,
+              "high": 5220.0,
+              "low": 4525.0,
+              "close": 4600.0,
+              "prevClose": 4750.0,
+              "change": -150.0,
+              "changePct": -3.16,
+              "amplitude": 14.63,
+              "volume": 1569000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "3008",
@@ -1577114,7 +1577524,17 @@ window.DATA = {
                 "shortBalance": 304,
                 "offsetting": 7,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 859.0,
+              "high": 861.0,
+              "low": 770.0,
+              "close": 784.0,
+              "prevClose": 822.0,
+              "change": -38.0,
+              "changePct": -4.62,
+              "amplitude": 11.07,
+              "volume": 19207000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "6770",
@@ -1577253,7 +1577673,17 @@ window.DATA = {
                 "shortBalance": 172,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 1825.0,
+              "high": 1845.0,
+              "low": 1625.0,
+              "close": 1665.0,
+              "prevClose": 1680.0,
+              "change": -15.0,
+              "changePct": -0.89,
+              "amplitude": 13.1,
+              "volume": 5458000.0,
+              "quoteDate": "2026-12-02"
             }
           ]
         },
@@ -1583254,7 +1583684,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T06:24:34+08:00",
+          "fetched_at": "2026-12-11T07:20:43+08:00",
           "count": 31,
           "self": {
             "open": 40.81,
@@ -1584500,7 +1584930,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:26:58+08:00",
+        "fetchedAt": "2026-12-11T07:21:48+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -1714753,7 +1715183,17 @@ window.DATA = {
                 "shortBalance": 7,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 817.0,
+              "high": 831.0,
+              "low": 801.0,
+              "close": 817.0,
+              "prevClose": 818.0,
+              "change": -1.0,
+              "changePct": -0.12,
+              "amplitude": 3.67,
+              "volume": 1959000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "5871",
@@ -1715399,7 +1715839,17 @@ window.DATA = {
                 "shortBalance": 1,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 290.0,
+              "high": 290.0,
+              "low": 278.5,
+              "close": 283.0,
+              "prevClose": 288.0,
+              "change": -5.0,
+              "changePct": -1.74,
+              "amplitude": 3.99,
+              "volume": 1421000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "6670",
@@ -1723773,7 +1724223,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T06:24:35+08:00",
+          "fetched_at": "2026-12-11T07:20:43+08:00",
           "count": 41,
           "self": {
             "open": 27.36,
@@ -1725442,7 +1725892,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:26:58+08:00",
+        "fetchedAt": "2026-12-11T07:21:48+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -1886476,7 +1886926,17 @@ window.DATA = {
                 "shortBalance": 1,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 11885.0,
+              "high": 12030.0,
+              "low": 10860.0,
+              "close": 11165.0,
+              "prevClose": 11190.0,
+              "change": -25.0,
+              "changePct": -0.22,
+              "amplitude": 10.46,
+              "volume": 643000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "5880",
@@ -1886654,7 +1887114,17 @@ window.DATA = {
                 "shortBalance": 212,
                 "offsetting": 0,
                 "date": "2026-12-02"
-              }
+              },
+              "open": 1900.0,
+              "high": 1915.0,
+              "low": 1740.0,
+              "close": 1770.0,
+              "prevClose": 1830.0,
+              "change": -60.0,
+              "changePct": -3.28,
+              "amplitude": 9.56,
+              "volume": 3823000.0,
+              "quoteDate": "2026-12-02"
             },
             {
               "code": "2344",
@@ -1896746,7 +1897216,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T06:24:35+08:00",
+          "fetched_at": "2026-12-11T07:20:44+08:00",
           "count": 51,
           "self": {
             "open": 33.6,
@@ -1898772,7 +1899242,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:26:59+08:00",
+        "fetchedAt": "2026-12-11T07:21:48+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -2067030,7 +2067500,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T06:24:42+08:00",
+          "fetched_at": "2026-12-11T07:20:51+08:00",
           "count": 51,
           "self": {
             "open": 208.0,
@@ -2069070,7 +2069540,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:27:00+08:00",
+        "fetchedAt": "2026-12-11T07:21:49+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -2076489,7 +2076959,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T06:24:43+08:00",
+          "fetched_at": "2026-12-11T07:20:51+08:00",
           "count": 5,
           "self": {
             "open": 25.24,
@@ -2076619,7 +2077089,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:27:01+08:00",
+        "fetchedAt": "2026-12-11T07:21:49+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -2130170,7 +2130640,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-11T06:24:42+08:00",
+          "fetched_at": "2026-12-11T07:20:51+08:00",
           "count": 31,
           "self": {
             "open": 65.15,
@@ -2130815,7 +2131285,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T06:26:59+08:00",
+        "fetchedAt": "2026-12-11T07:21:49+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",

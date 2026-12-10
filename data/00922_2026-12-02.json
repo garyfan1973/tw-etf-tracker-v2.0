@@ -1626,7 +1626,17 @@
         "shortBalance": 1,
         "offsetting": 0,
         "date": "2026-12-02"
-      }
+      },
+      "open": 11885.0,
+      "high": 12030.0,
+      "low": 10860.0,
+      "close": 11165.0,
+      "prevClose": 11190.0,
+      "change": -25.0,
+      "changePct": -0.22,
+      "amplitude": 10.46,
+      "volume": 643000.0,
+      "quoteDate": "2026-12-02"
     },
     {
       "code": "5880",
@@ -1804,7 +1814,17 @@
         "shortBalance": 212,
         "offsetting": 0,
         "date": "2026-12-02"
-      }
+      },
+      "open": 1900.0,
+      "high": 1915.0,
+      "low": 1740.0,
+      "close": 1770.0,
+      "prevClose": 1830.0,
+      "change": -60.0,
+      "changePct": -3.28,
+      "amplitude": 9.56,
+      "volume": 3823000.0,
+      "quoteDate": "2026-12-02"
     },
     {
       "code": "2344",
