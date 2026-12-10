@@ -1,5 +1,5 @@
 window.DATA = {
-  "generated_at": "2026-12-10T07:21:58+08:00",
+  "generated_at": "2026-12-10T17:33:40+08:00",
   "etfs": {
     "00981A": {
       "name": "主動統一台股增長",
@@ -166810,7 +166810,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-10T07:20:36+08:00",
+          "fetched_at": "2026-12-10T17:30:52+08:00",
           "count": 51,
           "self": {
             "open": 21.04,
@@ -168787,7 +168787,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-10T07:21:54+08:00",
+        "fetchedAt": "2026-12-10T17:33:19+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -168948,6 +168948,11 @@ window.DATA = {
             "date": "2026-12-09",
             "nav": 21.16,
             "premiumPct": -0.47
+          },
+          {
+            "date": "2026-12-10",
+            "nav": 21.54,
+            "premiumPct": 0.19
           }
         ]
       },
@@ -355946,7 +355951,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-10T07:20:37+08:00",
+          "fetched_at": "2026-12-10T17:30:52+08:00",
           "count": 56,
           "self": {
             "open": 16.2,
@@ -358144,11 +358149,11 @@ window.DATA = {
         "fundSizeHundredMillion": 394.58,
         "beneficiaryTenThousands": 18.19,
         "tags": [
-          "大型權值",
-          "中小型權值"
+          "中小型權值",
+          "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-10T07:21:54+08:00",
+        "fetchedAt": "2026-12-10T17:33:19+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -358309,6 +358314,11 @@ window.DATA = {
             "date": "2026-12-09",
             "nav": 16.04,
             "premiumPct": -0.25
+          },
+          {
+            "date": "2026-12-10",
+            "nav": 16.3,
+            "premiumPct": -0.12
           }
         ]
       },
@@ -448246,7 +448256,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-08",
-          "fetched_at": "2026-12-10T07:20:50+08:00",
+          "fetched_at": "2026-12-10T17:31:12+08:00",
           "count": 41,
           "self": {
             "open": 12.4,
@@ -449216,7 +449226,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-10T07:21:54+08:00",
+        "fetchedAt": "2026-12-10T17:33:21+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -449372,6 +449382,11 @@ window.DATA = {
             "date": "2026-12-08",
             "nav": 12.66,
             "premiumPct": -1.74
+          },
+          {
+            "date": "2026-12-09",
+            "nav": 12.57,
+            "premiumPct": -1.27
           }
         ]
       },
@@ -586134,7 +586149,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-10T07:20:50+08:00",
+          "fetched_at": "2026-12-10T17:31:13+08:00",
           "count": 45,
           "self": {
             "open": 12.27,
@@ -587899,7 +587914,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-10T07:21:55+08:00",
+        "fetchedAt": "2026-12-10T17:33:22+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -588060,6 +588075,11 @@ window.DATA = {
             "date": "2026-12-09",
             "nav": 12.4,
             "premiumPct": 0.0
+          },
+          {
+            "date": "2026-12-10",
+            "nav": 12.59,
+            "premiumPct": -0.08
           }
         ]
       },
@@ -754029,7 +754049,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-10T07:20:51+08:00",
+          "fetched_at": "2026-12-10T17:31:13+08:00",
           "count": 55,
           "self": {
             "open": 10.94,
@@ -756176,7 +756196,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-10T07:21:55+08:00",
+        "fetchedAt": "2026-12-10T17:33:23+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -929795,7 +929815,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-10T07:20:51+08:00",
+          "fetched_at": "2026-12-10T17:31:13+08:00",
           "count": 52,
           "self": {
             "open": 90.15,
@@ -931845,7 +931865,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-10T07:21:55+08:00",
+        "fetchedAt": "2026-12-10T17:33:30+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -932006,6 +932026,11 @@ window.DATA = {
             "date": "2026-12-09",
             "nav": 90.44,
             "premiumPct": 0.01
+          },
+          {
+            "date": "2026-12-10",
+            "nav": 90.91,
+            "premiumPct": 0.21
           }
         ]
       },
@@ -1179413,7 +1179438,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-10T07:20:51+08:00",
+          "fetched_at": "2026-12-10T17:31:14+08:00",
           "count": 74,
           "self": {
             "open": 52.4,
@@ -1182307,7 +1182332,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-10T07:21:56+08:00",
+        "fetchedAt": "2026-12-10T17:33:30+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -1182468,6 +1182493,11 @@ window.DATA = {
             "date": "2026-12-09",
             "nav": 52.59,
             "premiumPct": -0.17
+          },
+          {
+            "date": "2026-12-10",
+            "nav": 52.82,
+            "premiumPct": -0.04
           }
         ]
       },
@@ -1355067,7 +1355097,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-10T07:20:52+08:00",
+          "fetched_at": "2026-12-10T17:31:14+08:00",
           "count": 51,
           "self": {
             "open": 46.4,
@@ -1357135,7 +1357165,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-10T07:21:56+08:00",
+        "fetchedAt": "2026-12-10T17:33:31+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -1357296,6 +1357326,11 @@ window.DATA = {
             "date": "2026-12-09",
             "nav": 46.26,
             "premiumPct": -0.02
+          },
+          {
+            "date": "2026-12-10",
+            "nav": 46.66,
+            "premiumPct": 0.39
           }
         ]
       },
@@ -1460245,7 +1460280,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-10T07:20:52+08:00",
+          "fetched_at": "2026-12-10T17:31:14+08:00",
           "count": 31,
           "self": {
             "open": 28.31,
@@ -1461516,11 +1461551,11 @@ window.DATA = {
         "fundSizeHundredMillion": 5769.02,
         "beneficiaryTenThousands": 182.81,
         "tags": [
-          "公司治理及ESG",
-          "高股息"
+          "高股息",
+          "公司治理及ESG"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-10T07:21:56+08:00",
+        "fetchedAt": "2026-12-10T17:33:31+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -1565483,7 +1565518,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-10T07:20:52+08:00",
+          "fetched_at": "2026-12-10T17:31:15+08:00",
           "count": 31,
           "self": {
             "open": 39.77,
@@ -1566729,7 +1566764,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-10T07:21:57+08:00",
+        "fetchedAt": "2026-12-10T17:33:32+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -1704423,7 +1704458,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-10T07:20:52+08:00",
+          "fetched_at": "2026-12-10T17:31:15+08:00",
           "count": 41,
           "self": {
             "open": 27.26,
@@ -1706092,7 +1706127,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-10T07:21:57+08:00",
+        "fetchedAt": "2026-12-10T17:33:34+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -1875425,7 +1875460,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-10T07:20:53+08:00",
+          "fetched_at": "2026-12-10T17:31:15+08:00",
           "count": 51,
           "self": {
             "open": 32.94,
@@ -1877451,7 +1877486,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-10T07:21:57+08:00",
+        "fetchedAt": "2026-12-10T17:33:35+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -2043704,7 +2043739,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-10T07:21:00+08:00",
+          "fetched_at": "2026-12-10T17:31:23+08:00",
           "count": 51,
           "self": {
             "open": 203.0,
@@ -2045744,7 +2045779,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-10T05:22:08+08:00",
+        "fetchedAt": "2026-12-10T17:33:37+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -2045905,6 +2045940,11 @@ window.DATA = {
             "date": "2026-12-09",
             "nav": 203.48,
             "premiumPct": -0.19
+          },
+          {
+            "date": "2026-12-10",
+            "nav": 204.54,
+            "premiumPct": 0.54
           }
         ]
       },
@@ -2053039,7 +2053079,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-10T07:21:00+08:00",
+          "fetched_at": "2026-12-10T17:31:23+08:00",
           "count": 5,
           "self": {
             "open": 24.09,
@@ -2053169,7 +2053209,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-09T23:32:08+08:00",
+        "fetchedAt": "2026-12-10T17:33:37+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -2053330,6 +2053370,11 @@ window.DATA = {
             "date": "2026-12-09",
             "nav": 24.23,
             "premiumPct": -0.33
+          },
+          {
+            "date": "2026-12-10",
+            "nav": 24.55,
+            "premiumPct": 0.08
           }
         ]
       },
@@ -2106712,6 +2106757,624 @@ window.DATA = {
               "shares": 9
             }
           ]
+        },
+        {
+          "date": "2026-12-09",
+          "fetched_at": "2026-12-10T17:31:23+08:00",
+          "count": 31,
+          "self": {
+            "open": 65.15,
+            "high": 65.25,
+            "low": 64.05,
+            "close": 64.25,
+            "prevClose": 66.95,
+            "change": -2.7,
+            "changePct": -4.03,
+            "amplitude": 1.79,
+            "volume": 10029571.0,
+            "quoteDate": "2026-12-09"
+          },
+          "selfInstitutional": {
+            "foreign": -5237460,
+            "trust": 0,
+            "dealer": -885772,
+            "total": -6123232,
+            "date": "2026-12-09"
+          },
+          "selfMargin": {
+            "marginBuy": 328,
+            "marginSell": 88,
+            "marginCashRedemption": 1,
+            "marginPrevBalance": 7931,
+            "marginBalance": 8170,
+            "shortBuy": 8,
+            "shortSell": 12,
+            "shortStockRedemption": 0,
+            "shortPrevBalance": 76,
+            "shortBalance": 80,
+            "offsetting": 2,
+            "date": "2026-12-09"
+          },
+          "holdings": [
+            {
+              "code": "AVGO",
+              "name": "Broadcom",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 10.69,
+              "shares": 726719,
+              "open": 311.56,
+              "high": 318.05,
+              "low": 306.69,
+              "close": 316.37,
+              "prevClose": 312.04,
+              "change": 4.33,
+              "changePct": 1.39,
+              "amplitude": 3.64,
+              "volume": 36999500,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "NVDA",
+              "name": "NVIDIA",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 9.03,
+              "shares": 1462789,
+              "open": 129.96,
+              "high": 134.39,
+              "low": 128.76,
+              "close": 132.82,
+              "prevClose": 129.86,
+              "change": 2.96,
+              "changePct": 2.28,
+              "amplitude": 4.34,
+              "volume": 269721500,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "MU",
+              "name": "Micron",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 7.71,
+              "shares": 224311,
+              "open": 664.65,
+              "high": 739.76,
+              "low": 664.01,
+              "close": 739.08,
+              "prevClose": 665.15,
+              "change": 73.93,
+              "changePct": 11.11,
+              "amplitude": 11.39,
+              "volume": 49960000,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "TXN",
+              "name": "Texas Instruments",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 5.46,
+              "shares": 412626,
+              "open": 275.53,
+              "high": 284.67,
+              "low": 274.56,
+              "close": 284.52,
+              "prevClose": 276.17,
+              "change": 8.35,
+              "changePct": 3.02,
+              "amplitude": 3.66,
+              "volume": 5626100,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "ADI",
+              "name": "Analog Devices",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 4.77,
+              "shares": 297283,
+              "open": 335.56,
+              "high": 345.63,
+              "low": 332.11,
+              "close": 345.51,
+              "prevClose": 338.2,
+              "change": 7.31,
+              "changePct": 2.16,
+              "amplitude": 4.0,
+              "volume": 4081400,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "QCOM",
+              "name": "QUALCOMM",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 4.73,
+              "shares": 631500,
+              "open": 155.84,
+              "high": 161.08,
+              "low": 153.5,
+              "close": 160.97,
+              "prevClose": 156.7,
+              "change": 4.27,
+              "changePct": 2.72,
+              "amplitude": 4.84,
+              "volume": 7345600,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "AMD",
+              "name": "AMD",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 4.66,
+              "shares": 228710,
+              "open": 415.85,
+              "high": 438.28,
+              "low": 414.67,
+              "close": 437.85,
+              "prevClose": 418.96,
+              "change": 18.89,
+              "changePct": 4.51,
+              "amplitude": 5.64,
+              "volume": 24143300,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "TSM",
+              "name": "TSMC(ADR)",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 4.11,
+              "shares": 259217,
+              "open": 338.88,
+              "high": 342.3,
+              "low": 332.3,
+              "close": 341.43,
+              "prevClose": 337.64,
+              "change": 3.79,
+              "changePct": 1.12,
+              "amplitude": 2.96,
+              "volume": 15707400,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "KLAC",
+              "name": "KLA",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 4.1,
+              "shares": 613612,
+              "open": 137.29,
+              "high": 144.17,
+              "low": 136.87,
+              "close": 143.6,
+              "prevClose": 139.71,
+              "change": 3.89,
+              "changePct": 2.78,
+              "amplitude": 5.23,
+              "volume": 8334400,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "ASML",
+              "name": "ASML Holding",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.86,
+              "shares": 63477,
+              "open": 1297.2,
+              "high": 1315.62,
+              "low": 1277.96,
+              "close": 1309.24,
+              "prevClose": 1329.57,
+              "change": -20.33,
+              "changePct": -1.53,
+              "amplitude": 2.83,
+              "volume": 2102100,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "MPWR",
+              "name": "Monolithic Power Systems",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.79,
+              "shares": 60035,
+              "open": 1291.54,
+              "high": 1359.89,
+              "low": 1287.61,
+              "close": 1357.8,
+              "prevClose": 1299.29,
+              "change": 58.51,
+              "changePct": 4.5,
+              "amplitude": 5.56,
+              "volume": 519100,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "NXPI",
+              "name": "NXP Semiconductors",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.75,
+              "shares": 308052,
+              "open": 252.13,
+              "high": 262.2,
+              "low": 250.14,
+              "close": 262.06,
+              "prevClose": 255.08,
+              "change": 6.98,
+              "changePct": 2.74,
+              "amplitude": 4.73,
+              "volume": 3647000,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "MRVL",
+              "name": "Marvell",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.64,
+              "shares": 508637,
+              "open": 146.14,
+              "high": 154.07,
+              "low": 146.05,
+              "close": 153.88,
+              "prevClose": 146.79,
+              "change": 7.09,
+              "changePct": 4.83,
+              "amplitude": 5.46,
+              "volume": 18351100,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "AMAT",
+              "name": "Applied Materials",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.56,
+              "shares": 234862,
+              "open": 311.71,
+              "high": 326.23,
+              "low": 310.7,
+              "close": 325.98,
+              "prevClose": 316.38,
+              "change": 9.6,
+              "changePct": 3.03,
+              "amplitude": 4.91,
+              "volume": 5610000,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "INTC",
+              "name": "Intel",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.22,
+              "shares": 1202750,
+              "open": 54.71,
+              "high": 57.61,
+              "low": 54.62,
+              "close": 57.55,
+              "prevClose": 55.35,
+              "change": 2.2,
+              "changePct": 3.97,
+              "amplitude": 5.4,
+              "volume": 83644900,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "LRCX",
+              "name": "Lam Research",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.18,
+              "shares": 357087,
+              "open": 185.62,
+              "high": 191.94,
+              "low": 183.86,
+              "close": 191.72,
+              "prevClose": 188.97,
+              "change": 2.75,
+              "changePct": 1.46,
+              "amplitude": 4.28,
+              "volume": 12461100,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "COHR",
+              "name": "Coherent",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 2.68,
+              "shares": 239223,
+              "open": 225.9,
+              "high": 244.07,
+              "low": 225.32,
+              "close": 240.76,
+              "prevClose": 230.5,
+              "change": 10.26,
+              "changePct": 4.45,
+              "amplitude": 8.13,
+              "volume": 5615500,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "TER",
+              "name": "Teradyne",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 2.03,
+              "shares": 190981,
+              "open": 219.49,
+              "high": 228.73,
+              "low": 216.35,
+              "close": 228.66,
+              "prevClose": 221.44,
+              "change": 7.22,
+              "changePct": 3.26,
+              "amplitude": 5.59,
+              "volume": 2152100,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "ALAB",
+              "name": "Astera Labs",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.89,
+              "shares": 211924,
+              "open": 180.59,
+              "high": 192.4,
+              "low": 179.82,
+              "close": 192.18,
+              "prevClose": 181.2,
+              "change": 10.98,
+              "changePct": 6.06,
+              "amplitude": 6.94,
+              "volume": 3351200,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "MCHP",
+              "name": "Microchip Technology",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.88,
+              "shares": 663324,
+              "open": 58.55,
+              "high": 61.11,
+              "low": 58.27,
+              "close": 60.91,
+              "prevClose": 58.6,
+              "change": 2.31,
+              "changePct": 3.94,
+              "amplitude": 4.85,
+              "volume": 11639400,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "ON",
+              "name": "ON Semiconductor",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.43,
+              "shares": 475572,
+              "open": 61.79,
+              "high": 64.58,
+              "low": 61.7,
+              "close": 64.49,
+              "prevClose": 62.22,
+              "change": 2.27,
+              "changePct": 3.65,
+              "amplitude": 4.63,
+              "volume": 7899800,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "ARM",
+              "name": "Arm",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.33,
+              "shares": 177582,
+              "open": 152.61,
+              "high": 161.33,
+              "low": 152.29,
+              "close": 161.14,
+              "prevClose": 153.43,
+              "change": 7.71,
+              "changePct": 5.03,
+              "amplitude": 5.89,
+              "volume": 3568500,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "Q",
+              "name": "Qnity",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.32,
+              "shares": 255563,
+              "open": 108.35,
+              "high": 111.99,
+              "low": 107.62,
+              "close": 111.05,
+              "prevClose": 109.83,
+              "change": 1.22,
+              "changePct": 1.11,
+              "amplitude": 3.98,
+              "volume": 1231500,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "ENTG",
+              "name": "Entegris",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.28,
+              "shares": 186656,
+              "open": 144.67,
+              "high": 148.27,
+              "low": 139.79,
+              "close": 147.39,
+              "prevClose": 147.31,
+              "change": 0.08,
+              "changePct": 0.05,
+              "amplitude": 5.76,
+              "volume": 2652200,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "GFS",
+              "name": "GlobalFoundries",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.2,
+              "shares": 670277,
+              "open": 37.29,
+              "high": 38.99,
+              "low": 37.15,
+              "close": 38.64,
+              "prevClose": 37.29,
+              "change": 1.35,
+              "changePct": 3.62,
+              "amplitude": 4.93,
+              "volume": 2857900,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "LSCC",
+              "name": "Lattice Semiconductor",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.1,
+              "shares": 169490,
+              "open": 135.63,
+              "high": 140.82,
+              "low": 135.63,
+              "close": 139.43,
+              "prevClose": 138.87,
+              "change": 0.56,
+              "changePct": 0.4,
+              "amplitude": 3.74,
+              "volume": 4614700,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "CRDO",
+              "name": "Credo",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.01,
+              "shares": 229576,
+              "open": 90.11,
+              "high": 94.48,
+              "low": 89.61,
+              "close": 94.24,
+              "prevClose": 90.85,
+              "change": 3.39,
+              "changePct": 3.73,
+              "amplitude": 5.36,
+              "volume": 5949900,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "MTSI",
+              "name": "MACOM Technology Solutions",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 0.99,
+              "shares": 93293,
+              "open": 218.21,
+              "high": 229.62,
+              "low": 214.6,
+              "close": 229.32,
+              "prevClose": 220.12,
+              "change": 9.2,
+              "changePct": 4.18,
+              "amplitude": 6.82,
+              "volume": 725400,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "TSEM",
+              "name": "Tower Semiconductor",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 0.79,
+              "shares": 130708,
+              "open": 123.79,
+              "high": 129.83,
+              "low": 123.18,
+              "close": 129.74,
+              "prevClose": 124.99,
+              "change": 4.75,
+              "changePct": 3.8,
+              "amplitude": 5.32,
+              "volume": 1693700,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "SITM",
+              "name": "SiTime",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 0.69,
+              "shares": 104512,
+              "open": 132.06,
+              "high": 142.3,
+              "low": 132.06,
+              "close": 141.69,
+              "prevClose": 133.64,
+              "change": 8.05,
+              "changePct": 6.02,
+              "amplitude": 7.66,
+              "volume": 1325900,
+              "currency": "USD",
+              "quoteDate": "2026-12-09"
+            },
+            {
+              "code": "",
+              "name": "小型那斯達克100指數 2026/12",
+              "market": "",
+              "assetType": "stock",
+              "weight": 0.22,
+              "shares": 9
+            }
+          ]
         }
       ],
       "dividends": [
@@ -2106738,11 +2107401,11 @@ window.DATA = {
         "fundSizeHundredMillion": 685.85,
         "beneficiaryTenThousands": 20.95,
         "tags": [
-          "科技主題型",
-          "大型權值"
+          "大型權值",
+          "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-10T05:22:08+08:00",
+        "fetchedAt": "2026-12-10T17:33:36+08:00",
         "navHistory": [
           {
             "date": "2026-10-27",
@@ -2106898,6 +2107561,11 @@ window.DATA = {
             "date": "2026-12-08",
             "nav": 65.23,
             "premiumPct": 2.64
+          },
+          {
+            "date": "2026-12-09",
+            "nav": 67.48,
+            "premiumPct": -4.79
           }
         ]
       },
