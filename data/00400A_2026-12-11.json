@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "fetched_at": "2026-12-11T19:30:55+08:00",
+  "fetched_at": "2026-12-11T20:31:04+08:00",
   "count": 59,
   "self": {
     "open": 10.52,
@@ -81,9 +81,9 @@
       "quoteDate": "2026-12-11",
       "inst": {
         "foreign": -1551303,
-        "trust": -427157,
+        "trust": -430157,
         "dealer": -196161,
-        "total": -2174621,
+        "total": -2177621,
         "date": "2026-12-11"
       },
       "margin": {
@@ -159,9 +159,9 @@
       "quoteDate": "2026-12-11",
       "inst": {
         "foreign": 53125,
-        "trust": 323781,
+        "trust": 329707,
         "dealer": -3886,
-        "total": 373020,
+        "total": 378946,
         "date": "2026-12-11"
       },
       "margin": {
@@ -198,9 +198,9 @@
       "quoteDate": "2026-12-11",
       "inst": {
         "foreign": 118623,
-        "trust": -212000,
+        "trust": -279000,
         "dealer": -46939,
-        "total": -140316,
+        "total": -207316,
         "date": "2026-12-11"
       },
       "margin": {
@@ -276,9 +276,9 @@
       "quoteDate": "2026-12-11",
       "inst": {
         "foreign": 3323,
-        "trust": -23818,
+        "trust": -42818,
         "dealer": 332,
-        "total": -20163,
+        "total": -39163,
         "date": "2026-12-11"
       },
       "margin": {
@@ -315,9 +315,9 @@
       "quoteDate": "2026-12-11",
       "inst": {
         "foreign": 214180,
-        "trust": 12000,
+        "trust": 22000,
         "dealer": -141954,
-        "total": 84226,
+        "total": 94226,
         "date": "2026-12-11"
       },
       "margin": {
@@ -457,9 +457,9 @@
       "quoteDate": "2026-12-11",
       "inst": {
         "foreign": 158899,
-        "trust": -481586,
+        "trust": -480586,
         "dealer": -33718,
-        "total": -356405,
+        "total": -355405,
         "date": "2026-12-11"
       },
       "margin": {
@@ -496,9 +496,9 @@
       "quoteDate": "2026-12-11",
       "inst": {
         "foreign": 407340,
-        "trust": -29000,
+        "trust": -24000,
         "dealer": -85459,
-        "total": 292881,
+        "total": 297881,
         "date": "2026-12-11"
       },
       "margin": {
@@ -645,9 +645,9 @@
       "quoteDate": "2026-12-11",
       "inst": {
         "foreign": -821212,
-        "trust": -1899589,
+        "trust": -2340589,
         "dealer": -275967,
-        "total": -2996768,
+        "total": -3437768,
         "date": "2026-12-11"
       },
       "margin": {
@@ -1099,9 +1099,9 @@
       "quoteDate": "2026-12-11",
       "inst": {
         "foreign": -108762,
-        "trust": 2015,
+        "trust": 21015,
         "dealer": 3524,
-        "total": -103223,
+        "total": -84223,
         "date": "2026-12-11"
       },
       "margin": {
@@ -1138,9 +1138,9 @@
       "quoteDate": "2026-12-11",
       "inst": {
         "foreign": -2291344,
-        "trust": 83000,
+        "trust": 1569000,
         "dealer": -321247,
-        "total": -2529591,
+        "total": -1043591,
         "date": "2026-12-11"
       },
       "margin": {
@@ -1209,9 +1209,9 @@
       "quoteDate": "2026-12-11",
       "inst": {
         "foreign": -301838,
-        "trust": 103000,
+        "trust": 103700,
         "dealer": -4686,
-        "total": -203524,
+        "total": -202824,
         "date": "2026-12-11"
       },
       "margin": {
@@ -1436,9 +1436,9 @@
       "quoteDate": "2026-12-11",
       "inst": {
         "foreign": 23764,
-        "trust": 108000,
+        "trust": 150000,
         "dealer": -42976,
-        "total": 88788,
+        "total": 130788,
         "date": "2026-12-11"
       },
       "margin": {
@@ -2115,9 +2115,9 @@
       "quoteDate": "2026-12-11",
       "inst": {
         "foreign": 1071190,
-        "trust": -103896,
+        "trust": -102896,
         "dealer": -115168,
-        "total": 852126,
+        "total": 853126,
         "date": "2026-12-11"
       },
       "margin": {
