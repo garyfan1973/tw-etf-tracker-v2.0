@@ -1,5 +1,5 @@
 window.DATA = {
-  "generated_at": "2026-12-11T23:31:54+08:00",
+  "generated_at": "2026-12-12T05:26:02+08:00",
   "etfs": {
     "00981A": {
       "name": "主動統一台股增長",
@@ -170684,7 +170684,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-11T23:30:31+08:00",
+          "fetched_at": "2026-12-12T05:24:27+08:00",
           "count": 51,
           "self": {
             "open": 20.18,
@@ -172661,13 +172661,8 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:44+08:00",
+        "fetchedAt": "2026-12-12T05:25:55+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 27.35,
-            "premiumPct": 0.18
-          },
           {
             "date": "2026-10-28",
             "nav": 28.61,
@@ -364124,7 +364119,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-11T23:30:31+08:00",
+          "fetched_at": "2026-12-12T05:24:27+08:00",
           "count": 56,
           "self": {
             "open": 15.38,
@@ -366322,17 +366317,12 @@ window.DATA = {
         "fundSizeHundredMillion": 366.55,
         "beneficiaryTenThousands": 18.19,
         "tags": [
-          "大型權值",
-          "中小型權值"
+          "中小型權值",
+          "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:45+08:00",
+        "fetchedAt": "2026-12-12T05:25:56+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 21.11,
-            "premiumPct": 0.14
-          },
           {
             "date": "2026-10-28",
             "nav": 22.0,
@@ -458256,7 +458246,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T23:30:44+08:00",
+          "fetched_at": "2026-12-12T05:24:41+08:00",
           "count": 38,
           "self": {
             "open": 12.54,
@@ -458307,7 +458297,7 @@ window.DATA = {
               "change": -10.56,
               "changePct": -3.74,
               "amplitude": 4.15,
-              "volume": 34806000,
+              "volume": 35041900,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458326,7 +458316,7 @@ window.DATA = {
               "change": -1.83,
               "changePct": -0.28,
               "amplitude": 4.7,
-              "volume": 14842900,
+              "volume": 14893100,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458345,7 +458335,7 @@ window.DATA = {
               "change": -16.75,
               "changePct": -3.67,
               "amplitude": 5.23,
-              "volume": 6641100,
+              "volume": 6662200,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458364,7 +458354,7 @@ window.DATA = {
               "change": -7.54,
               "changePct": -4.0,
               "amplitude": 6.29,
-              "volume": 17793500,
+              "volume": 17903100,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458383,7 +458373,7 @@ window.DATA = {
               "change": -2.27,
               "changePct": -1.92,
               "amplitude": 7.8,
-              "volume": 83093800,
+              "volume": 83746000,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458402,7 +458392,7 @@ window.DATA = {
               "change": -16.29,
               "changePct": -3.56,
               "amplitude": 4.96,
-              "volume": 25791000,
+              "volume": 25867600,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458440,7 +458430,7 @@ window.DATA = {
               "change": -11.8,
               "changePct": -4.79,
               "amplitude": 6.72,
-              "volume": 9288600,
+              "volume": 9324300,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458459,7 +458449,7 @@ window.DATA = {
               "change": -18.73,
               "changePct": -5.36,
               "amplitude": 8.21,
-              "volume": 6045200,
+              "volume": 6062600,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458478,7 +458468,7 @@ window.DATA = {
               "change": -7.66,
               "changePct": -2.97,
               "amplitude": 3.63,
-              "volume": 35268900,
+              "volume": 35438600,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458536,7 +458526,7 @@ window.DATA = {
               "change": -7.88,
               "changePct": -5.11,
               "amplitude": 6.78,
-              "volume": 9620700,
+              "volume": 9631000,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458593,7 +458583,7 @@ window.DATA = {
               "change": 6.29,
               "changePct": 1.99,
               "amplitude": 7.48,
-              "volume": 56953700,
+              "volume": 57140800,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458631,7 +458621,7 @@ window.DATA = {
               "change": -13.28,
               "changePct": -6.86,
               "amplitude": 7.74,
-              "volume": 11627100,
+              "volume": 11753100,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458708,7 +458698,7 @@ window.DATA = {
               "change": -30.4,
               "changePct": -6.94,
               "amplitude": 9.68,
-              "volume": 26625400,
+              "volume": 26788900,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458746,7 +458736,7 @@ window.DATA = {
               "change": -1.66,
               "changePct": -3.07,
               "amplitude": 7.18,
-              "volume": 9021600,
+              "volume": 9069100,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458803,7 +458793,7 @@ window.DATA = {
               "change": -29.31,
               "changePct": -3.97,
               "amplitude": 9.71,
-              "volume": 46365600,
+              "volume": 46810900,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458957,7 +458947,7 @@ window.DATA = {
               "change": 0.11,
               "changePct": 0.32,
               "amplitude": 5.83,
-              "volume": 9412000,
+              "volume": 9437600,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458976,7 +458966,7 @@ window.DATA = {
               "change": -4.49,
               "changePct": -3.72,
               "amplitude": 4.44,
-              "volume": 27832200,
+              "volume": 27843100,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -458995,7 +458985,7 @@ window.DATA = {
               "change": -1.57,
               "changePct": -0.65,
               "amplitude": 7.02,
-              "volume": 6444400,
+              "volume": 6482600,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -459149,13 +459139,8 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:45+08:00",
+        "fetchedAt": "2026-12-12T05:25:56+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 14.84,
-            "premiumPct": -0.94
-          },
           {
             "date": "2026-10-28",
             "nav": 14.99,
@@ -599555,7 +599540,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-11T23:30:45+08:00",
+          "fetched_at": "2026-12-12T05:24:41+08:00",
           "count": 43,
           "self": {
             "open": 11.74,
@@ -601242,13 +601227,8 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:46+08:00",
+        "fetchedAt": "2026-12-12T05:25:56+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 16.41,
-            "premiumPct": 0.24
-          },
           {
             "date": "2026-10-28",
             "nav": 17.2,
@@ -771662,7 +771642,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-11T23:30:45+08:00",
+          "fetched_at": "2026-12-12T05:24:42+08:00",
           "count": 59,
           "self": {
             "open": 10.52,
@@ -773974,13 +773954,8 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:46+08:00",
+        "fetchedAt": "2026-12-12T05:25:57+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 14.16,
-            "premiumPct": 0.14
-          },
           {
             "date": "2026-10-28",
             "nav": 14.75,
@@ -951623,7 +951598,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-11T23:30:45+08:00",
+          "fetched_at": "2026-12-12T05:24:42+08:00",
           "count": 52,
           "self": {
             "open": 87.45,
@@ -953673,13 +953648,8 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:46+08:00",
+        "fetchedAt": "2026-12-12T05:25:57+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 106.53,
-            "premiumPct": 0.07
-          },
           {
             "date": "2026-10-28",
             "nav": 108.66,
@@ -1206987,7 +1206957,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-11T23:30:46+08:00",
+          "fetched_at": "2026-12-12T05:24:43+08:00",
           "count": 74,
           "self": {
             "open": 50.6,
@@ -1209881,13 +1209851,8 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:47+08:00",
+        "fetchedAt": "2026-12-12T05:25:57+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 61.69,
-            "premiumPct": 0.1
-          },
           {
             "date": "2026-10-28",
             "nav": 63.11,
@@ -1386651,7 +1386616,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-11T23:30:46+08:00",
+          "fetched_at": "2026-12-12T05:24:43+08:00",
           "count": 51,
           "self": {
             "open": 45.59,
@@ -1388719,13 +1388684,8 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:48+08:00",
+        "fetchedAt": "2026-12-12T05:25:58+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 56.58,
-            "premiumPct": -0.05
-          },
           {
             "date": "2026-10-28",
             "nav": 57.45,
@@ -1494251,7 +1494211,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-11T23:30:46+08:00",
+          "fetched_at": "2026-12-12T05:24:44+08:00",
           "count": 31,
           "self": {
             "open": 28.0,
@@ -1495526,13 +1495486,8 @@ window.DATA = {
           "公司治理及ESG"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:49+08:00",
+        "fetchedAt": "2026-12-12T05:25:58+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 35.36,
-            "premiumPct": 0.11
-          },
           {
             "date": "2026-10-28",
             "nav": 35.64,
@@ -1601897,7 +1601852,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-11T23:30:46+08:00",
+          "fetched_at": "2026-12-12T05:24:44+08:00",
           "count": 31,
           "self": {
             "open": 38.41,
@@ -1603143,13 +1603098,8 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:49+08:00",
+        "fetchedAt": "2026-12-12T05:25:59+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 48.16,
-            "premiumPct": 0.17
-          },
           {
             "date": "2026-10-28",
             "nav": 49.47,
@@ -1744035,7 +1743985,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-11T23:30:47+08:00",
+          "fetched_at": "2026-12-12T05:24:44+08:00",
           "count": 41,
           "self": {
             "open": 26.76,
@@ -1745704,13 +1745654,8 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:51+08:00",
+        "fetchedAt": "2026-12-12T05:25:59+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 32.91,
-            "premiumPct": -0.49
-          },
           {
             "date": "2026-10-28",
             "nav": 32.94,
@@ -1919019,7 +1918964,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-11T23:30:47+08:00",
+          "fetched_at": "2026-12-12T05:24:44+08:00",
           "count": 51,
           "self": {
             "open": 31.87,
@@ -1921045,13 +1920990,8 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:51+08:00",
+        "fetchedAt": "2026-12-12T05:25:59+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 39.25,
-            "premiumPct": 0.03
-          },
           {
             "date": "2026-10-28",
             "nav": 40.14,
@@ -2091308,7 +2091248,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-11T23:30:54+08:00",
+          "fetched_at": "2026-12-12T05:24:52+08:00",
           "count": 51,
           "self": {
             "open": 198.05,
@@ -2093348,13 +2093288,8 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:53+08:00",
+        "fetchedAt": "2026-12-12T05:26:00+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 244.06,
-            "premiumPct": 0.22
-          },
           {
             "date": "2026-10-28",
             "nav": 248.92,
@@ -2100891,7 +2100826,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-11T23:30:54+08:00",
+          "fetched_at": "2026-12-12T05:24:52+08:00",
           "count": 7,
           "self": {
             "open": 22.61,
@@ -2101041,13 +2100976,8 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:53+08:00",
+        "fetchedAt": "2026-12-12T05:26:01+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 35.3,
-            "premiumPct": 0.85
-          },
           {
             "date": "2026-10-28",
             "nav": 36.86,
@@ -2155215,7 +2155145,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-11T23:30:54+08:00",
+          "fetched_at": "2026-12-12T05:24:51+08:00",
           "count": 31,
           "self": {
             "open": 67.1,
@@ -2155266,7 +2155196,7 @@ window.DATA = {
               "change": 6.29,
               "changePct": 1.99,
               "amplitude": 7.48,
-              "volume": 56953700,
+              "volume": 57140800,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -2155285,7 +2155215,7 @@ window.DATA = {
               "change": -7.25,
               "changePct": -5.46,
               "amplitude": 5.88,
-              "volume": 265929300,
+              "volume": 269026700,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -2155304,7 +2155234,7 @@ window.DATA = {
               "change": -29.31,
               "changePct": -3.97,
               "amplitude": 9.71,
-              "volume": 46365600,
+              "volume": 46810900,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -2155361,7 +2155291,7 @@ window.DATA = {
               "change": -9.01,
               "changePct": -5.6,
               "amplitude": 4.98,
-              "volume": 9700300,
+              "volume": 9724400,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -2155380,7 +2155310,7 @@ window.DATA = {
               "change": -30.4,
               "changePct": -6.94,
               "amplitude": 9.68,
-              "volume": 26625400,
+              "volume": 26788900,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -2155399,7 +2155329,7 @@ window.DATA = {
               "change": -17.17,
               "changePct": -5.03,
               "amplitude": 4.96,
-              "volume": 21856400,
+              "volume": 21945900,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -2155494,7 +2155424,7 @@ window.DATA = {
               "change": -8.71,
               "changePct": -5.66,
               "amplitude": 8.03,
-              "volume": 21545500,
+              "volume": 21708500,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -2155513,7 +2155443,7 @@ window.DATA = {
               "change": -29.08,
               "changePct": -8.92,
               "amplitude": 8.35,
-              "volume": 9370100,
+              "volume": 9395300,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -2155532,7 +2155462,7 @@ window.DATA = {
               "change": -4.27,
               "changePct": -7.42,
               "amplitude": 6.62,
-              "volume": 90770700,
+              "volume": 91261600,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -2155551,7 +2155481,7 @@ window.DATA = {
               "change": -13.85,
               "changePct": -7.22,
               "amplitude": 7.93,
-              "volume": 14759200,
+              "volume": 14780400,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -2155570,7 +2155500,7 @@ window.DATA = {
               "change": -1.57,
               "changePct": -0.65,
               "amplitude": 7.02,
-              "volume": 6444400,
+              "volume": 6482600,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -2155608,7 +2155538,7 @@ window.DATA = {
               "change": -12.68,
               "changePct": -6.6,
               "amplitude": 9.18,
-              "volume": 3877800,
+              "volume": 3894300,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -2155665,7 +2155595,7 @@ window.DATA = {
               "change": -9.02,
               "changePct": -5.6,
               "amplitude": 8.37,
-              "volume": 7862200,
+              "volume": 7881000,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -2155779,7 +2155709,7 @@ window.DATA = {
               "change": -7.46,
               "changePct": -7.92,
               "amplitude": 10.22,
-              "volume": 7203600,
+              "volume": 7266800,
               "currency": "USD",
               "quoteDate": "2026-12-10"
             },
@@ -2155856,17 +2155786,12 @@ window.DATA = {
         "fundSizeHundredMillion": 678.8,
         "beneficiaryTenThousands": 20.95,
         "tags": [
-          "大型權值",
-          "科技主題型"
+          "科技主題型",
+          "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-11T23:31:52+08:00",
+        "fetchedAt": "2026-12-12T05:26:00+08:00",
         "navHistory": [
-          {
-            "date": "2026-10-27",
-            "nav": 82.49,
-            "premiumPct": -2.96
-          },
           {
             "date": "2026-10-28",
             "nav": 83.81,
