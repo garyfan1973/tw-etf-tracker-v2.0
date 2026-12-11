@@ -2044,6 +2044,13 @@
     "source": "Stock Analysis",
     "sector": "Technology"
   },
+  "FICDFN01": {
+    "name": "台積電期貨 202701",
+    "market": "TF",
+    "industry": "",
+    "business": "尚無可用公開摘要。",
+    "source": ""
+  },
   "FICDFN12": {
     "name": "台積電期貨 202612",
     "market": "TF",
@@ -3027,6 +3034,13 @@
   },
   "台灣50ETF股票期貨 202612": {
     "name": "台灣50ETF股票期貨 202612",
+    "market": "",
+    "industry": "",
+    "business": "尚無可用公開摘要。",
+    "source": ""
+  },
+  "台灣50ETF股票期貨 202701": {
+    "name": "台灣50ETF股票期貨 202701",
     "market": "",
     "industry": "",
     "business": "尚無可用公開摘要。",
