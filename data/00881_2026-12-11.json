@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "fetched_at": "2026-12-11T20:31:06+08:00",
+  "fetched_at": "2026-12-11T21:31:10+08:00",
   "count": 31,
   "self": {
     "open": 38.41,
@@ -21,7 +21,20 @@
     "total": -9503306,
     "date": "2026-12-11"
   },
-  "selfMargin": null,
+  "selfMargin": {
+    "marginBuy": 239,
+    "marginSell": 223,
+    "marginCashRedemption": 2,
+    "marginPrevBalance": 3982,
+    "marginBalance": 3996,
+    "shortBuy": 0,
+    "shortSell": 0,
+    "shortStockRedemption": 3,
+    "shortPrevBalance": 3,
+    "shortBalance": 0,
+    "offsetting": 0,
+    "date": "2026-12-11"
+  },
   "holdings": [
     {
       "code": "2330",
@@ -48,18 +61,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 805,
-        "marginSell": 242,
-        "marginCashRedemption": 2,
-        "marginPrevBalance": 27108,
-        "marginBalance": 27669,
-        "shortBuy": 0,
-        "shortSell": 3,
+        "marginBuy": 891,
+        "marginSell": 1249,
+        "marginCashRedemption": 13,
+        "marginPrevBalance": 27669,
+        "marginBalance": 27298,
+        "shortBuy": 1,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 0,
-        "shortBalance": 3,
-        "offsetting": 24,
-        "date": "2026-12-10"
+        "shortPrevBalance": 3,
+        "shortBalance": 2,
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     },
     {
@@ -87,18 +100,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 368,
-        "marginSell": 381,
-        "marginCashRedemption": 0,
-        "marginPrevBalance": 11121,
-        "marginBalance": 11108,
-        "shortBuy": 0,
-        "shortSell": 13,
+        "marginBuy": 657,
+        "marginSell": 685,
+        "marginCashRedemption": 2,
+        "marginPrevBalance": 11108,
+        "marginBalance": 11078,
+        "shortBuy": 15,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 36,
-        "shortBalance": 49,
-        "offsetting": 1,
-        "date": "2026-12-10"
+        "shortPrevBalance": 49,
+        "shortBalance": 34,
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     },
     {
@@ -126,18 +139,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 1072,
-        "marginSell": 189,
-        "marginCashRedemption": 1,
-        "marginPrevBalance": 45775,
-        "marginBalance": 46657,
-        "shortBuy": 12,
-        "shortSell": 5,
+        "marginBuy": 459,
+        "marginSell": 2106,
+        "marginCashRedemption": 34,
+        "marginPrevBalance": 46657,
+        "marginBalance": 44976,
+        "shortBuy": 11,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 612,
-        "shortBalance": 605,
+        "shortPrevBalance": 605,
+        "shortBalance": 594,
         "offsetting": 0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     },
     {
@@ -165,18 +178,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 267,
-        "marginSell": 128,
-        "marginCashRedemption": 7,
-        "marginPrevBalance": 9300,
-        "marginBalance": 9432,
-        "shortBuy": 2,
-        "shortSell": 35,
+        "marginBuy": 421,
+        "marginSell": 440,
+        "marginCashRedemption": 140,
+        "marginPrevBalance": 9432,
+        "marginBalance": 9273,
+        "shortBuy": 12,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 31,
-        "shortBalance": 64,
-        "offsetting": 1,
-        "date": "2026-12-10"
+        "shortPrevBalance": 64,
+        "shortBalance": 52,
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     },
     {
@@ -204,18 +217,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 317,
-        "marginSell": 195,
-        "marginCashRedemption": 1,
-        "marginPrevBalance": 1930,
-        "marginBalance": 2051,
-        "shortBuy": 9,
-        "shortSell": 23,
+        "marginBuy": 115,
+        "marginSell": 213,
+        "marginCashRedemption": 0,
+        "marginPrevBalance": 2051,
+        "marginBalance": 1953,
+        "shortBuy": 47,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 88,
-        "shortBalance": 102,
-        "offsetting": 6,
-        "date": "2026-12-10"
+        "shortPrevBalance": 102,
+        "shortBalance": 55,
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     },
     {
@@ -243,18 +256,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 48,
-        "marginSell": 117,
-        "marginCashRedemption": 1,
-        "marginPrevBalance": 12954,
-        "marginBalance": 12884,
-        "shortBuy": 4,
-        "shortSell": 42,
+        "marginBuy": 38,
+        "marginSell": 202,
+        "marginCashRedemption": 3,
+        "marginPrevBalance": 12884,
+        "marginBalance": 12717,
+        "shortBuy": 72,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 174,
-        "shortBalance": 212,
+        "shortPrevBalance": 212,
+        "shortBalance": 140,
         "offsetting": 0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     },
     {
@@ -282,18 +295,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 301,
-        "marginSell": 158,
-        "marginCashRedemption": 1,
-        "marginPrevBalance": 2654,
-        "marginBalance": 2796,
+        "marginBuy": 95,
+        "marginSell": 512,
+        "marginCashRedemption": 2,
+        "marginPrevBalance": 2796,
+        "marginBalance": 2377,
         "shortBuy": 2,
-        "shortSell": 1,
-        "shortStockRedemption": 5,
-        "shortPrevBalance": 16,
-        "shortBalance": 10,
-        "offsetting": 2,
-        "date": "2026-12-10"
+        "shortSell": 0,
+        "shortStockRedemption": 0,
+        "shortPrevBalance": 10,
+        "shortBalance": 8,
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     },
     {
@@ -321,18 +334,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 160,
-        "marginSell": 68,
-        "marginCashRedemption": 0,
-        "marginPrevBalance": 2910,
-        "marginBalance": 3002,
-        "shortBuy": 3,
-        "shortSell": 14,
+        "marginBuy": 111,
+        "marginSell": 139,
+        "marginCashRedemption": 2,
+        "marginPrevBalance": 3002,
+        "marginBalance": 2972,
+        "shortBuy": 8,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 23,
-        "shortBalance": 34,
+        "shortPrevBalance": 34,
+        "shortBalance": 26,
         "offsetting": 0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     },
     {
@@ -360,18 +373,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 1742,
-        "marginSell": 2223,
-        "marginCashRedemption": 41,
-        "marginPrevBalance": 108914,
-        "marginBalance": 108392,
-        "shortBuy": 17,
-        "shortSell": 173,
-        "shortStockRedemption": 56,
-        "shortPrevBalance": 880,
-        "shortBalance": 980,
-        "offsetting": 20,
-        "date": "2026-12-10"
+        "marginBuy": 2083,
+        "marginSell": 4203,
+        "marginCashRedemption": 66,
+        "marginPrevBalance": 108392,
+        "marginBalance": 106206,
+        "shortBuy": 148,
+        "shortSell": 0,
+        "shortStockRedemption": 9,
+        "shortPrevBalance": 980,
+        "shortBalance": 823,
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     },
     {
@@ -399,18 +412,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 1072,
-        "marginSell": 700,
-        "marginCashRedemption": 2,
-        "marginPrevBalance": 35299,
-        "marginBalance": 35669,
-        "shortBuy": 20,
-        "shortSell": 205,
+        "marginBuy": 674,
+        "marginSell": 1211,
+        "marginCashRedemption": 1919,
+        "marginPrevBalance": 35669,
+        "marginBalance": 33213,
+        "shortBuy": 32,
+        "shortSell": 10,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 178,
-        "shortBalance": 363,
-        "offsetting": 32,
-        "date": "2026-12-10"
+        "shortPrevBalance": 363,
+        "shortBalance": 341,
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     },
     {
@@ -438,18 +451,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 499,
-        "marginSell": 698,
-        "marginCashRedemption": 3,
-        "marginPrevBalance": 42077,
-        "marginBalance": 41875,
-        "shortBuy": 18,
-        "shortSell": 81,
+        "marginBuy": 439,
+        "marginSell": 461,
+        "marginCashRedemption": 33,
+        "marginPrevBalance": 41875,
+        "marginBalance": 41820,
+        "shortBuy": 93,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 331,
-        "shortBalance": 394,
-        "offsetting": 1,
-        "date": "2026-12-10"
+        "shortPrevBalance": 394,
+        "shortBalance": 301,
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     },
     {
@@ -488,17 +501,17 @@
       },
       "margin": {
         "marginBuy": 18,
-        "marginSell": 11,
-        "marginCashRedemption": 0,
-        "marginPrevBalance": 318,
-        "marginBalance": 325,
+        "marginSell": 5,
+        "marginCashRedemption": 2,
+        "marginPrevBalance": 325,
+        "marginBalance": 336,
         "shortBuy": 0,
         "shortSell": 0,
         "shortStockRedemption": 0,
         "shortPrevBalance": 0,
         "shortBalance": 0,
         "offsetting": 0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     },
     {
@@ -526,18 +539,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 64,
-        "marginSell": 23,
-        "marginCashRedemption": 0,
-        "marginPrevBalance": 882,
-        "marginBalance": 923,
-        "shortBuy": 0,
-        "shortSell": 1,
+        "marginBuy": 32,
+        "marginSell": 24,
+        "marginCashRedemption": 1,
+        "marginPrevBalance": 923,
+        "marginBalance": 930,
+        "shortBuy": 1,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 3,
-        "shortBalance": 4,
+        "shortPrevBalance": 4,
+        "shortBalance": 3,
         "offsetting": 0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     },
     {
@@ -565,18 +578,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 82,
-        "marginSell": 50,
+        "marginBuy": 42,
+        "marginSell": 130,
         "marginCashRedemption": 0,
-        "marginPrevBalance": 1879,
-        "marginBalance": 1911,
-        "shortBuy": 1,
-        "shortSell": 0,
+        "marginPrevBalance": 1911,
+        "marginBalance": 1823,
+        "shortBuy": 0,
+        "shortSell": 2,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 32,
-        "shortBalance": 31,
+        "shortPrevBalance": 31,
+        "shortBalance": 33,
         "offsetting": 0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     },
     {
@@ -637,17 +650,17 @@
       },
       "margin": {
         "marginBuy": 96,
-        "marginSell": 30,
-        "marginCashRedemption": 2,
-        "marginPrevBalance": 2195,
-        "marginBalance": 2259,
-        "shortBuy": 10,
+        "marginSell": 76,
+        "marginCashRedemption": 0,
+        "marginPrevBalance": 2259,
+        "marginBalance": 2279,
+        "shortBuy": 47,
         "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 102,
-        "shortBalance": 92,
+        "shortPrevBalance": 92,
+        "shortBalance": 45,
         "offsetting": 0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     },
     {
@@ -675,18 +688,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 26,
-        "marginSell": 8,
-        "marginCashRedemption": 25,
-        "marginPrevBalance": 254,
-        "marginBalance": 247,
-        "shortBuy": 7,
-        "shortSell": 0,
+        "marginBuy": 10,
+        "marginSell": 11,
+        "marginCashRedemption": 0,
+        "marginPrevBalance": 247,
+        "marginBalance": 246,
+        "shortBuy": 0,
+        "shortSell": 2,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 104,
-        "shortBalance": 97,
+        "shortPrevBalance": 97,
+        "shortBalance": 99,
         "offsetting": 0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     },
     {
@@ -714,18 +727,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 27,
-        "marginSell": 0,
+        "marginBuy": 9,
+        "marginSell": 6,
         "marginCashRedemption": 0,
-        "marginPrevBalance": 1218,
-        "marginBalance": 1245,
+        "marginPrevBalance": 1245,
+        "marginBalance": 1248,
         "shortBuy": 0,
-        "shortSell": 0,
+        "shortSell": 2,
         "shortStockRedemption": 0,
         "shortPrevBalance": 41,
-        "shortBalance": 41,
+        "shortBalance": 43,
         "offsetting": 0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     },
     {
@@ -753,18 +766,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 8,
-        "marginSell": 9,
+        "marginBuy": 38,
+        "marginSell": 13,
         "marginCashRedemption": 0,
-        "marginPrevBalance": 1876,
-        "marginBalance": 1875,
-        "shortBuy": 0,
+        "marginPrevBalance": 1875,
+        "marginBalance": 1900,
+        "shortBuy": 6,
         "shortSell": 0,
         "shortStockRedemption": 0,
         "shortPrevBalance": 13,
-        "shortBalance": 13,
+        "shortBalance": 7,
         "offsetting": 0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     },
     {
@@ -792,18 +805,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 573,
-        "marginSell": 156,
+        "marginBuy": 266,
+        "marginSell": 334,
         "marginCashRedemption": 0,
-        "marginPrevBalance": 5462,
-        "marginBalance": 5879,
-        "shortBuy": 13,
-        "shortSell": 1,
+        "marginPrevBalance": 5879,
+        "marginBalance": 5811,
+        "shortBuy": 4,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 38,
-        "shortBalance": 26,
+        "shortPrevBalance": 26,
+        "shortBalance": 22,
         "offsetting": 0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     },
     {
@@ -831,18 +844,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 158,
-        "marginSell": 43,
-        "marginCashRedemption": 0,
-        "marginPrevBalance": 2521,
-        "marginBalance": 2636,
-        "shortBuy": 1,
-        "shortSell": 2,
+        "marginBuy": 122,
+        "marginSell": 142,
+        "marginCashRedemption": 3,
+        "marginPrevBalance": 2636,
+        "marginBalance": 2613,
+        "shortBuy": 2,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 8,
-        "shortBalance": 9,
+        "shortPrevBalance": 9,
+        "shortBalance": 7,
         "offsetting": 0,
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     },
     {
@@ -870,18 +883,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 910,
-        "marginSell": 313,
-        "marginCashRedemption": 3,
-        "marginPrevBalance": 22633,
-        "marginBalance": 23227,
-        "shortBuy": 21,
-        "shortSell": 14,
-        "shortStockRedemption": 50,
-        "shortPrevBalance": 257,
-        "shortBalance": 200,
-        "offsetting": 1,
-        "date": "2026-12-10"
+        "marginBuy": 529,
+        "marginSell": 772,
+        "marginCashRedemption": 30,
+        "marginPrevBalance": 23227,
+        "marginBalance": 22954,
+        "shortBuy": 3,
+        "shortSell": 0,
+        "shortStockRedemption": 0,
+        "shortPrevBalance": 200,
+        "shortBalance": 197,
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     },
     {
@@ -909,18 +922,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 1808,
-        "marginSell": 1339,
-        "marginCashRedemption": 17,
-        "marginPrevBalance": 28420,
-        "marginBalance": 28872,
-        "shortBuy": 75,
-        "shortSell": 133,
-        "shortStockRedemption": 221,
-        "shortPrevBalance": 1522,
-        "shortBalance": 1359,
-        "offsetting": 1859,
-        "date": "2026-12-10"
+        "marginBuy": 1110,
+        "marginSell": 2325,
+        "marginCashRedemption": 2,
+        "marginPrevBalance": 28872,
+        "marginBalance": 27655,
+        "shortBuy": 183,
+        "shortSell": 0,
+        "shortStockRedemption": 207,
+        "shortPrevBalance": 1359,
+        "shortBalance": 969,
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     },
     {
@@ -948,18 +961,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 724,
-        "marginSell": 262,
-        "marginCashRedemption": 7,
-        "marginPrevBalance": 7194,
-        "marginBalance": 7649,
-        "shortBuy": 15,
-        "shortSell": 9,
+        "marginBuy": 414,
+        "marginSell": 460,
+        "marginCashRedemption": 22,
+        "marginPrevBalance": 7649,
+        "marginBalance": 7581,
+        "shortBuy": 7,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 75,
-        "shortBalance": 69,
-        "offsetting": 1,
-        "date": "2026-12-10"
+        "shortPrevBalance": 69,
+        "shortBalance": 62,
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     },
     {
@@ -987,18 +1000,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 504,
-        "marginSell": 521,
-        "marginCashRedemption": 4,
-        "marginPrevBalance": 19864,
-        "marginBalance": 19843,
-        "shortBuy": 254,
-        "shortSell": 74,
+        "marginBuy": 432,
+        "marginSell": 669,
+        "marginCashRedemption": 6,
+        "marginPrevBalance": 19843,
+        "marginBalance": 19600,
+        "shortBuy": 86,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 568,
-        "shortBalance": 388,
-        "offsetting": 5,
-        "date": "2026-12-10"
+        "shortPrevBalance": 388,
+        "shortBalance": 302,
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     },
     {
@@ -1026,18 +1039,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 1462,
-        "marginSell": 1891,
-        "marginCashRedemption": 47,
-        "marginPrevBalance": 101513,
-        "marginBalance": 101037,
-        "shortBuy": 77,
-        "shortSell": 192,
+        "marginBuy": 1758,
+        "marginSell": 2060,
+        "marginCashRedemption": 12,
+        "marginPrevBalance": 101037,
+        "marginBalance": 100723,
+        "shortBuy": 277,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 1455,
-        "shortBalance": 1570,
-        "offsetting": 30,
-        "date": "2026-12-10"
+        "shortPrevBalance": 1570,
+        "shortBalance": 1293,
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     },
     {
@@ -1129,18 +1142,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 665,
-        "marginSell": 431,
-        "marginCashRedemption": 7,
-        "marginPrevBalance": 14594,
-        "marginBalance": 14821,
-        "shortBuy": 10,
-        "shortSell": 18,
-        "shortStockRedemption": 2,
-        "shortPrevBalance": 111,
-        "shortBalance": 117,
-        "offsetting": 17,
-        "date": "2026-12-10"
+        "marginBuy": 342,
+        "marginSell": 653,
+        "marginCashRedemption": 32,
+        "marginPrevBalance": 14821,
+        "marginBalance": 14478,
+        "shortBuy": 4,
+        "shortSell": 30,
+        "shortStockRedemption": 0,
+        "shortPrevBalance": 117,
+        "shortBalance": 143,
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     },
     {
@@ -1168,18 +1181,18 @@
         "date": "2026-12-11"
       },
       "margin": {
-        "marginBuy": 1012,
-        "marginSell": 292,
-        "marginCashRedemption": 4,
-        "marginPrevBalance": 6645,
-        "marginBalance": 7361,
-        "shortBuy": 6,
-        "shortSell": 73,
+        "marginBuy": 299,
+        "marginSell": 629,
+        "marginCashRedemption": 19,
+        "marginPrevBalance": 7361,
+        "marginBalance": 7012,
+        "shortBuy": 0,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 75,
+        "shortPrevBalance": 142,
         "shortBalance": 142,
-        "offsetting": 4,
-        "date": "2026-12-10"
+        "offsetting": 0,
+        "date": "2026-12-11"
       }
     }
   ]
