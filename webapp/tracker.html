@@ -764,7 +764,7 @@
     <nav class="top-nav" style="display:flex;gap:8px;margin-bottom:14px;align-items:center;">
       <a class="tracker-brand" href="index.html" aria-label="回到投資研究工作台首頁"><span class="tracker-mark" aria-hidden="true"></span><span>投資研究工作台</span></a>
       <a id="marketResearchNav" href="tracker.html?view=overview" style="text-decoration:none;font-size:14px;padding:6px 12px;border-radius:8px;color:var(--muted);border:1px solid var(--border);">市場研究</a>
-      <a id="etfResearchNav" href="tracker.html" style="text-decoration:none;font-size:14px;padding:6px 12px;border-radius:8px;color:#fff;background:var(--accent);border:1px solid var(--accent);">ETF 持股</a>
+      <a id="etfResearchNav" href="tracker.html?view=etf" style="text-decoration:none;font-size:14px;padding:6px 12px;border-radius:8px;color:#fff;background:var(--accent);border:1px solid var(--accent);">ETF 持股</a>
       <a href="dividends.html" style="text-decoration:none;font-size:14px;padding:6px 12px;border-radius:8px;color:var(--muted);border:1px solid var(--border);">配息日曆</a>
       <a href="portfolio.html" style="text-decoration:none;font-size:14px;padding:6px 12px;border-radius:8px;color:var(--muted);border:1px solid var(--border);">我的持股</a>
       <a href="transactions.html" style="text-decoration:none;font-size:14px;padding:6px 12px;border-radius:8px;color:var(--muted);border:1px solid var(--border);">交易紀錄</a>
@@ -1143,7 +1143,7 @@
       }
 
       let sortState = { diff: { k: "sharesDelta", asc: false }, full: { k: "weight", asc: false } };
-      const initialView = new URLSearchParams(location.search).get("view") || "";
+      const initialView = new URLSearchParams(location.search).get("view") || "overview"; // 預設停在個股資訊；ETF 持股以 ?view=etf 進入
       let marketWorkspace = ["overview", "kline", "institutional", "message"].includes(initialView);
       let marketViewMode = marketWorkspace ? initialView : "overview";
       let viewMode = "change", marketAsset = null, marketRows = [], marketFinancialPayload = null;
@@ -1381,7 +1381,7 @@
         document.body.dataset.marketWorkspace = "false";
         document.body.dataset.marketView = "";
         const pageUrl = new URL(location.href);
-        pageUrl.searchParams.delete("view"); pageUrl.searchParams.delete("market"); pageUrl.searchParams.delete("symbol");
+        pageUrl.searchParams.set("view", "etf"); pageUrl.searchParams.delete("market"); pageUrl.searchParams.delete("symbol");
         history.replaceState(null, "", pageUrl);
         const panels = {
           overview: ["overviewPanel"], change: ["changeChartPanel", "changeTablePanel"],

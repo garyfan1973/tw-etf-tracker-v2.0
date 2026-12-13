@@ -31,7 +31,7 @@
     if (page === "videos.html") return "videos";
     if (page === "chart-analysis.html") return "ai";
     if (page === "morning-report-settings.html") return "morning-report";
-    if (page === "tracker.html" && new URLSearchParams(location.search).has("view")) return "stocks";
+    if (page === "tracker.html" && ["overview","kline","institutional","message"].includes(new URLSearchParams(location.search).get("view") || "overview")) return "stocks";
     return "";
   }
 
@@ -92,7 +92,7 @@
 
   function init() {
     installStyles();
-    document.querySelectorAll('nav a[href="tracker.html"]').forEach(anchor => {
+    document.querySelectorAll('nav a[href="tracker.html?view=etf"]').forEach(anchor => {
       if (anchor.closest("nav").querySelector('a[href^="etf-compare.html"]')) return;
       const link = document.createElement("a");
       link.href = "etf-compare.html";
