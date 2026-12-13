@@ -205,9 +205,28 @@ def load_chart(code, market):
     raise ValueError("找不到行情資料")
 
 
+def _delegate(handler_cls, request):
+    """Run another handler class against this request (merged functions)."""
+    delegate = object.__new__(handler_cls)
+    delegate.__dict__.update(request.__dict__)
+    return delegate
+
+
 class handler(BaseHTTPRequestHandler):
     def do_GET(self):
         query = parse_qs(urlparse(self.path).query)
+        # Merged endpoints (Hobby 12-function cap): vercel.json rewrites
+        # /api/taiwan_index, /api/taiwan_futures and /api/market_heatmap
+        # to /api/market?fn=<name>; original query params are preserved.
+        fn = (query.get("fn", [""])[0] or "").strip().lower()
+        if fn in {"taiwan_index", "taiwan_futures", "market_heatmap"}:
+            try:
+                from api import _market_heatmap, _taiwan_futures, _taiwan_index
+            except ModuleNotFoundError:
+                from webapp.api import _market_heatmap, _taiwan_futures, _taiwan_index
+            module = {"taiwan_index": _taiwan_index, "taiwan_futures": _taiwan_futures,
+                      "market_heatmap": _market_heatmap}[fn]
+            return _delegate(module.handler, self).do_GET()
         code = (query.get("code", [""])[0] or "").strip().upper()
         market = (query.get("market", ["US"])[0] or "US").strip().upper()
         if (query.get("view", [""])[0] or "").strip().lower() == "shareholder":

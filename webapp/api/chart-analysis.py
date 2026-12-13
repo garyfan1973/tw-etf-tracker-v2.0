@@ -793,8 +793,26 @@ def public_error(error, stage=""):
     return 502, "分析服務暫時無法完成，請稍後再試"
 
 
+def _email_delegate(request):
+    """Merged endpoint (Hobby 12-function cap): vercel.json rewrites
+    /api/chart-analysis-email to /api/chart-analysis?fn=email."""
+    query = urllib.parse.parse_qs(urllib.parse.urlparse(request.path).query)
+    if (query.get("fn", [""])[0] or "").strip().lower() != "email":
+        return None
+    try:
+        from api import _chart_analysis_email
+    except ModuleNotFoundError:
+        from webapp.api import _chart_analysis_email
+    delegate = object.__new__(_chart_analysis_email.handler)
+    delegate.__dict__.update(request.__dict__)
+    return delegate
+
+
 class handler(BaseHTTPRequestHandler):
     def do_POST(self):
+        delegate = _email_delegate(self)
+        if delegate is not None:
+            return delegate.do_POST()
         request_id = None
         stage = "request"
         token = bearer_token(self.headers.get("Authorization"))
@@ -871,6 +889,9 @@ class handler(BaseHTTPRequestHandler):
             pass
 
     def do_OPTIONS(self):
+        delegate = _email_delegate(self)
+        if delegate is not None:
+            return delegate.do_OPTIONS()
         self.send_response(204)
         self.send_header("Allow", "POST, OPTIONS")
         self.end_headers()

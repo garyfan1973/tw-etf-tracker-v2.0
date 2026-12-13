@@ -1,4 +1,10 @@
 {
+  "rewrites": [
+    { "source": "/api/taiwan_index", "destination": "/api/market?fn=taiwan_index" },
+    { "source": "/api/taiwan_futures", "destination": "/api/market?fn=taiwan_futures" },
+    { "source": "/api/market_heatmap", "destination": "/api/market?fn=market_heatmap" },
+    { "source": "/api/chart-analysis-email", "destination": "/api/chart-analysis?fn=email" }
+  ],
   "functions": {
     "api/market_rankings.py": {
       "maxDuration": 30,
