@@ -1,5 +1,5 @@
 window.DATA = {
-  "generated_at": "2026-12-15T07:22:14+08:00",
+  "generated_at": "2026-12-15T17:34:27+08:00",
   "etfs": {
     "00981A": {
       "name": "主動統一台股增長",
@@ -172621,7 +172621,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-15T07:20:33+08:00",
+          "fetched_at": "2026-12-15T17:30:43+08:00",
           "count": 51,
           "self": {
             "open": 20.12,
@@ -174562,8 +174562,8 @@ window.DATA = {
           "ex": "2026-12-16",
           "pay": "2027-01-11",
           "base": "2026-12-15",
-          "amount": 0.47,
-          "yield": 8.0
+          "amount": 0.16,
+          "yield": 3.19
         },
         {
           "ex": "2026-09-16",
@@ -174598,7 +174598,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:07+08:00",
+        "fetchedAt": "2026-12-15T17:34:17+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -174754,6 +174754,11 @@ window.DATA = {
             "date": "2026-12-14",
             "nav": 20.04,
             "premiumPct": -0.3
+          },
+          {
+            "date": "2026-12-15",
+            "nav": 19.35,
+            "premiumPct": -0.26
           }
         ]
       },
@@ -368193,7 +368198,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-15T07:20:34+08:00",
+          "fetched_at": "2026-12-15T17:30:43+08:00",
           "count": 56,
           "self": {
             "open": 15.22,
@@ -370395,7 +370400,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:08+08:00",
+        "fetchedAt": "2026-12-15T17:34:18+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -370551,6 +370556,11 @@ window.DATA = {
             "date": "2026-12-14",
             "nav": 14.88,
             "premiumPct": 0.07
+          },
+          {
+            "date": "2026-12-15",
+            "nav": 14.55,
+            "premiumPct": 0.21
           }
         ]
       },
@@ -463192,7 +463202,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-15T07:20:47+08:00",
+          "fetched_at": "2026-12-15T17:31:16+08:00",
           "count": 30,
           "self": {
             "open": 12.17,
@@ -463243,7 +463253,7 @@ window.DATA = {
               "change": 38.0,
               "changePct": 5.85,
               "amplitude": 4.23,
-              "volume": 22256400,
+              "volume": 22289800,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -463262,7 +463272,7 @@ window.DATA = {
               "change": -3.13,
               "changePct": -1.15,
               "amplitude": 2.81,
-              "volume": 44794600,
+              "volume": 44905100,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -463281,7 +463291,7 @@ window.DATA = {
               "change": 5.44,
               "changePct": 4.68,
               "amplitude": 8.13,
-              "volume": 138003500,
+              "volume": 138255300,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -463319,7 +463329,7 @@ window.DATA = {
               "change": -1.04,
               "changePct": -0.57,
               "amplitude": 4.36,
-              "volume": 18616200,
+              "volume": 18631400,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -463338,7 +463348,7 @@ window.DATA = {
               "change": -1.69,
               "changePct": -0.38,
               "amplitude": 1.71,
-              "volume": 26923300,
+              "volume": 26942600,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -463357,7 +463367,7 @@ window.DATA = {
               "change": 15.08,
               "changePct": 10.31,
               "amplitude": 11.25,
-              "volume": 87851700,
+              "volume": 87869800,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -463376,7 +463386,7 @@ window.DATA = {
               "change": -3.17,
               "changePct": -1.35,
               "amplitude": 4.16,
-              "volume": 10139600,
+              "volume": 10152000,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -463414,7 +463424,7 @@ window.DATA = {
               "change": 2.5,
               "changePct": 1.0,
               "amplitude": 2.12,
-              "volume": 36189700,
+              "volume": 36229300,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -463510,7 +463520,7 @@ window.DATA = {
               "change": 28.14,
               "changePct": 8.72,
               "amplitude": 7.35,
-              "volume": 59564400,
+              "volume": 59654300,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -463567,7 +463577,7 @@ window.DATA = {
               "change": -4.37,
               "changePct": -2.42,
               "amplitude": 5.78,
-              "volume": 9878100,
+              "volume": 9914000,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -463662,7 +463672,7 @@ window.DATA = {
               "change": 46.98,
               "changePct": 6.62,
               "amplitude": 6.32,
-              "volume": 43327400,
+              "volume": 43519000,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -463700,7 +463710,7 @@ window.DATA = {
               "change": 1.5,
               "changePct": 1.29,
               "amplitude": 4.96,
-              "volume": 26812400,
+              "volume": 26823300,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -463797,7 +463807,7 @@ window.DATA = {
               "change": 12.83,
               "changePct": 3.15,
               "amplitude": 5.33,
-              "volume": 24085700,
+              "volume": 24149600,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -463855,7 +463865,7 @@ window.DATA = {
               "change": -0.93,
               "changePct": -2.7,
               "amplitude": 7.08,
-              "volume": 24521200,
+              "volume": 24533600,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -463893,7 +463903,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:08+08:00",
+        "fetchedAt": "2026-12-15T17:34:19+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -464044,6 +464054,11 @@ window.DATA = {
             "date": "2026-12-11",
             "nav": 12.28,
             "premiumPct": -2.52
+          },
+          {
+            "date": "2026-12-14",
+            "nav": 12.18,
+            "premiumPct": 0.82
           }
         ]
       },
@@ -605945,7 +605960,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-15T07:20:47+08:00",
+          "fetched_at": "2026-12-15T17:31:16+08:00",
           "count": 43,
           "self": {
             "open": 11.72,
@@ -607632,7 +607647,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:08+08:00",
+        "fetchedAt": "2026-12-15T17:34:19+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -607788,6 +607803,11 @@ window.DATA = {
             "date": "2026-12-14",
             "nav": 11.49,
             "premiumPct": 0.0
+          },
+          {
+            "date": "2026-12-15",
+            "nav": 11.09,
+            "premiumPct": 0.18
           }
         ]
       },
@@ -780295,7 +780315,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-15T07:20:48+08:00",
+          "fetched_at": "2026-12-15T17:31:17+08:00",
           "count": 59,
           "self": {
             "open": 10.54,
@@ -782607,7 +782627,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:09+08:00",
+        "fetchedAt": "2026-12-15T17:34:20+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -962251,7 +962271,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-15T07:20:48+08:00",
+          "fetched_at": "2026-12-15T17:31:17+08:00",
           "count": 52,
           "self": {
             "open": 87.7,
@@ -964301,7 +964321,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:09+08:00",
+        "fetchedAt": "2026-12-15T17:34:21+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -964457,6 +964477,11 @@ window.DATA = {
             "date": "2026-12-14",
             "nav": 86.97,
             "premiumPct": 0.09
+          },
+          {
+            "date": "2026-12-15",
+            "nav": 84.68,
+            "premiumPct": 0.38
           }
         ]
       },
@@ -1220468,7 +1220493,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-15T07:20:48+08:00",
+          "fetched_at": "2026-12-15T17:31:17+08:00",
           "count": 74,
           "self": {
             "open": 50.85,
@@ -1223362,7 +1223387,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:10+08:00",
+        "fetchedAt": "2026-12-15T17:34:21+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -1223518,6 +1223543,11 @@ window.DATA = {
             "date": "2026-12-14",
             "nav": 50.54,
             "premiumPct": -0.38
+          },
+          {
+            "date": "2026-12-15",
+            "nav": 49.22,
+            "premiumPct": -0.06
           }
         ]
       },
@@ -1404114,6 +1404144,1993 @@ window.DATA = {
               }
             }
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "fetched_at": "2026-12-15T17:31:38+08:00",
+          "count": 51,
+          "self": {
+            "open": 44.12,
+            "high": 44.12,
+            "low": 43.15,
+            "close": 43.3,
+            "prevClose": 44.52,
+            "change": -1.22,
+            "changePct": -2.74,
+            "amplitude": 2.18,
+            "volume": 70737166.0,
+            "quoteDate": "2026-12-15"
+          },
+          "selfInstitutional": {
+            "foreign": 152970,
+            "trust": 2635000,
+            "dealer": -42986323,
+            "total": -40198353,
+            "date": "2026-12-15"
+          },
+          "selfMargin": null,
+          "holdings": [
+            {
+              "code": "1303",
+              "name": "南亞",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 7.72,
+              "shares": 283235992,
+              "open": 195.0,
+              "high": 200.5,
+              "low": 185.0,
+              "close": 186.5,
+              "prevClose": 201.5,
+              "change": -15.0,
+              "changePct": -7.44,
+              "amplitude": 7.69,
+              "volume": 82824835.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": 10350180,
+                "trust": -7752100,
+                "dealer": 2029880,
+                "total": 4627960,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 3075,
+                "marginSell": 3926,
+                "marginCashRedemption": 26,
+                "marginPrevBalance": 37299,
+                "marginBalance": 36422,
+                "shortBuy": 123,
+                "shortSell": 801,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 1623,
+                "shortBalance": 2301,
+                "offsetting": 11,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2880",
+              "name": "華南金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 4.58,
+              "shares": 776684915,
+              "open": 41.0,
+              "high": 41.85,
+              "low": 40.15,
+              "close": 40.35,
+              "prevClose": 41.75,
+              "change": -1.4,
+              "changePct": -3.35,
+              "amplitude": 4.07,
+              "volume": 17358412.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": 779087,
+                "trust": -3475000,
+                "dealer": 3133420,
+                "total": 437507,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 16,
+                "marginSell": 77,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1076,
+                "marginBalance": 1015,
+                "shortBuy": 0,
+                "shortSell": 5,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 197,
+                "shortBalance": 202,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2890",
+              "name": "永豐金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 4.34,
+              "shares": 833179142,
+              "open": 36.75,
+              "high": 36.75,
+              "low": 35.65,
+              "close": 35.65,
+              "prevClose": 36.8,
+              "change": -1.15,
+              "changePct": -3.12,
+              "amplitude": 2.99,
+              "volume": 27189878.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -9213023,
+                "trust": 5490000,
+                "dealer": 2890064,
+                "total": -832959,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 68,
+                "marginSell": 108,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 3041,
+                "marginBalance": 3001,
+                "shortBuy": 128,
+                "shortSell": 24,
+                "shortStockRedemption": 136,
+                "shortPrevBalance": 1985,
+                "shortBalance": 1745,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2886",
+              "name": "兆豐金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 4.1,
+              "shares": 596879403,
+              "open": 47.2,
+              "high": 47.85,
+              "low": 46.4,
+              "close": 47.0,
+              "prevClose": 47.1,
+              "change": -0.1,
+              "changePct": -0.21,
+              "amplitude": 3.08,
+              "volume": 25425501.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -2065096,
+                "trust": -1366000,
+                "dealer": 3098537,
+                "total": -332559,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 9,
+                "marginSell": 76,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1622,
+                "marginBalance": 1555,
+                "shortBuy": 2,
+                "shortSell": 25,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 121,
+                "shortBalance": 144,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2357",
+              "name": "華碩",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 3.97,
+              "shares": 38108747,
+              "open": 734.0,
+              "high": 735.0,
+              "low": 710.0,
+              "close": 713.0,
+              "prevClose": 742.0,
+              "change": -29.0,
+              "changePct": -3.91,
+              "amplitude": 3.37,
+              "volume": 2627062.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -262118,
+                "trust": 449500,
+                "dealer": 236960,
+                "total": 424342,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 24,
+                "marginSell": 15,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1223,
+                "marginBalance": 1232,
+                "shortBuy": 1,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 14,
+                "shortBalance": 13,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2603",
+              "name": "長榮",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 3.9,
+              "shares": 108056696,
+              "open": 249.0,
+              "high": 251.0,
+              "low": 243.0,
+              "close": 247.0,
+              "prevClose": 251.5,
+              "change": -4.5,
+              "changePct": -1.79,
+              "amplitude": 3.18,
+              "volume": 11407652.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -4799694,
+                "trust": 3764000,
+                "dealer": 368469,
+                "total": -667225,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 79,
+                "marginSell": 35,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 5548,
+                "marginBalance": 5591,
+                "shortBuy": 2,
+                "shortSell": 5,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 349,
+                "shortBalance": 352,
+                "offsetting": 1,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2891",
+              "name": "中信金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 3.89,
+              "shares": 481458488,
+              "open": 56.1,
+              "high": 57.2,
+              "low": 55.3,
+              "close": 55.3,
+              "prevClose": 57.2,
+              "change": -1.9,
+              "changePct": -3.32,
+              "amplitude": 3.32,
+              "volume": 55139410.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": 3892527,
+                "trust": -13419000,
+                "dealer": 4553720,
+                "total": -4972753,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 156,
+                "marginSell": 168,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 4808,
+                "marginBalance": 4795,
+                "shortBuy": 2,
+                "shortSell": 7,
+                "shortStockRedemption": 6,
+                "shortPrevBalance": 665,
+                "shortBalance": 664,
+                "offsetting": 1,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "3231",
+              "name": "緯創",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 3.55,
+              "shares": 172073031,
+              "open": 145.5,
+              "high": 146.5,
+              "low": 140.0,
+              "close": 141.0,
+              "prevClose": 146.5,
+              "change": -5.5,
+              "changePct": -3.75,
+              "amplitude": 4.44,
+              "volume": 24158861.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": 6533390,
+                "trust": -7794000,
+                "dealer": -52880,
+                "total": -1313490,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 516,
+                "marginSell": 278,
+                "marginCashRedemption": 5,
+                "marginPrevBalance": 41820,
+                "marginBalance": 42053,
+                "shortBuy": 17,
+                "shortSell": 2,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 301,
+                "shortBalance": 286,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2382",
+              "name": "廣達",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 3.52,
+              "shares": 93250330,
+              "open": 265.0,
+              "high": 265.5,
+              "low": 257.0,
+              "close": 258.5,
+              "prevClose": 265.0,
+              "change": -6.5,
+              "changePct": -2.45,
+              "amplitude": 3.21,
+              "volume": 7814699.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -531209,
+                "trust": 91000,
+                "dealer": 906257,
+                "total": 466048,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 25,
+                "marginSell": 103,
+                "marginCashRedemption": 4,
+                "marginPrevBalance": 12717,
+                "marginBalance": 12635,
+                "shortBuy": 6,
+                "shortSell": 36,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 140,
+                "shortBalance": 170,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2408",
+              "name": "南亞科",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.99,
+              "shares": 73427008,
+              "open": 281.0,
+              "high": 288.0,
+              "low": 270.0,
+              "close": 278.5,
+              "prevClose": 286.5,
+              "change": -8.0,
+              "changePct": -2.79,
+              "amplitude": 6.28,
+              "volume": 28753712.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": 1173931,
+                "trust": -254400,
+                "dealer": 793977,
+                "total": 1713508,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 1739,
+                "marginSell": 1265,
+                "marginCashRedemption": 34,
+                "marginPrevBalance": 37579,
+                "marginBalance": 38019,
+                "shortBuy": 78,
+                "shortSell": 127,
+                "shortStockRedemption": 1,
+                "shortPrevBalance": 854,
+                "shortBalance": 902,
+                "offsetting": 16,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "1216",
+              "name": "統一",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.95,
+              "shares": 257732831,
+              "open": 78.4,
+              "high": 78.9,
+              "low": 77.6,
+              "close": 78.4,
+              "prevClose": 78.5,
+              "change": -0.1,
+              "changePct": -0.13,
+              "amplitude": 1.66,
+              "volume": 6115089.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -1101232,
+                "trust": -270000,
+                "dealer": 1199542,
+                "total": -171690,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 19,
+                "marginSell": 52,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 791,
+                "marginBalance": 758,
+                "shortBuy": 4,
+                "shortSell": 3,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 11,
+                "shortBalance": 10,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "3045",
+              "name": "台灣大",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.93,
+              "shares": 152835977,
+              "open": 130.0,
+              "high": 132.5,
+              "low": 129.0,
+              "close": 131.0,
+              "prevClose": 130.0,
+              "change": 1.0,
+              "changePct": 0.77,
+              "amplitude": 2.69,
+              "volume": 8395217.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": 363398,
+                "trust": 950000,
+                "dealer": 171272,
+                "total": 1484670,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 20,
+                "marginSell": 118,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 246,
+                "marginBalance": 148,
+                "shortBuy": 0,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 99,
+                "shortBalance": 100,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "4904",
+              "name": "遠傳",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.81,
+              "shares": 178885897,
+              "open": 108.0,
+              "high": 108.5,
+              "low": 106.0,
+              "close": 107.5,
+              "prevClose": 107.0,
+              "change": 0.5,
+              "changePct": 0.47,
+              "amplitude": 2.34,
+              "volume": 6437038.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -251641,
+                "trust": 190000,
+                "dealer": 556865,
+                "total": 495224,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 42,
+                "marginSell": 240,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1248,
+                "marginBalance": 1050,
+                "shortBuy": 4,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 43,
+                "shortBalance": 40,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2884",
+              "name": "玉山金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.72,
+              "shares": 494172507,
+              "open": 38.25,
+              "high": 38.6,
+              "low": 37.5,
+              "close": 37.6,
+              "prevClose": 38.25,
+              "change": -0.65,
+              "changePct": -1.7,
+              "amplitude": 2.88,
+              "volume": 22170087.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -5462775,
+                "trust": 60000,
+                "dealer": 2909745,
+                "total": -2493030,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 80,
+                "marginSell": 33,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 13649,
+                "marginBalance": 13695,
+                "shortBuy": 27,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 161,
+                "shortBalance": 134,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2883",
+              "name": "凱基金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.66,
+              "shares": 675365011,
+              "open": 27.6,
+              "high": 27.6,
+              "low": 26.8,
+              "close": 26.95,
+              "prevClose": 27.9,
+              "change": -0.95,
+              "changePct": -3.41,
+              "amplitude": 2.87,
+              "volume": 46629449.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -13348230,
+                "trust": 12046000,
+                "dealer": 3766979,
+                "total": 2464749,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 152,
+                "marginSell": 152,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 10403,
+                "marginBalance": 10403,
+                "shortBuy": 1,
+                "shortSell": 6,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 48,
+                "shortBalance": 53,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2885",
+              "name": "元大金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.56,
+              "shares": 318292193,
+              "open": 57.3,
+              "high": 57.3,
+              "low": 54.5,
+              "close": 55.0,
+              "prevClose": 58.0,
+              "change": -3.0,
+              "changePct": -5.17,
+              "amplitude": 4.83,
+              "volume": 24175827.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -1888327,
+                "trust": -398000,
+                "dealer": 1757635,
+                "total": -528692,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 74,
+                "marginSell": 8,
+                "marginCashRedemption": 8,
+                "marginPrevBalance": 1170,
+                "marginBalance": 1228,
+                "shortBuy": 2,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 45,
+                "shortBalance": 43,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2344",
+              "name": "華邦電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.55,
+              "shares": 186465138,
+              "open": 94.7,
+              "high": 98.1,
+              "low": 91.8,
+              "close": 93.5,
+              "prevClose": 96.4,
+              "change": -2.9,
+              "changePct": -3.01,
+              "amplitude": 6.54,
+              "volume": 47303707.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": 148123,
+                "trust": -2000,
+                "dealer": 4432352,
+                "total": 4578475,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 1512,
+                "marginSell": 1485,
+                "marginCashRedemption": 12,
+                "marginPrevBalance": 77095,
+                "marginBalance": 77110,
+                "shortBuy": 617,
+                "shortSell": 698,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 4868,
+                "shortBalance": 4949,
+                "offsetting": 5,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2379",
+              "name": "瑞昱",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.42,
+              "shares": 26279944,
+              "open": 638.0,
+              "high": 646.0,
+              "low": 621.0,
+              "close": 629.0,
+              "prevClose": 657.0,
+              "change": -28.0,
+              "changePct": -4.26,
+              "amplitude": 3.81,
+              "volume": 5957840.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": 2608908,
+                "trust": -3175000,
+                "dealer": 147267,
+                "total": -418825,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 26,
+                "marginSell": 40,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 2279,
+                "marginBalance": 2265,
+                "shortBuy": 18,
+                "shortSell": 47,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 45,
+                "shortBalance": 74,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2887",
+              "name": "台新新光金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.39,
+              "shares": 559121936,
+              "open": 30.0,
+              "high": 30.2,
+              "low": 29.05,
+              "close": 29.25,
+              "prevClose": 30.15,
+              "change": -0.9,
+              "changePct": -2.99,
+              "amplitude": 3.81,
+              "volume": 76253269.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -21210290,
+                "trust": 19929000,
+                "dealer": 7442833,
+                "total": 6161543,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 1538,
+                "marginSell": 765,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 35558,
+                "marginBalance": 36331,
+                "shortBuy": 12,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 1027,
+                "shortBalance": 1015,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2317",
+              "name": "鴻海",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.2,
+              "shares": 73160642,
+              "open": 206.0,
+              "high": 209.5,
+              "low": 205.0,
+              "close": 206.0,
+              "prevClose": 209.0,
+              "change": -3.0,
+              "changePct": -1.44,
+              "amplitude": 2.15,
+              "volume": 25939424.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -952196,
+                "trust": -1287000,
+                "dealer": 789269,
+                "total": -1449927,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 177,
+                "marginSell": 396,
+                "marginCashRedemption": 6,
+                "marginPrevBalance": 44976,
+                "marginBalance": 44751,
+                "shortBuy": 9,
+                "shortSell": 61,
+                "shortStockRedemption": 1,
+                "shortPrevBalance": 594,
+                "shortBalance": 645,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2301",
+              "name": "光寶科",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.09,
+              "shares": 76947188,
+              "open": 190.0,
+              "high": 192.5,
+              "low": 181.0,
+              "close": 186.0,
+              "prevClose": 194.0,
+              "change": -8.0,
+              "changePct": -4.12,
+              "amplitude": 5.93,
+              "volume": 8664983.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -805539,
+                "trust": -40000,
+                "dealer": 441291,
+                "total": -404248,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 291,
+                "marginSell": 120,
+                "marginCashRedemption": 3,
+                "marginPrevBalance": 9472,
+                "marginBalance": 9640,
+                "shortBuy": 5,
+                "shortSell": 31,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 155,
+                "shortBalance": 181,
+                "offsetting": 2,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "3034",
+              "name": "聯詠",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.91,
+              "shares": 30563380,
+              "open": 430.0,
+              "high": 436.0,
+              "low": 423.5,
+              "close": 427.0,
+              "prevClose": 438.5,
+              "change": -11.5,
+              "changePct": -2.62,
+              "amplitude": 2.85,
+              "volume": 1492688.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -169603,
+                "trust": -14000,
+                "dealer": 108238,
+                "total": -75365,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 63,
+                "marginSell": 22,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 1900,
+                "marginBalance": 1940,
+                "shortBuy": 0,
+                "shortSell": 11,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 7,
+                "shortBalance": 18,
+                "offsetting": 2,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "3044",
+              "name": "健鼎",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.83,
+              "shares": 26402300,
+              "open": 478.5,
+              "high": 486.5,
+              "low": 458.0,
+              "close": 474.5,
+              "prevClose": 485.5,
+              "change": -11.0,
+              "changePct": -2.27,
+              "amplitude": 5.87,
+              "volume": 3079116.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -238432,
+                "trust": 229000,
+                "dealer": 222747,
+                "total": 213315,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 123,
+                "marginSell": 177,
+                "marginCashRedemption": 20,
+                "marginPrevBalance": 5811,
+                "marginBalance": 5737,
+                "shortBuy": 1,
+                "shortSell": 8,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 22,
+                "shortBalance": 29,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2618",
+              "name": "長榮航",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.71,
+              "shares": 269776914,
+              "open": 43.55,
+              "high": 44.0,
+              "low": 42.15,
+              "close": 43.35,
+              "prevClose": 44.85,
+              "change": -1.5,
+              "changePct": -3.34,
+              "amplitude": 4.12,
+              "volume": 54044652.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": 11264283,
+                "trust": -21542000,
+                "dealer": 559967,
+                "total": -9717750,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 1273,
+                "marginSell": 767,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 12907,
+                "marginBalance": 13413,
+                "shortBuy": 27,
+                "shortSell": 37,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 1029,
+                "shortBalance": 1039,
+                "offsetting": 31,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "5876",
+              "name": "上海商銀",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.7,
+              "shares": 236752421,
+              "open": 50.6,
+              "high": 50.7,
+              "low": 48.8,
+              "close": 49.1,
+              "prevClose": 50.7,
+              "change": -1.6,
+              "changePct": -3.16,
+              "amplitude": 3.75,
+              "volume": 5154047.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -1357183,
+                "trust": -58000,
+                "dealer": 653039,
+                "total": -762144,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 11,
+                "marginSell": 4,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 304,
+                "marginBalance": 311,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 10,
+                "shortBalance": 10,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "4938",
+              "name": "和碩",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.54,
+              "shares": 133684935,
+              "open": 79.0,
+              "high": 80.0,
+              "low": 78.4,
+              "close": 78.8,
+              "prevClose": 80.0,
+              "change": -1.2,
+              "changePct": -1.5,
+              "amplitude": 2.0,
+              "volume": 6647666.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -3556295,
+                "trust": 2873000,
+                "dealer": 470850,
+                "total": -212445,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 55,
+                "marginSell": 18,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 2788,
+                "marginBalance": 2825,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 43,
+                "shortBalance": 43,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "3036",
+              "name": "文曄",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.53,
+              "shares": 64774771,
+              "open": 164.5,
+              "high": 165.5,
+              "low": 160.5,
+              "close": 161.5,
+              "prevClose": 166.5,
+              "change": -5.0,
+              "changePct": -3.0,
+              "amplitude": 3.0,
+              "volume": 3419454.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -668854,
+                "trust": 28000,
+                "dealer": 192141,
+                "total": -448713,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 26,
+                "marginSell": 349,
+                "marginCashRedemption": 13,
+                "marginPrevBalance": 10034,
+                "marginBalance": 9698,
+                "shortBuy": 4,
+                "shortSell": 2,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 64,
+                "shortBalance": 62,
+                "offsetting": 1,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2303",
+              "name": "聯電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.35,
+              "shares": 115879407,
+              "open": 82.0,
+              "high": 82.4,
+              "low": 79.1,
+              "close": 79.7,
+              "prevClose": 82.5,
+              "change": -2.8,
+              "changePct": -3.39,
+              "amplitude": 4.0,
+              "volume": 66355332.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -4242219,
+                "trust": -3538000,
+                "dealer": -744397,
+                "total": -8524616,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 2271,
+                "marginSell": 1540,
+                "marginCashRedemption": 49,
+                "marginPrevBalance": 106206,
+                "marginBalance": 106888,
+                "shortBuy": 156,
+                "shortSell": 660,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 823,
+                "shortBalance": 1327,
+                "offsetting": 10,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "3711",
+              "name": "日月光投控",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.23,
+              "shares": 17390343,
+              "open": 496.0,
+              "high": 507.0,
+              "low": 478.0,
+              "close": 482.5,
+              "prevClose": 504.0,
+              "change": -21.5,
+              "changePct": -4.27,
+              "amplitude": 5.75,
+              "volume": 15362833.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -1648229,
+                "trust": -273000,
+                "dealer": 129780,
+                "total": -1791449,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 453,
+                "marginSell": 499,
+                "marginCashRedemption": 5,
+                "marginPrevBalance": 9119,
+                "marginBalance": 9068,
+                "shortBuy": 5,
+                "shortSell": 46,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 256,
+                "shortBalance": 297,
+                "offsetting": 12,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2454",
+              "name": "聯發科",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.2,
+              "shares": 2444273,
+              "open": 3395.0,
+              "high": 3485.0,
+              "low": 3330.0,
+              "close": 3355.0,
+              "prevClose": 3450.0,
+              "change": -95.0,
+              "changePct": -2.75,
+              "amplitude": 4.49,
+              "volume": 7614743.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -5487,
+                "trust": -704975,
+                "dealer": 268982,
+                "total": -441480,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 295,
+                "marginSell": 343,
+                "marginCashRedemption": 2,
+                "marginPrevBalance": 11078,
+                "marginBalance": 11028,
+                "shortBuy": 7,
+                "shortSell": 5,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 34,
+                "shortBalance": 32,
+                "offsetting": 3,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2376",
+              "name": "技嘉",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.01,
+              "shares": 33729378,
+              "open": 209.5,
+              "high": 210.5,
+              "low": 202.0,
+              "close": 204.0,
+              "prevClose": 209.0,
+              "change": -5.0,
+              "changePct": -2.39,
+              "amplitude": 4.07,
+              "volume": 7521227.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": 616987,
+                "trust": 23000,
+                "dealer": 101211,
+                "total": 741198,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 393,
+                "marginSell": 422,
+                "marginCashRedemption": 19,
+                "marginPrevBalance": 6251,
+                "marginBalance": 6203,
+                "shortBuy": 4,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 60,
+                "shortBalance": 56,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "FITXN01",
+              "name": "臺股期貨 202701",
+              "market": "TF",
+              "assetType": "future",
+              "weight": 0.98,
+              "quantity": 923.0,
+              "unit": "口",
+              "amount": null
+            },
+            {
+              "code": "6239",
+              "name": "力成",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.98,
+              "shares": 37230472,
+              "open": 183.0,
+              "high": 187.0,
+              "low": 176.0,
+              "close": 179.5,
+              "prevClose": 186.5,
+              "change": -7.0,
+              "changePct": -3.75,
+              "amplitude": 5.9,
+              "volume": 3792141.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -365211,
+                "trust": 0,
+                "dealer": -44319,
+                "total": -409530,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 290,
+                "marginSell": 203,
+                "marginCashRedemption": 12,
+                "marginPrevBalance": 14607,
+                "marginBalance": 14682,
+                "shortBuy": 5,
+                "shortSell": 21,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 24,
+                "shortBalance": 40,
+                "offsetting": 3,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2356",
+              "name": "英業達",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.97,
+              "shares": 170604529,
+              "open": 39.6,
+              "high": 39.9,
+              "low": 38.4,
+              "close": 38.7,
+              "prevClose": 39.45,
+              "change": -0.75,
+              "changePct": -1.9,
+              "amplitude": 3.8,
+              "volume": 8503596.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -1692022,
+                "trust": -46000,
+                "dealer": 442000,
+                "total": -1296022,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 113,
+                "marginSell": 110,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 20276,
+                "marginBalance": 20278,
+                "shortBuy": 27,
+                "shortSell": 45,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 100,
+                "shortBalance": 118,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "3702",
+              "name": "大聯大",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.93,
+              "shares": 81110070,
+              "open": 79.5,
+              "high": 80.0,
+              "low": 77.5,
+              "close": 78.7,
+              "prevClose": 80.0,
+              "change": -1.3,
+              "changePct": -1.62,
+              "amplitude": 3.12,
+              "volume": 7411625.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -123536,
+                "trust": 267000,
+                "dealer": 244509,
+                "total": 387973,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 536,
+                "marginSell": 87,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 12662,
+                "marginBalance": 13110,
+                "shortBuy": 0,
+                "shortSell": 2,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 151,
+                "shortBalance": 153,
+                "offsetting": 28,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2347",
+              "name": "聯強",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.91,
+              "shares": 86211034,
+              "open": 70.7,
+              "high": 72.5,
+              "low": 70.0,
+              "close": 72.0,
+              "prevClose": 71.2,
+              "change": 0.8,
+              "changePct": 1.12,
+              "amplitude": 3.51,
+              "volume": 7317648.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -3689466,
+                "trust": 3672000,
+                "dealer": 263743,
+                "total": 246277,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 48,
+                "marginSell": 30,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1364,
+                "marginBalance": 1382,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 3,
+                "shortBalance": 3,
+                "offsetting": 2,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2474",
+              "name": "可成",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.81,
+              "shares": 27483983,
+              "open": 198.5,
+              "high": 203.0,
+              "low": 198.5,
+              "close": 202.5,
+              "prevClose": 200.5,
+              "change": 2.0,
+              "changePct": 1.0,
+              "amplitude": 2.24,
+              "volume": 1453986.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": 300370,
+                "trust": 454000,
+                "dealer": 164267,
+                "total": 918637,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 28,
+                "marginSell": 44,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 3723,
+                "marginBalance": 3707,
+                "shortBuy": 105,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 537,
+                "shortBalance": 432,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2449",
+              "name": "京元電子",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.78,
+              "shares": 35132615,
+              "open": 157.0,
+              "high": 159.0,
+              "low": 148.5,
+              "close": 151.0,
+              "prevClose": 159.0,
+              "change": -8.0,
+              "changePct": -5.03,
+              "amplitude": 6.6,
+              "volume": 13305047.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -611054,
+                "trust": -264000,
+                "dealer": 485808,
+                "total": -389246,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 406,
+                "marginSell": 310,
+                "marginCashRedemption": 4,
+                "marginPrevBalance": 19600,
+                "marginBalance": 19692,
+                "shortBuy": 60,
+                "shortSell": 52,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 302,
+                "shortBalance": 294,
+                "offsetting": 9,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "1102",
+              "name": "亞泥",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.76,
+              "shares": 162125902,
+              "open": 32.1,
+              "high": 32.1,
+              "low": 31.7,
+              "close": 31.9,
+              "prevClose": 32.0,
+              "change": -0.1,
+              "changePct": -0.31,
+              "amplitude": 1.25,
+              "volume": 5465196.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -982405,
+                "trust": -65000,
+                "dealer": 440027,
+                "total": -607378,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 122,
+                "marginSell": 104,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1488,
+                "marginBalance": 1506,
+                "shortBuy": 0,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 2,
+                "shortBalance": 3,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2027",
+              "name": "大成鋼",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.75,
+              "shares": 117504872,
+              "open": 44.5,
+              "high": 44.6,
+              "low": 43.5,
+              "close": 43.85,
+              "prevClose": 44.6,
+              "change": -0.75,
+              "changePct": -1.68,
+              "amplitude": 2.47,
+              "volume": 7542115.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -744537,
+                "trust": -851275,
+                "dealer": 248950,
+                "total": -1346862,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 131,
+                "marginSell": 260,
+                "marginCashRedemption": 587,
+                "marginPrevBalance": 16112,
+                "marginBalance": 15396,
+                "shortBuy": 11,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 148,
+                "shortBalance": 138,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "6285",
+              "name": "啟碁",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.75,
+              "shares": 24215301,
+              "open": 203.0,
+              "high": 215.0,
+              "low": 196.5,
+              "close": 211.5,
+              "prevClose": 204.5,
+              "change": 7.0,
+              "changePct": 3.42,
+              "amplitude": 9.05,
+              "volume": 23458976.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -594888,
+                "trust": 1964000,
+                "dealer": 470491,
+                "total": 1839603,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 474,
+                "marginSell": 484,
+                "marginCashRedemption": 33,
+                "marginPrevBalance": 12409,
+                "marginBalance": 12366,
+                "shortBuy": 3,
+                "shortSell": 699,
+                "shortStockRedemption": 243,
+                "shortPrevBalance": 1048,
+                "shortBalance": 1501,
+                "offsetting": 20,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2324",
+              "name": "仁寶",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.74,
+              "shares": 217659012,
+              "open": 23.9,
+              "high": 23.95,
+              "low": 23.35,
+              "close": 23.35,
+              "prevClose": 24.0,
+              "change": -0.65,
+              "changePct": -2.71,
+              "amplitude": 2.5,
+              "volume": 20152764.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -7712921,
+                "trust": 2000,
+                "dealer": 722096,
+                "total": -6988825,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 416,
+                "marginSell": 796,
+                "marginCashRedemption": 231,
+                "marginPrevBalance": 46457,
+                "marginBalance": 45846,
+                "shortBuy": 8,
+                "shortSell": 6,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 522,
+                "shortBalance": 520,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2377",
+              "name": "微星",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.7,
+              "shares": 42242172,
+              "open": 115.5,
+              "high": 116.0,
+              "low": 113.0,
+              "close": 114.0,
+              "prevClose": 116.5,
+              "change": -2.5,
+              "changePct": -2.15,
+              "amplitude": 2.58,
+              "volume": 3290059.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -152659,
+                "trust": 248000,
+                "dealer": -188994,
+                "total": -93653,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 104,
+                "marginSell": 133,
+                "marginCashRedemption": 7,
+                "marginPrevBalance": 10125,
+                "marginBalance": 10089,
+                "shortBuy": 13,
+                "shortSell": 0,
+                "shortStockRedemption": 40,
+                "shortPrevBalance": 167,
+                "shortBalance": 114,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2105",
+              "name": "正新",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.66,
+              "shares": 158263211,
+              "open": 29.2,
+              "high": 29.2,
+              "low": 28.5,
+              "close": 28.65,
+              "prevClose": 29.3,
+              "change": -0.65,
+              "changePct": -2.22,
+              "amplitude": 2.39,
+              "volume": 3407497.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -1100967,
+                "trust": -242000,
+                "dealer": 446141,
+                "total": -896826,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 27,
+                "marginSell": 165,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 5169,
+                "marginBalance": 5031,
+                "shortBuy": 0,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 12,
+                "shortBalance": 13,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2353",
+              "name": "宏碁",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.59,
+              "shares": 150174104,
+              "open": 27.2,
+              "high": 27.35,
+              "low": 26.7,
+              "close": 26.7,
+              "prevClose": 27.25,
+              "change": -0.55,
+              "changePct": -2.02,
+              "amplitude": 2.39,
+              "volume": 7611548.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -433505,
+                "trust": -75000,
+                "dealer": 489908,
+                "total": -18597,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 81,
+                "marginSell": 180,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 28640,
+                "marginBalance": 28540,
+                "shortBuy": 1,
+                "shortSell": 8,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 1075,
+                "shortBalance": 1082,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2385",
+              "name": "群光",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.49,
+              "shares": 35569309,
+              "open": 95.3,
+              "high": 95.3,
+              "low": 92.1,
+              "close": 93.3,
+              "prevClose": 94.9,
+              "change": -1.6,
+              "changePct": -1.69,
+              "amplitude": 3.37,
+              "volume": 1179482.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -187077,
+                "trust": -58000,
+                "dealer": 141991,
+                "total": -103086,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 23,
+                "marginSell": 52,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 2604,
+                "marginBalance": 2575,
+                "shortBuy": 0,
+                "shortSell": 16,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 3,
+                "shortBalance": 19,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "3023",
+              "name": "信邦",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.49,
+              "shares": 12019669,
+              "open": 286.0,
+              "high": 289.0,
+              "low": 273.0,
+              "close": 278.0,
+              "prevClose": 290.5,
+              "change": -12.5,
+              "changePct": -4.3,
+              "amplitude": 5.51,
+              "volume": 1188537.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": 1445,
+                "trust": -17000,
+                "dealer": 37526,
+                "total": 21971,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 139,
+                "marginSell": 22,
+                "marginCashRedemption": 10,
+                "marginPrevBalance": 1080,
+                "marginBalance": 1187,
+                "shortBuy": 3,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 22,
+                "shortBalance": 19,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "3005",
+              "name": "神基",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.47,
+              "shares": 31803846,
+              "open": 103.0,
+              "high": 103.5,
+              "low": 101.5,
+              "close": 102.0,
+              "prevClose": 103.5,
+              "change": -1.5,
+              "changePct": -1.45,
+              "amplitude": 1.93,
+              "volume": 1056572.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -7634,
+                "trust": -34000,
+                "dealer": 105584,
+                "total": 63950,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 48,
+                "marginSell": 16,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 3003,
+                "marginBalance": 3034,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 0,
+                "shortBalance": 0,
+                "offsetting": 1,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "1513",
+              "name": "中興電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.47,
+              "shares": 24625438,
+              "open": 133.0,
+              "high": 134.5,
+              "low": 130.5,
+              "close": 131.5,
+              "prevClose": 134.0,
+              "change": -2.5,
+              "changePct": -1.87,
+              "amplitude": 2.99,
+              "volume": 939784.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -17746,
+                "trust": -36000,
+                "dealer": 47356,
+                "total": -6390,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 22,
+                "marginSell": 64,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 5552,
+                "marginBalance": 5510,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 28,
+                "shortBalance": 28,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "9904",
+              "name": "寶成",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.42,
+              "shares": 117928234,
+              "open": 24.55,
+              "high": 24.55,
+              "low": 24.0,
+              "close": 24.15,
+              "prevClose": 24.55,
+              "change": -0.4,
+              "changePct": -1.63,
+              "amplitude": 2.24,
+              "volume": 8320690.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -3459280,
+                "trust": -159000,
+                "dealer": 295271,
+                "total": -3323009,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 8,
+                "marginSell": 191,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 17742,
+                "marginBalance": 17559,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 2,
+                "shortBalance": 2,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            },
+            {
+              "code": "2645",
+              "name": "長榮航太",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.33,
+              "shares": 14489813,
+              "open": 152.5,
+              "high": 160.5,
+              "low": 152.0,
+              "close": 157.5,
+              "prevClose": 154.5,
+              "change": 3.0,
+              "changePct": 1.94,
+              "amplitude": 5.5,
+              "volume": 1450093.0,
+              "quoteDate": "2026-12-15",
+              "inst": {
+                "foreign": -451687,
+                "trust": 0,
+                "dealer": 40531,
+                "total": -411156,
+                "date": "2026-12-15"
+              },
+              "margin": {
+                "marginBuy": 27,
+                "marginSell": 37,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 2316,
+                "marginBalance": 2306,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 7,
+                "shortBalance": 7,
+                "offsetting": 0,
+                "date": "2026-12-14"
+              }
+            }
+          ]
         }
       ],
       "dividends": [
@@ -1404185,7 +1406202,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:10+08:00",
+        "fetchedAt": "2026-12-15T17:34:22+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -1404341,6 +1406358,11 @@ window.DATA = {
             "date": "2026-12-14",
             "nav": 44.37,
             "premiumPct": 0.34
+          },
+          {
+            "date": "2026-12-15",
+            "nav": 43.12,
+            "premiumPct": 0.42
           }
         ]
       },
@@ -1510908,7 +1512930,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-15T07:20:49+08:00",
+          "fetched_at": "2026-12-15T17:31:38+08:00",
           "count": 31,
           "self": {
             "open": 27.83,
@@ -1512179,11 +1514201,11 @@ window.DATA = {
         "fundSizeHundredMillion": 5642.43,
         "beneficiaryTenThousands": 184.0,
         "tags": [
-          "高股息",
-          "公司治理及ESG"
+          "公司治理及ESG",
+          "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:10+08:00",
+        "fetchedAt": "2026-12-15T17:34:22+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -1619738,7 +1621760,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-15T07:20:49+08:00",
+          "fetched_at": "2026-12-15T17:31:38+08:00",
           "count": 31,
           "self": {
             "open": 38.49,
@@ -1620984,7 +1623006,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:11+08:00",
+        "fetchedAt": "2026-12-15T17:34:23+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -1763455,7 +1765477,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-15T07:20:49+08:00",
+          "fetched_at": "2026-12-15T17:31:38+08:00",
           "count": 41,
           "self": {
             "open": 26.71,
@@ -1765124,7 +1767146,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:11+08:00",
+        "fetchedAt": "2026-12-15T17:34:24+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -1940410,7 +1942432,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-15T07:20:49+08:00",
+          "fetched_at": "2026-12-15T17:31:38+08:00",
           "count": 51,
           "self": {
             "open": 31.94,
@@ -1942436,7 +1944458,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:12+08:00",
+        "fetchedAt": "2026-12-15T17:34:24+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -2114684,7 +2116706,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-15T07:20:57+08:00",
+          "fetched_at": "2026-12-15T17:31:46+08:00",
           "count": 52,
           "self": {
             "open": 199.2,
@@ -2116734,7 +2118756,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:12+08:00",
+        "fetchedAt": "2026-12-15T17:34:26+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -2116890,6 +2118912,11 @@ window.DATA = {
             "date": "2026-12-14",
             "nav": 195.68,
             "premiumPct": 0.14
+          },
+          {
+            "date": "2026-12-15",
+            "nav": 190.51,
+            "premiumPct": 0.47
           }
         ]
       },
@@ -2124401,7 +2126428,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-15T07:20:57+08:00",
+          "fetched_at": "2026-12-15T17:31:46+08:00",
           "count": 7,
           "self": {
             "open": 22.66,
@@ -2124551,7 +2126578,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:13+08:00",
+        "fetchedAt": "2026-12-15T17:34:26+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -2124707,6 +2126734,11 @@ window.DATA = {
             "date": "2026-12-14",
             "nav": 22.35,
             "premiumPct": -0.54
+          },
+          {
+            "date": "2026-12-15",
+            "nav": 21.06,
+            "premiumPct": 0.43
           }
         ]
       },
@@ -2179328,7 +2181360,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-15T07:20:56+08:00",
+          "fetched_at": "2026-12-15T17:31:46+08:00",
           "count": 31,
           "self": {
             "open": 64.1,
@@ -2179379,7 +2181411,7 @@ window.DATA = {
               "change": 28.14,
               "changePct": 8.72,
               "amplitude": 7.35,
-              "volume": 59564400,
+              "volume": 59654300,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -2179398,7 +2181430,7 @@ window.DATA = {
               "change": 1.96,
               "changePct": 1.56,
               "amplitude": 4.01,
-              "volume": 272607300,
+              "volume": 273610100,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -2179417,7 +2181449,7 @@ window.DATA = {
               "change": 46.98,
               "changePct": 6.62,
               "amplitude": 6.32,
-              "volume": 43327400,
+              "volume": 43519000,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -2179493,7 +2181525,7 @@ window.DATA = {
               "change": 12.83,
               "changePct": 3.15,
               "amplitude": 5.33,
-              "volume": 24085700,
+              "volume": 24149600,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -2179531,7 +2181563,7 @@ window.DATA = {
               "change": 6.71,
               "changePct": 2.07,
               "amplitude": 3.16,
-              "volume": 13396500,
+              "volume": 13418700,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -2179607,7 +2181639,7 @@ window.DATA = {
               "change": 3.69,
               "changePct": 2.54,
               "amplitude": 5.95,
-              "volume": 18788200,
+              "volume": 18817700,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -2179645,7 +2181677,7 @@ window.DATA = {
               "change": 1.37,
               "changePct": 2.57,
               "amplitude": 4.35,
-              "volume": 80176400,
+              "volume": 80277700,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -2179683,7 +2181715,7 @@ window.DATA = {
               "change": 16.64,
               "changePct": 6.96,
               "amplitude": 10.09,
-              "volume": 8120900,
+              "volume": 8141900,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -2179778,7 +2181810,7 @@ window.DATA = {
               "change": 4.83,
               "changePct": 3.18,
               "amplitude": 6.49,
-              "volume": 3820500,
+              "volume": 3831800,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -2179892,7 +2181924,7 @@ window.DATA = {
               "change": 1.61,
               "changePct": 1.86,
               "amplitude": 7.08,
-              "volume": 6769800,
+              "volume": 6799400,
               "currency": "USD",
               "quoteDate": "2026-12-11"
             },
@@ -2179969,11 +2182001,11 @@ window.DATA = {
         "fundSizeHundredMillion": 709.16,
         "beneficiaryTenThousands": 21.05,
         "tags": [
-          "科技主題型",
-          "大型權值"
+          "大型權值",
+          "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-15T07:22:12+08:00",
+        "fetchedAt": "2026-12-15T17:34:25+08:00",
         "navHistory": [
           {
             "date": "2026-11-02",
@@ -2180124,6 +2182156,11 @@ window.DATA = {
             "date": "2026-12-11",
             "nav": 67.19,
             "premiumPct": -5.42
+          },
+          {
+            "date": "2026-12-14",
+            "nav": 65.01,
+            "premiumPct": 2.6
           }
         ]
       },
