@@ -2066,6 +2066,13 @@
     "business": "尚無可用公開摘要。",
     "source": ""
   },
+  "FITEN01": {
+    "name": "2027/01電子指數期貨",
+    "market": "TF",
+    "industry": "",
+    "business": "尚無可用公開摘要。",
+    "source": ""
+  },
   "FITEN12": {
     "name": "2026/12電子指數期貨",
     "market": "TF",
@@ -2082,6 +2089,13 @@
   },
   "FITXN12": {
     "name": "臺股期貨 202612",
+    "market": "TF",
+    "industry": "",
+    "business": "尚無可用公開摘要。",
+    "source": ""
+  },
+  "FIVHF01": {
+    "name": "2027/01富邦科技ETF期貨",
     "market": "TF",
     "industry": "",
     "business": "尚無可用公開摘要。",
