@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "fetched_at": "2026-12-16T06:21:03+08:00",
+  "fetched_at": "2026-12-16T07:21:01+08:00",
   "count": 31,
   "self": {
     "open": 66.8,
@@ -303,25 +303,6 @@
       "quoteDate": "2026-12-14"
     },
     {
-      "code": "INTC",
-      "name": "Intel",
-      "market": "US",
-      "assetType": "stock",
-      "weight": 3.01,
-      "shares": 1201808,
-      "open": 54.24,
-      "high": 55.3,
-      "low": 51.78,
-      "close": 51.86,
-      "prevClose": 54.65,
-      "change": -2.79,
-      "changePct": -5.11,
-      "amplitude": 6.44,
-      "volume": 88441400,
-      "currency": "USD",
-      "quoteDate": "2026-12-14"
-    },
-    {
       "code": "LRCX",
       "name": "Lam Research",
       "market": "US",
@@ -337,6 +318,25 @@
       "changePct": -4.21,
       "amplitude": 5.71,
       "volume": 11436800,
+      "currency": "USD",
+      "quoteDate": "2026-12-14"
+    },
+    {
+      "code": "INTC",
+      "name": "Intel",
+      "market": "US",
+      "assetType": "stock",
+      "weight": 3.01,
+      "shares": 1201808,
+      "open": 54.24,
+      "high": 55.3,
+      "low": 51.78,
+      "close": 51.86,
+      "prevClose": 54.65,
+      "change": -2.79,
+      "changePct": -5.11,
+      "amplitude": 6.44,
+      "volume": 88441400,
       "currency": "USD",
       "quoteDate": "2026-12-14"
     },
