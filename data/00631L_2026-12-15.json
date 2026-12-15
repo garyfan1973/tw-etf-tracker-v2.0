@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "fetched_at": "2026-12-15T20:31:01+08:00",
+  "fetched_at": "2026-12-15T21:32:04+08:00",
   "count": 4,
   "self": {
     "open": 21.59,
@@ -21,7 +21,20 @@
     "total": -157495619,
     "date": "2026-12-15"
   },
-  "selfMargin": null,
+  "selfMargin": {
+    "marginBuy": 22717,
+    "marginSell": 9914,
+    "marginCashRedemption": 333,
+    "marginPrevBalance": 373431,
+    "marginBalance": 385901,
+    "shortBuy": 3487,
+    "shortSell": 894,
+    "shortStockRedemption": 1,
+    "shortPrevBalance": 20532,
+    "shortBalance": 17938,
+    "offsetting": 1540,
+    "date": "2026-12-15"
+  },
   "holdings": [
     {
       "code": "FITXN01",
@@ -58,18 +71,18 @@
         "date": "2026-12-15"
       },
       "margin": {
-        "marginBuy": 609,
-        "marginSell": 523,
-        "marginCashRedemption": 81,
-        "marginPrevBalance": 27298,
-        "marginBalance": 27303,
-        "shortBuy": 0,
-        "shortSell": 30,
+        "marginBuy": 1167,
+        "marginSell": 197,
+        "marginCashRedemption": 30,
+        "marginPrevBalance": 27303,
+        "marginBalance": 28243,
+        "shortBuy": 3,
+        "shortSell": 0,
         "shortStockRedemption": 0,
-        "shortPrevBalance": 2,
-        "shortBalance": 32,
-        "offsetting": 1,
-        "date": "2026-12-14"
+        "shortPrevBalance": 32,
+        "shortBalance": 29,
+        "offsetting": 0,
+        "date": "2026-12-15"
       }
     },
     {
