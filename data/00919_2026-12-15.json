@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "fetched_at": "2026-12-16T07:20:54+08:00",
+  "fetched_at": "2026-12-16T17:31:26+08:00",
   "count": 41,
   "self": {
     "open": 26.37,
@@ -615,45 +615,6 @@
       }
     },
     {
-      "code": "2855",
-      "name": "統一證",
-      "market": "TW",
-      "assetType": "stock",
-      "weight": 1.02,
-      "shares": 119070000,
-      "open": 46.5,
-      "high": 47.45,
-      "low": 46.15,
-      "close": 47.35,
-      "prevClose": 46.85,
-      "change": 0.5,
-      "changePct": 1.07,
-      "amplitude": 2.77,
-      "volume": 3445236.0,
-      "quoteDate": "2026-12-15",
-      "inst": {
-        "foreign": 1155016,
-        "trust": 536000,
-        "dealer": 0,
-        "total": 1691016,
-        "date": "2026-12-15"
-      },
-      "margin": {
-        "marginBuy": 9,
-        "marginSell": 11,
-        "marginCashRedemption": 0,
-        "marginPrevBalance": 3165,
-        "marginBalance": 3163,
-        "shortBuy": 5,
-        "shortSell": 21,
-        "shortStockRedemption": 0,
-        "shortPrevBalance": 179,
-        "shortBalance": 195,
-        "offsetting": 0,
-        "date": "2026-12-15"
-      }
-    },
-    {
       "code": "1402",
       "name": "遠東新",
       "market": "TW",
@@ -688,6 +649,45 @@
         "shortStockRedemption": 0,
         "shortPrevBalance": 137,
         "shortBalance": 121,
+        "offsetting": 0,
+        "date": "2026-12-15"
+      }
+    },
+    {
+      "code": "2855",
+      "name": "統一證",
+      "market": "TW",
+      "assetType": "stock",
+      "weight": 1.02,
+      "shares": 119070000,
+      "open": 46.5,
+      "high": 47.45,
+      "low": 46.15,
+      "close": 47.35,
+      "prevClose": 46.85,
+      "change": 0.5,
+      "changePct": 1.07,
+      "amplitude": 2.77,
+      "volume": 3445236.0,
+      "quoteDate": "2026-12-15",
+      "inst": {
+        "foreign": 1155016,
+        "trust": 536000,
+        "dealer": 0,
+        "total": 1691016,
+        "date": "2026-12-15"
+      },
+      "margin": {
+        "marginBuy": 9,
+        "marginSell": 11,
+        "marginCashRedemption": 0,
+        "marginPrevBalance": 3165,
+        "marginBalance": 3163,
+        "shortBuy": 5,
+        "shortSell": 21,
+        "shortStockRedemption": 0,
+        "shortPrevBalance": 179,
+        "shortBalance": 195,
         "offsetting": 0,
         "date": "2026-12-15"
       }
@@ -1349,14 +1349,6 @@
       }
     },
     {
-      "code": "FITXN12",
-      "name": "台指期202612",
-      "market": "TF",
-      "assetType": "stock",
-      "weight": 0.39,
-      "shares": 304
-    },
-    {
       "code": "1319",
       "name": "東陽",
       "market": "TW",
@@ -1394,6 +1386,14 @@
         "offsetting": 3,
         "date": "2026-12-15"
       }
+    },
+    {
+      "code": "FITXN12",
+      "name": "台指期202612",
+      "market": "TF",
+      "assetType": "stock",
+      "weight": 0.39,
+      "shares": 304
     },
     {
       "code": "2458",
