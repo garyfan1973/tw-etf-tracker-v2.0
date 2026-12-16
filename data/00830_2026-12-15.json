@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "fetched_at": "2026-12-16T23:30:54+08:00",
+  "fetched_at": "2026-12-17T05:20:58+08:00",
   "count": 31,
   "self": {
     "open": 65.55,
@@ -51,7 +51,7 @@
       "change": 1.83,
       "changePct": 0.53,
       "amplitude": 2.73,
-      "volume": 32745900,
+      "volume": 32860700,
       "currency": "USD",
       "quoteDate": "2026-12-15"
     },
@@ -70,7 +70,7 @@
       "change": -4.4,
       "changePct": -3.56,
       "amplitude": 3.61,
-      "volume": 297959200,
+      "volume": 303972000,
       "currency": "USD",
       "quoteDate": "2026-12-15"
     },
@@ -89,7 +89,7 @@
       "change": 3.61,
       "changePct": 0.49,
       "amplitude": 4.68,
-      "volume": 41936600,
+      "volume": 42411300,
       "currency": "USD",
       "quoteDate": "2026-12-15"
     },
@@ -146,7 +146,7 @@
       "change": 7.29,
       "changePct": 1.78,
       "amplitude": 5.52,
-      "volume": 23753300,
+      "volume": 23890700,
       "currency": "USD",
       "quoteDate": "2026-12-15"
     },
@@ -165,7 +165,7 @@
       "change": -2.37,
       "changePct": -1.6,
       "amplitude": 4.11,
-      "volume": 7814300,
+      "volume": 7829200,
       "currency": "USD",
       "quoteDate": "2026-12-15"
     },
@@ -184,7 +184,7 @@
       "change": -5.79,
       "changePct": -1.79,
       "amplitude": 2.62,
-      "volume": 11387400,
+      "volume": 11481200,
       "currency": "USD",
       "quoteDate": "2026-12-15"
     },
@@ -260,7 +260,7 @@
       "change": 1.65,
       "changePct": 1.12,
       "amplitude": 3.82,
-      "volume": 19619800,
+      "volume": 19741400,
       "currency": "USD",
       "quoteDate": "2026-12-15"
     },
@@ -298,7 +298,7 @@
       "change": -7.14,
       "changePct": -2.4,
       "amplitude": 5.06,
-      "volume": 5646900,
+      "volume": 5660600,
       "currency": "USD",
       "quoteDate": "2026-12-15"
     },
@@ -317,7 +317,7 @@
       "change": -0.54,
       "changePct": -1.04,
       "amplitude": 4.28,
-      "volume": 90843400,
+      "volume": 91334400,
       "currency": "USD",
       "quoteDate": "2026-12-15"
     },
@@ -336,7 +336,7 @@
       "change": -3.22,
       "changePct": -1.85,
       "amplitude": 4.98,
-      "volume": 9932400,
+      "volume": 9948300,
       "currency": "USD",
       "quoteDate": "2026-12-15"
     },
@@ -355,7 +355,7 @@
       "change": -0.93,
       "changePct": -0.37,
       "amplitude": 6.99,
-      "volume": 5901100,
+      "volume": 5954100,
       "currency": "USD",
       "quoteDate": "2026-12-15"
     },
@@ -393,7 +393,7 @@
       "change": 3.46,
       "changePct": 1.88,
       "amplitude": 5.42,
-      "volume": 2943700,
+      "volume": 2972700,
       "currency": "USD",
       "quoteDate": "2026-12-15"
     },
@@ -450,7 +450,7 @@
       "change": 4.54,
       "changePct": 2.99,
       "amplitude": 5.71,
-      "volume": 4469300,
+      "volume": 4487200,
       "currency": "USD",
       "quoteDate": "2026-12-15"
     },
@@ -564,7 +564,7 @@
       "change": 0.61,
       "changePct": 0.73,
       "amplitude": 5.2,
-      "volume": 5402500,
+      "volume": 5468400,
       "currency": "USD",
       "quoteDate": "2026-12-15"
     },
