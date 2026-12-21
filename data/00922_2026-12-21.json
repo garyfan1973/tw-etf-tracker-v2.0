@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "fetched_at": "2026-12-21T18:33:05+08:00",
+  "fetched_at": "2026-12-21T20:30:50+08:00",
   "count": 51,
   "self": {
     "open": 33.22,
@@ -315,9 +315,9 @@
       "quoteDate": "2026-12-21",
       "inst": {
         "foreign": -15728680,
-        "trust": 28330678,
+        "trust": 27728678,
         "dealer": 1597237,
-        "total": 14199235,
+        "total": 13597235,
         "date": "2026-12-21"
       },
       "margin": {
@@ -393,9 +393,9 @@
       "quoteDate": "2026-12-21",
       "inst": {
         "foreign": 258509,
-        "trust": -169347,
+        "trust": -314347,
         "dealer": 43296,
-        "total": 132458,
+        "total": -12542,
         "date": "2026-12-21"
       },
       "margin": {
@@ -783,9 +783,9 @@
       "quoteDate": "2026-12-21",
       "inst": {
         "foreign": 6769610,
-        "trust": -8001061,
+        "trust": -7293061,
         "dealer": 1109775,
-        "total": -121676,
+        "total": 586324,
         "date": "2026-12-21"
       },
       "margin": {
@@ -1105,9 +1105,9 @@
       "quoteDate": "2026-12-21",
       "inst": {
         "foreign": 1490287,
-        "trust": -3292000,
+        "trust": -2620000,
         "dealer": 160160,
-        "total": -1641553,
+        "total": -969553,
         "date": "2026-12-21"
       },
       "margin": {
@@ -1183,9 +1183,9 @@
       "quoteDate": "2026-12-21",
       "inst": {
         "foreign": -1244528,
-        "trust": 180000,
+        "trust": 976000,
         "dealer": 175452,
-        "total": -889076,
+        "total": -93076,
         "date": "2026-12-21"
       },
       "margin": {
@@ -1222,9 +1222,9 @@
       "quoteDate": "2026-12-21",
       "inst": {
         "foreign": 607706,
-        "trust": 85825,
+        "trust": 88825,
         "dealer": 9806,
-        "total": 703337,
+        "total": 706337,
         "date": "2026-12-21"
       },
       "margin": {
@@ -1261,9 +1261,9 @@
       "quoteDate": "2026-12-21",
       "inst": {
         "foreign": -33835,
-        "trust": 50000,
+        "trust": 62000,
         "dealer": 65373,
-        "total": 81538,
+        "total": 93538,
         "date": "2026-12-21"
       },
       "margin": {
@@ -1339,9 +1339,9 @@
       "quoteDate": "2026-12-21",
       "inst": {
         "foreign": 13214541,
-        "trust": -41756446,
+        "trust": -42331446,
         "dealer": 1514493,
-        "total": -27027412,
+        "total": -27602412,
         "date": "2026-12-21"
       },
       "margin": {
@@ -1417,9 +1417,9 @@
       "quoteDate": "2026-12-21",
       "inst": {
         "foreign": 137011,
-        "trust": 48024,
+        "trust": 35024,
         "dealer": 16580,
-        "total": 201615,
+        "total": 188615,
         "date": "2026-12-21"
       },
       "margin": {
