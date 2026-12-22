@@ -1,5 +1,5 @@
 window.DATA = {
-  "generated_at": "2026-12-22T17:35:11+08:00",
+  "generated_at": "2026-12-22T18:34:34+08:00",
   "etfs": {
     "00981A": {
       "name": "主動統一台股增長",
@@ -182316,7 +182316,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-21",
-          "fetched_at": "2026-12-22T17:32:15+08:00",
+          "fetched_at": "2026-12-22T18:30:33+08:00",
           "count": 52,
           "self": {
             "open": 21.09,
@@ -182330,7 +182330,13 @@ window.DATA = {
             "volume": 143587587.0,
             "quoteDate": "2026-12-21"
           },
-          "selfInstitutional": null,
+          "selfInstitutional": {
+            "foreign": 8637508,
+            "trust": 0,
+            "dealer": 1774862,
+            "total": 10412370,
+            "date": "2026-12-21"
+          },
           "selfMargin": {
             "marginBuy": 8146,
             "marginSell": 11073,
@@ -182364,11 +182370,11 @@ window.DATA = {
               "volume": 28841692.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 6480117,
-                "trust": -2788631,
-                "dealer": 881056,
-                "total": 4572542,
-                "date": "2026-12-18"
+                "foreign": 6388746,
+                "trust": 583365,
+                "dealer": 1972371,
+                "total": 8944482,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 659,
@@ -182403,11 +182409,11 @@ window.DATA = {
               "volume": 2737645.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -90244,
-                "trust": 114862,
-                "dealer": -105754,
-                "total": -81136,
-                "date": "2026-12-18"
+                "foreign": -54116,
+                "trust": -79200,
+                "dealer": 3799,
+                "total": -129517,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 112,
@@ -182442,11 +182448,11 @@ window.DATA = {
               "volume": 2366738.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -115684,
-                "trust": 363773,
-                "dealer": -79958,
-                "total": 168131,
-                "date": "2026-12-18"
+                "foreign": 133651,
+                "trust": -95137,
+                "dealer": 59267,
+                "total": 97781,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 98,
@@ -182481,11 +182487,11 @@ window.DATA = {
               "volume": 9601713.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1882992,
-                "trust": -742335,
-                "dealer": 32103,
-                "total": 1172760,
-                "date": "2026-12-18"
+                "foreign": 2062942,
+                "trust": -90426,
+                "dealer": 333495,
+                "total": 2306011,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 336,
@@ -182520,11 +182526,11 @@ window.DATA = {
               "volume": 5991948.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 914072,
-                "trust": 136354,
-                "dealer": -102008,
-                "total": 948418,
-                "date": "2026-12-18"
+                "foreign": 258509,
+                "trust": -314347,
+                "dealer": 43296,
+                "total": -12542,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 376,
@@ -182559,11 +182565,11 @@ window.DATA = {
               "volume": 17664098.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2317035,
-                "trust": -2747905,
-                "dealer": 129657,
-                "total": -301213,
-                "date": "2026-12-18"
+                "foreign": 7396804,
+                "trust": -3598331,
+                "dealer": 315887,
+                "total": 4114360,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 358,
@@ -182598,11 +182604,11 @@ window.DATA = {
               "volume": 1544988.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 146349,
-                "trust": 164001,
-                "dealer": -26795,
-                "total": 283555,
-                "date": "2026-12-18"
+                "foreign": -64024,
+                "trust": 28042,
+                "dealer": -56216,
+                "total": -92198,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 163,
@@ -182637,11 +182643,11 @@ window.DATA = {
               "volume": 28343649.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -6601007,
-                "trust": 4553166,
-                "dealer": -387805,
-                "total": -2435646,
-                "date": "2026-12-18"
+                "foreign": 420337,
+                "trust": 87791,
+                "dealer": 187399,
+                "total": 695527,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1275,
@@ -182718,11 +182724,11 @@ window.DATA = {
               "volume": 13249157.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1633010,
-                "trust": 170608,
-                "dealer": -11221,
-                "total": 1792397,
-                "date": "2026-12-18"
+                "foreign": 192883,
+                "trust": 1300071,
+                "dealer": 36647,
+                "total": 1529601,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 405,
@@ -182757,11 +182763,11 @@ window.DATA = {
               "volume": 2228821.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -39689,
-                "trust": 93890,
-                "dealer": -9950,
-                "total": 44251,
-                "date": "2026-12-18"
+                "foreign": 207261,
+                "trust": -96712,
+                "dealer": 37572,
+                "total": 148121,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 147,
@@ -182796,11 +182802,11 @@ window.DATA = {
               "volume": 20637533.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2458200,
-                "trust": -849115,
-                "dealer": -142180,
-                "total": 1466905,
-                "date": "2026-12-18"
+                "foreign": 2946671,
+                "trust": -137599,
+                "dealer": 276323,
+                "total": 3085395,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 602,
@@ -182835,11 +182841,11 @@ window.DATA = {
               "volume": 8217196.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -5076936,
-                "trust": 6011276,
-                "dealer": -49561,
-                "total": 884779,
-                "date": "2026-12-18"
+                "foreign": -4052098,
+                "trust": 4895963,
+                "dealer": 20202,
+                "total": 864067,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 84,
@@ -182874,11 +182880,11 @@ window.DATA = {
               "volume": 13816923.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 259828,
-                "trust": -451522,
-                "dealer": -88585,
-                "total": -280279,
-                "date": "2026-12-18"
+                "foreign": 2106566,
+                "trust": -1276978,
+                "dealer": 131057,
+                "total": 960645,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 488,
@@ -182913,11 +182919,11 @@ window.DATA = {
               "volume": 2541847.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 219980,
-                "trust": -28996,
-                "dealer": -6680,
-                "total": 184304,
-                "date": "2026-12-18"
+                "foreign": 724492,
+                "trust": -665523,
+                "dealer": 32285,
+                "total": 91254,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 112,
@@ -182952,11 +182958,11 @@ window.DATA = {
               "volume": 86133557.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -32040581,
-                "trust": 28887927,
-                "dealer": -150083,
-                "total": -3302737,
-                "date": "2026-12-18"
+                "foreign": -15728680,
+                "trust": 27728678,
+                "dealer": 1597237,
+                "total": 13597235,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 2596,
@@ -183023,11 +183029,11 @@ window.DATA = {
               "volume": 1106882.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -371127,
-                "trust": -9943,
-                "dealer": -14424,
-                "total": -395494,
-                "date": "2026-12-18"
+                "foreign": 148332,
+                "trust": -241200,
+                "dealer": 6535,
+                "total": -86333,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 32,
@@ -183094,11 +183100,11 @@ window.DATA = {
               "volume": 17643060.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 32876529,
-                "trust": -31789819,
-                "dealer": -372259,
-                "total": 714451,
-                "date": "2026-12-18"
+                "foreign": -5255688,
+                "trust": 5439426,
+                "dealer": 365763,
+                "total": 549501,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 661,
@@ -183133,11 +183139,11 @@ window.DATA = {
               "volume": 4011077.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -164229,
-                "trust": 169819,
-                "dealer": -45428,
-                "total": -39838,
-                "date": "2026-12-18"
+                "foreign": -174968,
+                "trust": 171000,
+                "dealer": -5915,
+                "total": -9883,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 171,
@@ -183172,11 +183178,11 @@ window.DATA = {
               "volume": 1356988.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -19206,
-                "trust": 503743,
-                "dealer": -57167,
-                "total": 427370,
-                "date": "2026-12-18"
+                "foreign": -401784,
+                "trust": 532748,
+                "dealer": -21836,
+                "total": 109128,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 47,
@@ -183211,11 +183217,11 @@ window.DATA = {
               "volume": 33359668.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2891897,
-                "trust": 13271665,
-                "dealer": 358469,
-                "total": 16522031,
-                "date": "2026-12-18"
+                "foreign": -3282728,
+                "trust": 10792803,
+                "dealer": 913665,
+                "total": 8423740,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 168,
@@ -183282,11 +183288,11 @@ window.DATA = {
               "volume": 78110594.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 26811566,
-                "trust": -32353072,
-                "dealer": 486578,
-                "total": -5054928,
-                "date": "2026-12-18"
+                "foreign": 29113908,
+                "trust": -24333000,
+                "dealer": 3464972,
+                "total": 8245880,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 321,
@@ -183321,11 +183327,11 @@ window.DATA = {
               "volume": 2602352.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -378535,
-                "trust": 2464,
-                "dealer": -27624,
-                "total": -403695,
-                "date": "2026-12-18"
+                "foreign": -285451,
+                "trust": 0,
+                "dealer": -1424,
+                "total": -286875,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 332,
@@ -183392,11 +183398,11 @@ window.DATA = {
               "volume": 239249069.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 144917477,
-                "trust": -212745564,
-                "dealer": 3405682,
-                "total": -64422405,
-                "date": "2026-12-18"
+                "foreign": 99625690,
+                "trust": -127973162,
+                "dealer": 1727019,
+                "total": -26620453,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1674,
@@ -183431,11 +183437,11 @@ window.DATA = {
               "volume": 3844104.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -836768,
-                "trust": 3457,
-                "dealer": -248,
-                "total": -833559,
-                "date": "2026-12-18"
+                "foreign": -375139,
+                "trust": -18000,
+                "dealer": -134870,
+                "total": -528009,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 316,
@@ -183470,11 +183476,11 @@ window.DATA = {
               "volume": 1126033.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 300331,
-                "trust": 3173,
-                "dealer": 22359,
-                "total": 325863,
-                "date": "2026-12-18"
+                "foreign": 426468,
+                "trust": 0,
+                "dealer": 20523,
+                "total": 446991,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 53,
@@ -183509,11 +183515,11 @@ window.DATA = {
               "volume": 584149.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -45752,
-                "trust": 11022,
-                "dealer": -1525,
-                "total": -36255,
-                "date": "2026-12-18"
+                "foreign": 45566,
+                "trust": 913,
+                "dealer": 1355,
+                "total": 47834,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 61,
@@ -183548,11 +183554,11 @@ window.DATA = {
               "volume": 1262498.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 162259,
-                "trust": -108714,
-                "dealer": 14737,
-                "total": 68282,
-                "date": "2026-12-18"
+                "foreign": -277453,
+                "trust": 60636,
+                "dealer": 8299,
+                "total": -208518,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 31,
@@ -183586,6 +183592,13 @@ window.DATA = {
               "amplitude": 9.34,
               "volume": 25023666.0,
               "quoteDate": "2026-12-21",
+              "inst": {
+                "foreign": 1599334,
+                "trust": 2735000,
+                "dealer": 358331,
+                "total": 4692665,
+                "date": "2026-12-21"
+              },
               "margin": {
                 "marginBuy": 1182,
                 "marginSell": 1387,
@@ -183619,11 +183632,11 @@ window.DATA = {
               "volume": 15130127.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -8030924,
-                "trust": 7786315,
-                "dealer": 41585,
-                "total": -203024,
-                "date": "2026-12-18"
+                "foreign": -6877170,
+                "trust": 7277008,
+                "dealer": 172864,
+                "total": 572702,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 279,
@@ -183722,11 +183735,11 @@ window.DATA = {
               "volume": 51169225.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -2387670,
-                "trust": 1669156,
-                "dealer": 4890,
-                "total": -713624,
-                "date": "2026-12-18"
+                "foreign": -8122131,
+                "trust": -3467179,
+                "dealer": -2100590,
+                "total": -13689900,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 3134,
@@ -183761,11 +183774,11 @@ window.DATA = {
               "volume": 18548283.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4283098,
-                "trust": 5496052,
-                "dealer": 1291037,
-                "total": 11070187,
-                "date": "2026-12-18"
+                "foreign": 1205893,
+                "trust": 22000,
+                "dealer": 606000,
+                "total": 1833893,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 185,
@@ -183832,11 +183845,11 @@ window.DATA = {
               "volume": 219581.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 203858,
+                "foreign": 3035,
                 "trust": 0,
-                "dealer": 4688,
-                "total": 208546,
-                "date": "2026-12-18"
+                "dealer": 2724,
+                "total": 5759,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 22,
@@ -183871,11 +183884,11 @@ window.DATA = {
               "volume": 20396470.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -101714,
-                "trust": -3537473,
-                "dealer": 40497,
-                "total": -3598690,
-                "date": "2026-12-18"
+                "foreign": 4792278,
+                "trust": -3257784,
+                "dealer": 487427,
+                "total": 2021921,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 696,
@@ -183942,11 +183955,11 @@ window.DATA = {
               "volume": 1005097.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -130473,
-                "trust": 39994,
-                "dealer": -16233,
-                "total": -106712,
-                "date": "2026-12-18"
+                "foreign": -102112,
+                "trust": -60000,
+                "dealer": 19630,
+                "total": -142482,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 44,
@@ -183981,11 +183994,11 @@ window.DATA = {
               "volume": 95897989.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -22487266,
-                "trust": 192952,
-                "dealer": -2330934,
-                "total": -24625248,
-                "date": "2026-12-18"
+                "foreign": -8995507,
+                "trust": 4000,
+                "dealer": -977497,
+                "total": -9969004,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 3662,
@@ -184020,11 +184033,11 @@ window.DATA = {
               "volume": 2990194.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 698975,
-                "trust": -187271,
-                "dealer": 41320,
-                "total": 553024,
-                "date": "2026-12-18"
+                "foreign": 243491,
+                "trust": 127417,
+                "dealer": -13394,
+                "total": 357514,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 32,
@@ -184059,11 +184072,11 @@ window.DATA = {
               "volume": 22870317.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -19456023,
-                "trust": 23235687,
-                "dealer": -85801,
-                "total": 3693863,
-                "date": "2026-12-18"
+                "foreign": -13308585,
+                "trust": 15910322,
+                "dealer": -335926,
+                "total": 2265811,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 209,
@@ -184098,11 +184111,11 @@ window.DATA = {
               "volume": 43453444.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -19014980,
-                "trust": 11645649,
-                "dealer": -449796,
-                "total": -7819127,
-                "date": "2026-12-18"
+                "foreign": -5521317,
+                "trust": 7812409,
+                "dealer": 1715423,
+                "total": 4006515,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1090,
@@ -184137,11 +184150,11 @@ window.DATA = {
               "volume": 1591264.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -177269,
-                "trust": 306297,
-                "dealer": 22706,
-                "total": 151734,
-                "date": "2026-12-18"
+                "foreign": -80032,
+                "trust": 2000,
+                "dealer": 31059,
+                "total": -46973,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 17,
@@ -184176,11 +184189,11 @@ window.DATA = {
               "volume": 6262222.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 78611,
-                "trust": -94183,
-                "dealer": 215228,
-                "total": 199656,
-                "date": "2026-12-18"
+                "foreign": 953834,
+                "trust": 0,
+                "dealer": 341674,
+                "total": 1295508,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 472,
@@ -184215,11 +184228,11 @@ window.DATA = {
               "volume": 21853786.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 5170437,
-                "trust": -5537027,
-                "dealer": -45573,
-                "total": -412163,
-                "date": "2026-12-18"
+                "foreign": 1580620,
+                "trust": -520000,
+                "dealer": -101478,
+                "total": 959142,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 548,
@@ -184254,11 +184267,11 @@ window.DATA = {
               "volume": 23832116.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2019061,
-                "trust": 8808420,
-                "dealer": 123998,
-                "total": 10951479,
-                "date": "2026-12-18"
+                "foreign": -2804061,
+                "trust": 2839370,
+                "dealer": 262121,
+                "total": 297430,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 710,
@@ -184319,7 +184332,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:02+08:00",
+        "fetchedAt": "2026-12-22T18:34:27+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -388537,7 +388550,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-21",
-          "fetched_at": "2026-12-22T17:32:15+08:00",
+          "fetched_at": "2026-12-22T18:30:33+08:00",
           "count": 55,
           "self": {
             "open": 16.17,
@@ -388551,7 +388564,13 @@ window.DATA = {
             "volume": 16311216.0,
             "quoteDate": "2026-12-21"
           },
-          "selfInstitutional": null,
+          "selfInstitutional": {
+            "foreign": 23123,
+            "trust": 0,
+            "dealer": -996316,
+            "total": -973193,
+            "date": "2026-12-21"
+          },
           "selfMargin": {
             "marginBuy": 181,
             "marginSell": 163,
@@ -388617,11 +388636,11 @@ window.DATA = {
               "volume": 9601713.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1882992,
-                "trust": -742335,
-                "dealer": 32103,
-                "total": 1172760,
-                "date": "2026-12-18"
+                "foreign": 2062942,
+                "trust": -90426,
+                "dealer": 333495,
+                "total": 2306011,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 336,
@@ -388656,11 +388675,11 @@ window.DATA = {
               "volume": 28841692.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 6480117,
-                "trust": -2788631,
-                "dealer": 881056,
-                "total": 4572542,
-                "date": "2026-12-18"
+                "foreign": 6388746,
+                "trust": 583365,
+                "dealer": 1972371,
+                "total": 8944482,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 659,
@@ -388695,11 +388714,11 @@ window.DATA = {
               "volume": 1086936.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 54264,
-                "trust": 167303,
-                "dealer": 5841,
-                "total": 227408,
-                "date": "2026-12-18"
+                "foreign": 3814,
+                "trust": 178400,
+                "dealer": 17526,
+                "total": 199740,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 100,
@@ -388766,11 +388785,11 @@ window.DATA = {
               "volume": 2737645.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -90244,
-                "trust": 114862,
-                "dealer": -105754,
-                "total": -81136,
-                "date": "2026-12-18"
+                "foreign": -54116,
+                "trust": -79200,
+                "dealer": 3799,
+                "total": -129517,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 112,
@@ -388805,11 +388824,11 @@ window.DATA = {
               "volume": 2366738.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -115684,
-                "trust": 363773,
-                "dealer": -79958,
-                "total": 168131,
-                "date": "2026-12-18"
+                "foreign": 133651,
+                "trust": -95137,
+                "dealer": 59267,
+                "total": 97781,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 98,
@@ -388844,11 +388863,11 @@ window.DATA = {
               "volume": 1079366.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -325941,
-                "trust": -21202,
-                "dealer": -25056,
-                "total": -372199,
-                "date": "2026-12-18"
+                "foreign": 304319,
+                "trust": 27123,
+                "dealer": 8991,
+                "total": 340433,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 43,
@@ -388947,11 +388966,11 @@ window.DATA = {
               "volume": 17664098.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2317035,
-                "trust": -2747905,
-                "dealer": 129657,
-                "total": -301213,
-                "date": "2026-12-18"
+                "foreign": 7396804,
+                "trust": -3598331,
+                "dealer": 315887,
+                "total": 4114360,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 358,
@@ -388986,11 +389005,11 @@ window.DATA = {
               "volume": 546506.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -144307,
-                "trust": 114490,
-                "dealer": -11200,
-                "total": -41017,
-                "date": "2026-12-18"
+                "foreign": 137011,
+                "trust": 35024,
+                "dealer": 16580,
+                "total": 188615,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 11,
@@ -389025,11 +389044,11 @@ window.DATA = {
               "volume": 2683758.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 225330,
-                "trust": 143165,
-                "dealer": 196,
-                "total": 368691,
-                "date": "2026-12-18"
+                "foreign": 35738,
+                "trust": -202000,
+                "dealer": 45177,
+                "total": -121085,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 207,
@@ -389064,11 +389083,11 @@ window.DATA = {
               "volume": 3613607.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -95947,
+                "foreign": -326533,
                 "trust": 0,
-                "dealer": -37418,
-                "total": -133365,
-                "date": "2026-12-18"
+                "dealer": -17100,
+                "total": -343633,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 261,
@@ -389103,11 +389122,11 @@ window.DATA = {
               "volume": 5829177.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 891754,
-                "trust": -234763,
-                "dealer": -57385,
-                "total": 599606,
-                "date": "2026-12-18"
+                "foreign": 1010725,
+                "trust": -788754,
+                "dealer": 161225,
+                "total": 383196,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 198,
@@ -389142,11 +389161,11 @@ window.DATA = {
               "volume": 11081650.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4633,
-                "trust": 120000,
-                "dealer": 27089,
-                "total": 151722,
-                "date": "2026-12-18"
+                "foreign": -1244528,
+                "trust": 976000,
+                "dealer": 175452,
+                "total": -93076,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 662,
@@ -389181,11 +389200,11 @@ window.DATA = {
               "volume": 23832116.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2019061,
-                "trust": 8808420,
-                "dealer": 123998,
-                "total": 10951479,
-                "date": "2026-12-18"
+                "foreign": -2804061,
+                "trust": 2839370,
+                "dealer": 262121,
+                "total": 297430,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 710,
@@ -389220,11 +389239,11 @@ window.DATA = {
               "volume": 49496231.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 6522867,
-                "trust": 5834041,
-                "dealer": 183328,
-                "total": 12540236,
-                "date": "2026-12-18"
+                "foreign": 8678860,
+                "trust": 5479000,
+                "dealer": 814489,
+                "total": 14972349,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 3114,
@@ -389259,11 +389278,11 @@ window.DATA = {
               "volume": 22995628.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -10156265,
-                "trust": 5356994,
-                "dealer": -204401,
-                "total": -5003672,
-                "date": "2026-12-18"
+                "foreign": -4753702,
+                "trust": 2856000,
+                "dealer": -253031,
+                "total": -2150733,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1587,
@@ -389298,11 +389317,11 @@ window.DATA = {
               "volume": 13816923.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 259828,
-                "trust": -451522,
-                "dealer": -88585,
-                "total": -280279,
-                "date": "2026-12-18"
+                "foreign": 2106566,
+                "trust": -1276978,
+                "dealer": 131057,
+                "total": 960645,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 488,
@@ -389337,11 +389356,11 @@ window.DATA = {
               "volume": 581045.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 7364,
-                "trust": 352,
-                "dealer": 4100,
-                "total": 11816,
-                "date": "2026-12-18"
+                "foreign": 21122,
+                "trust": 50300,
+                "dealer": 57779,
+                "total": 129201,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 78,
@@ -389376,11 +389395,11 @@ window.DATA = {
               "volume": 1242016.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 34031,
-                "trust": -18538,
-                "dealer": -5445,
-                "total": 10048,
-                "date": "2026-12-18"
+                "foreign": -392124,
+                "trust": 312358,
+                "dealer": 3774,
+                "total": -75992,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 63,
@@ -389415,11 +389434,11 @@ window.DATA = {
               "volume": 682356.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -4246,
+                "foreign": 115172,
                 "trust": 0,
-                "dealer": -4531,
-                "total": -8777,
-                "date": "2026-12-18"
+                "dealer": 12145,
+                "total": 127317,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 65,
@@ -389486,11 +389505,11 @@ window.DATA = {
               "volume": 4011077.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -164229,
-                "trust": 169819,
-                "dealer": -45428,
-                "total": -39838,
-                "date": "2026-12-18"
+                "foreign": -174968,
+                "trust": 171000,
+                "dealer": -5915,
+                "total": -9883,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 171,
@@ -389525,11 +389544,11 @@ window.DATA = {
               "volume": 4157113.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -747230,
-                "trust": -131811,
-                "dealer": -90894,
-                "total": -969935,
-                "date": "2026-12-18"
+                "foreign": 274322,
+                "trust": 100000,
+                "dealer": -35782,
+                "total": 338540,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 241,
@@ -389564,11 +389583,11 @@ window.DATA = {
               "volume": 29989067.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -15617009,
-                "trust": 18608011,
-                "dealer": 73231,
-                "total": 3064233,
-                "date": "2026-12-18"
+                "foreign": -18085125,
+                "trust": 16024000,
+                "dealer": 113552,
+                "total": -1947573,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 482,
@@ -389603,11 +389622,11 @@ window.DATA = {
               "volume": 628420.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 121700,
-                "trust": 1047,
-                "dealer": 1811,
-                "total": 124558,
-                "date": "2026-12-18"
+                "foreign": 131000,
+                "trust": 0,
+                "dealer": 8398,
+                "total": 139398,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 53,
@@ -389674,11 +389693,11 @@ window.DATA = {
               "volume": 3574252.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 349154,
-                "trust": 642,
-                "dealer": -76352,
-                "total": 273444,
-                "date": "2026-12-18"
+                "foreign": 1258868,
+                "trust": 245000,
+                "dealer": 15652,
+                "total": 1519520,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 329,
@@ -389713,11 +389732,11 @@ window.DATA = {
               "volume": 13775982.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -2937689,
-                "trust": 3712964,
-                "dealer": 48521,
-                "total": 823796,
-                "date": "2026-12-18"
+                "foreign": -2046776,
+                "trust": 2961068,
+                "dealer": 90658,
+                "total": 1004950,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 345,
@@ -389752,11 +389771,11 @@ window.DATA = {
               "volume": 13844546.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -3432274,
-                "trust": 4384515,
-                "dealer": -52868,
-                "total": 899373,
-                "date": "2026-12-18"
+                "foreign": -900342,
+                "trust": 7025000,
+                "dealer": 66975,
+                "total": 6191633,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 370,
@@ -389791,11 +389810,11 @@ window.DATA = {
               "volume": 1283643.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -196841,
-                "trust": 148194,
-                "dealer": 29796,
-                "total": -18851,
-                "date": "2026-12-18"
+                "foreign": 63154,
+                "trust": 134000,
+                "dealer": 64005,
+                "total": 261159,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 63,
@@ -389830,11 +389849,11 @@ window.DATA = {
               "volume": 979918.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -69548,
-                "trust": -65310,
-                "dealer": 24663,
-                "total": -110195,
-                "date": "2026-12-18"
+                "foreign": 257820,
+                "trust": -3000,
+                "dealer": 6494,
+                "total": 261314,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 43,
@@ -389869,11 +389888,11 @@ window.DATA = {
               "volume": 3948866.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 454684,
-                "trust": 423197,
-                "dealer": 66279,
-                "total": 944160,
-                "date": "2026-12-18"
+                "foreign": 897111,
+                "trust": 678000,
+                "dealer": 125028,
+                "total": 1700139,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 49,
@@ -389940,11 +389959,11 @@ window.DATA = {
               "volume": 285056.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 183516,
+                "foreign": 69725,
                 "trust": 0,
-                "dealer": -12000,
-                "total": 171516,
-                "date": "2026-12-18"
+                "dealer": 3000,
+                "total": 72725,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 5,
@@ -390043,11 +390062,11 @@ window.DATA = {
               "volume": 20396470.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -101714,
-                "trust": -3537473,
-                "dealer": 40497,
-                "total": -3598690,
-                "date": "2026-12-18"
+                "foreign": 4792278,
+                "trust": -3257784,
+                "dealer": 487427,
+                "total": 2021921,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 696,
@@ -390082,11 +390101,11 @@ window.DATA = {
               "volume": 4063169.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 199137,
-                "trust": 99448,
-                "dealer": 40655,
-                "total": 339240,
-                "date": "2026-12-18"
+                "foreign": -33835,
+                "trust": 62000,
+                "dealer": 65373,
+                "total": 93538,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 294,
@@ -390121,11 +390140,11 @@ window.DATA = {
               "volume": 613855.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 95760,
+                "foreign": 38354,
                 "trust": 0,
-                "dealer": 1860,
-                "total": 97620,
-                "date": "2026-12-18"
+                "dealer": -12982,
+                "total": 25372,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 44,
@@ -390160,11 +390179,11 @@ window.DATA = {
               "volume": 20637533.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2458200,
-                "trust": -849115,
-                "dealer": -142180,
-                "total": 1466905,
-                "date": "2026-12-18"
+                "foreign": 2946671,
+                "trust": -137599,
+                "dealer": 276323,
+                "total": 3085395,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 602,
@@ -390199,11 +390218,11 @@ window.DATA = {
               "volume": 863953.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -631000,
-                "trust": 122000,
-                "dealer": 4260,
-                "total": -504740,
-                "date": "2026-12-18"
+                "foreign": 97000,
+                "trust": 0,
+                "dealer": 3542,
+                "total": 100542,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 34,
@@ -390238,11 +390257,11 @@ window.DATA = {
               "volume": 1801258.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -185177,
-                "trust": 3396,
-                "dealer": 19010,
-                "total": -162771,
-                "date": "2026-12-18"
+                "foreign": 607706,
+                "trust": 88825,
+                "dealer": 9806,
+                "total": 706337,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 136,
@@ -390277,11 +390296,11 @@ window.DATA = {
               "volume": 100064.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 20160,
-                "trust": -5000,
-                "dealer": 1616,
-                "total": 16776,
-                "date": "2026-12-18"
+                "foreign": 26684,
+                "trust": -16000,
+                "dealer": 1698,
+                "total": 12382,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1,
@@ -390316,11 +390335,11 @@ window.DATA = {
               "volume": 26551217.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2093651,
-                "trust": -474718,
-                "dealer": 563898,
-                "total": 2182831,
-                "date": "2026-12-18"
+                "foreign": 3807916,
+                "trust": 1640500,
+                "dealer": 585163,
+                "total": 6033579,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 82,
@@ -390355,11 +390374,11 @@ window.DATA = {
               "volume": 3965640.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -621182,
+                "foreign": 145277,
                 "trust": 0,
-                "dealer": 51000,
-                "total": -570182,
-                "date": "2026-12-18"
+                "dealer": -16810,
+                "total": 128467,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 66,
@@ -390394,11 +390413,11 @@ window.DATA = {
               "volume": 2228821.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -39689,
-                "trust": 93890,
-                "dealer": -9950,
-                "total": 44251,
-                "date": "2026-12-18"
+                "foreign": 207261,
+                "trust": -96712,
+                "dealer": 37572,
+                "total": 148121,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 147,
@@ -390465,11 +390484,11 @@ window.DATA = {
               "volume": 22837.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -6481,
+                "foreign": -220,
                 "trust": 0,
-                "dealer": 2000,
-                "total": -4481,
-                "date": "2026-12-18"
+                "dealer": 1000,
+                "total": 780,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 0,
@@ -390504,11 +390523,11 @@ window.DATA = {
               "volume": 135257535.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 103537094,
-                "trust": -114644831,
-                "dealer": 2302340,
-                "total": -8805397,
-                "date": "2026-12-18"
+                "foreign": 95251224,
+                "trust": -110023796,
+                "dealer": 3391297,
+                "total": -11381275,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 197,
@@ -390543,11 +390562,11 @@ window.DATA = {
               "volume": 29822969.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4412696,
-                "trust": -8761191,
-                "dealer": 363846,
-                "total": -3984649,
-                "date": "2026-12-18"
+                "foreign": 8143566,
+                "trust": -8495036,
+                "dealer": 453624,
+                "total": 102154,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 121,
@@ -390614,11 +390633,11 @@ window.DATA = {
               "volume": 8217196.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -5076936,
-                "trust": 6011276,
-                "dealer": -49561,
-                "total": 884779,
-                "date": "2026-12-18"
+                "foreign": -4052098,
+                "trust": 4895963,
+                "dealer": 20202,
+                "total": 864067,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 84,
@@ -390694,7 +390713,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:03+08:00",
+        "fetchedAt": "2026-12-22T18:34:27+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -486984,7 +487003,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-18",
-          "fetched_at": "2026-12-22T17:32:37+08:00",
+          "fetched_at": "2026-12-22T18:30:46+08:00",
           "count": 32,
           "self": {
             "open": 13.01,
@@ -487723,7 +487742,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:03+08:00",
+        "fetchedAt": "2026-12-22T18:34:28+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -637929,7 +637948,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-21",
-          "fetched_at": "2026-12-22T07:20:43+08:00",
+          "fetched_at": "2026-12-22T18:30:46+08:00",
           "count": 42,
           "self": {
             "open": 12.24,
@@ -641172,7 +641191,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:04+08:00",
+        "fetchedAt": "2026-12-22T18:34:28+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -824282,7 +824301,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-21",
-          "fetched_at": "2026-12-22T17:32:56+08:00",
+          "fetched_at": "2026-12-22T18:30:47+08:00",
           "count": 56,
           "self": {
             "open": 11.06,
@@ -824296,7 +824315,13 @@ window.DATA = {
             "volume": 34119438.0,
             "quoteDate": "2026-12-21"
           },
-          "selfInstitutional": null,
+          "selfInstitutional": {
+            "foreign": 13517000,
+            "trust": 0,
+            "dealer": 7901634,
+            "total": 21418634,
+            "date": "2026-12-21"
+          },
           "selfMargin": {
             "marginBuy": 1034,
             "marginSell": 503,
@@ -824330,11 +824355,11 @@ window.DATA = {
               "volume": 28841692.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 6480117,
-                "trust": -2788631,
-                "dealer": 881056,
-                "total": 4572542,
-                "date": "2026-12-18"
+                "foreign": 6388746,
+                "trust": 583365,
+                "dealer": 1972371,
+                "total": 8944482,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 659,
@@ -824369,11 +824394,11 @@ window.DATA = {
               "volume": 9601713.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1882992,
-                "trust": -742335,
-                "dealer": 32103,
-                "total": 1172760,
-                "date": "2026-12-18"
+                "foreign": 2062942,
+                "trust": -90426,
+                "dealer": 333495,
+                "total": 2306011,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 336,
@@ -824408,11 +824433,11 @@ window.DATA = {
               "volume": 2737645.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -90244,
-                "trust": 114862,
-                "dealer": -105754,
-                "total": -81136,
-                "date": "2026-12-18"
+                "foreign": -54116,
+                "trust": -79200,
+                "dealer": 3799,
+                "total": -129517,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 112,
@@ -824447,11 +824472,11 @@ window.DATA = {
               "volume": 2366738.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -115684,
-                "trust": 363773,
-                "dealer": -79958,
-                "total": 168131,
-                "date": "2026-12-18"
+                "foreign": 133651,
+                "trust": -95137,
+                "dealer": 59267,
+                "total": 97781,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 98,
@@ -824486,11 +824511,11 @@ window.DATA = {
               "volume": 1544988.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 146349,
-                "trust": 164001,
-                "dealer": -26795,
-                "total": 283555,
-                "date": "2026-12-18"
+                "foreign": -64024,
+                "trust": 28042,
+                "dealer": -56216,
+                "total": -92198,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 163,
@@ -824525,11 +824550,11 @@ window.DATA = {
               "volume": 2683758.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 225330,
-                "trust": 143165,
-                "dealer": 196,
-                "total": 368691,
-                "date": "2026-12-18"
+                "foreign": 35738,
+                "trust": -202000,
+                "dealer": 45177,
+                "total": -121085,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 207,
@@ -824564,11 +824589,11 @@ window.DATA = {
               "volume": 4063169.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 199137,
-                "trust": 99448,
-                "dealer": 40655,
-                "total": 339240,
-                "date": "2026-12-18"
+                "foreign": -33835,
+                "trust": 62000,
+                "dealer": 65373,
+                "total": 93538,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 294,
@@ -824603,11 +824628,11 @@ window.DATA = {
               "volume": 546506.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -144307,
-                "trust": 114490,
-                "dealer": -11200,
-                "total": -41017,
-                "date": "2026-12-18"
+                "foreign": 137011,
+                "trust": 35024,
+                "dealer": 16580,
+                "total": 188615,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 11,
@@ -824642,11 +824667,11 @@ window.DATA = {
               "volume": 5991948.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 914072,
-                "trust": 136354,
-                "dealer": -102008,
-                "total": 948418,
-                "date": "2026-12-18"
+                "foreign": 258509,
+                "trust": -314347,
+                "dealer": 43296,
+                "total": -12542,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 376,
@@ -824713,11 +824738,11 @@ window.DATA = {
               "volume": 2541847.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 219980,
-                "trust": -28996,
-                "dealer": -6680,
-                "total": 184304,
-                "date": "2026-12-18"
+                "foreign": 724492,
+                "trust": -665523,
+                "dealer": 32285,
+                "total": 91254,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 112,
@@ -824784,11 +824809,11 @@ window.DATA = {
               "volume": 13816923.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 259828,
-                "trust": -451522,
-                "dealer": -88585,
-                "total": -280279,
-                "date": "2026-12-18"
+                "foreign": 2106566,
+                "trust": -1276978,
+                "dealer": 131057,
+                "total": 960645,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 488,
@@ -824823,11 +824848,11 @@ window.DATA = {
               "volume": 2228821.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -39689,
-                "trust": 93890,
-                "dealer": -9950,
-                "total": 44251,
-                "date": "2026-12-18"
+                "foreign": 207261,
+                "trust": -96712,
+                "dealer": 37572,
+                "total": 148121,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 147,
@@ -824862,11 +824887,11 @@ window.DATA = {
               "volume": 1356988.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -19206,
-                "trust": 503743,
-                "dealer": -57167,
-                "total": 427370,
-                "date": "2026-12-18"
+                "foreign": -401784,
+                "trust": 532748,
+                "dealer": -21836,
+                "total": 109128,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 47,
@@ -824933,11 +824958,11 @@ window.DATA = {
               "volume": 28343649.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -6601007,
-                "trust": 4553166,
-                "dealer": -387805,
-                "total": -2435646,
-                "date": "2026-12-18"
+                "foreign": 420337,
+                "trust": 87791,
+                "dealer": 187399,
+                "total": 695527,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1275,
@@ -824972,11 +824997,11 @@ window.DATA = {
               "volume": 17664098.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2317035,
-                "trust": -2747905,
-                "dealer": 129657,
-                "total": -301213,
-                "date": "2026-12-18"
+                "foreign": 7396804,
+                "trust": -3598331,
+                "dealer": 315887,
+                "total": 4114360,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 358,
@@ -825011,11 +825036,11 @@ window.DATA = {
               "volume": 25989437.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -10333030,
-                "trust": 15730271,
-                "dealer": -331847,
-                "total": 5065394,
-                "date": "2026-12-18"
+                "foreign": -11324708,
+                "trust": 10417793,
+                "dealer": -105298,
+                "total": -1012213,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 383,
@@ -825049,6 +825074,13 @@ window.DATA = {
               "amplitude": 5.71,
               "volume": 13249157.0,
               "quoteDate": "2026-12-21",
+              "inst": {
+                "foreign": 192883,
+                "trust": 1300071,
+                "dealer": 36647,
+                "total": 1529601,
+                "date": "2026-12-21"
+              },
               "margin": {
                 "marginBuy": 405,
                 "marginSell": 385,
@@ -825082,11 +825114,11 @@ window.DATA = {
               "volume": 17643060.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 32876529,
-                "trust": -31789819,
-                "dealer": -372259,
-                "total": 714451,
-                "date": "2026-12-18"
+                "foreign": -5255688,
+                "trust": 5439426,
+                "dealer": 365763,
+                "total": 549501,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 661,
@@ -825185,11 +825217,11 @@ window.DATA = {
               "volume": 8217196.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -5076936,
-                "trust": 6011276,
-                "dealer": -49561,
-                "total": 884779,
-                "date": "2026-12-18"
+                "foreign": -4052098,
+                "trust": 4895963,
+                "dealer": 20202,
+                "total": 864067,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 84,
@@ -825224,11 +825256,11 @@ window.DATA = {
               "volume": 15130127.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -8030924,
-                "trust": 7786315,
-                "dealer": 41585,
-                "total": -203024,
-                "date": "2026-12-18"
+                "foreign": -6877170,
+                "trust": 7277008,
+                "dealer": 172864,
+                "total": 572702,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 279,
@@ -825263,11 +825295,11 @@ window.DATA = {
               "volume": 33359668.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2891897,
-                "trust": 13271665,
-                "dealer": 358469,
-                "total": 16522031,
-                "date": "2026-12-18"
+                "foreign": -3282728,
+                "trust": 10792803,
+                "dealer": 913665,
+                "total": 8423740,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 168,
@@ -825302,11 +825334,11 @@ window.DATA = {
               "volume": 1079366.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -325941,
-                "trust": -21202,
-                "dealer": -25056,
-                "total": -372199,
-                "date": "2026-12-18"
+                "foreign": 304319,
+                "trust": 27123,
+                "dealer": 8991,
+                "total": 340433,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 43,
@@ -825341,11 +825373,11 @@ window.DATA = {
               "volume": 49496231.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 6522867,
-                "trust": 5834041,
-                "dealer": 183328,
-                "total": 12540236,
-                "date": "2026-12-18"
+                "foreign": 8678860,
+                "trust": 5479000,
+                "dealer": 814489,
+                "total": 14972349,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 3114,
@@ -825412,11 +825444,11 @@ window.DATA = {
               "volume": 929019.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 529370,
-                "trust": -82334,
-                "dealer": 15470,
-                "total": 462506,
-                "date": "2026-12-18"
+                "foreign": 224465,
+                "trust": -15000,
+                "dealer": 24414,
+                "total": 233879,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 74,
@@ -825451,11 +825483,11 @@ window.DATA = {
               "volume": 23832116.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2019061,
-                "trust": 8808420,
-                "dealer": 123998,
-                "total": 10951479,
-                "date": "2026-12-18"
+                "foreign": -2804061,
+                "trust": 2839370,
+                "dealer": 262121,
+                "total": 297430,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 710,
@@ -825490,11 +825522,11 @@ window.DATA = {
               "volume": 239249069.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 144917477,
-                "trust": -212745564,
-                "dealer": 3405682,
-                "total": -64422405,
-                "date": "2026-12-18"
+                "foreign": 99625690,
+                "trust": -127973162,
+                "dealer": 1727019,
+                "total": -26620453,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1674,
@@ -825529,11 +825561,11 @@ window.DATA = {
               "volume": 51169225.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -2387670,
-                "trust": 1669156,
-                "dealer": 4890,
-                "total": -713624,
-                "date": "2026-12-18"
+                "foreign": -8122131,
+                "trust": -3467179,
+                "dealer": -2100590,
+                "total": -13689900,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 3134,
@@ -825568,11 +825600,11 @@ window.DATA = {
               "volume": 11081650.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4633,
-                "trust": 120000,
-                "dealer": 27089,
-                "total": 151722,
-                "date": "2026-12-18"
+                "foreign": -1244528,
+                "trust": 976000,
+                "dealer": 175452,
+                "total": -93076,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 662,
@@ -825607,11 +825639,11 @@ window.DATA = {
               "volume": 74971360.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 37736201,
-                "trust": -46920667,
-                "dealer": 1096149,
-                "total": -8088317,
-                "date": "2026-12-18"
+                "foreign": 13214541,
+                "trust": -42331446,
+                "dealer": 1514493,
+                "total": -27602412,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 696,
@@ -825646,6 +825678,13 @@ window.DATA = {
               "volume": 31100,
               "currency": "JPY",
               "quoteDate": "2026-12-21",
+              "inst": {
+                "foreign": 42808,
+                "trust": 1000,
+                "dealer": 19093,
+                "total": 62901,
+                "date": "2026-12-21"
+              },
               "margin": {
                 "marginBuy": 116,
                 "marginSell": 157,
@@ -825679,11 +825718,11 @@ window.DATA = {
               "volume": 584149.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -45752,
-                "trust": 11022,
-                "dealer": -1525,
-                "total": -36255,
-                "date": "2026-12-18"
+                "foreign": 45566,
+                "trust": 913,
+                "dealer": 1355,
+                "total": 47834,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 61,
@@ -825718,11 +825757,11 @@ window.DATA = {
               "volume": 29822969.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4412696,
-                "trust": -8761191,
-                "dealer": 363846,
-                "total": -3984649,
-                "date": "2026-12-18"
+                "foreign": 8143566,
+                "trust": -8495036,
+                "dealer": 453624,
+                "total": 102154,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 121,
@@ -825757,11 +825796,11 @@ window.DATA = {
               "volume": 2246785.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -626179,
-                "trust": 1038081,
-                "dealer": -10251,
-                "total": 401651,
-                "date": "2026-12-18"
+                "foreign": -703429,
+                "trust": 376000,
+                "dealer": 170103,
+                "total": -157326,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 79,
@@ -825796,11 +825835,11 @@ window.DATA = {
               "volume": 6267474.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -671115,
-                "trust": 1026967,
-                "dealer": 53693,
-                "total": 409545,
-                "date": "2026-12-18"
+                "foreign": 1290907,
+                "trust": 770000,
+                "dealer": 10616,
+                "total": 2071523,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1100,
@@ -825835,11 +825874,11 @@ window.DATA = {
               "volume": 29989067.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -15617009,
-                "trust": 18608011,
-                "dealer": 73231,
-                "total": 3064233,
-                "date": "2026-12-18"
+                "foreign": -18085125,
+                "trust": 16024000,
+                "dealer": 113552,
+                "total": -1947573,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 482,
@@ -825906,11 +825945,11 @@ window.DATA = {
               "volume": 21853786.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 5170437,
-                "trust": -5537027,
-                "dealer": -45573,
-                "total": -412163,
-                "date": "2026-12-18"
+                "foreign": 1580620,
+                "trust": -520000,
+                "dealer": -101478,
+                "total": 959142,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 548,
@@ -825977,11 +826016,11 @@ window.DATA = {
               "volume": 3095497.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -842948,
-                "trust": 960799,
-                "dealer": 23286,
-                "total": 141137,
-                "date": "2026-12-18"
+                "foreign": -155466,
+                "trust": 491000,
+                "dealer": 276893,
+                "total": 612427,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 104,
@@ -826016,11 +826055,11 @@ window.DATA = {
               "volume": 733232.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 176107,
-                "trust": -266004,
-                "dealer": -9453,
-                "total": -99350,
-                "date": "2026-12-18"
+                "foreign": 213005,
+                "trust": -236000,
+                "dealer": 6723,
+                "total": -16272,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 12,
@@ -826087,11 +826126,11 @@ window.DATA = {
               "volume": 2602352.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -378535,
-                "trust": 2464,
-                "dealer": -27624,
-                "total": -403695,
-                "date": "2026-12-18"
+                "foreign": -285451,
+                "trust": 0,
+                "dealer": -1424,
+                "total": -286875,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 332,
@@ -826126,11 +826165,11 @@ window.DATA = {
               "volume": 3844104.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -836768,
-                "trust": 3457,
-                "dealer": -248,
-                "total": -833559,
-                "date": "2026-12-18"
+                "foreign": -375139,
+                "trust": -18000,
+                "dealer": -134870,
+                "total": -528009,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 316,
@@ -826197,11 +826236,11 @@ window.DATA = {
               "volume": 1131615.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 22369,
-                "trust": 122078,
-                "dealer": 9205,
-                "total": 153652,
-                "date": "2026-12-18"
+                "foreign": 38989,
+                "trust": 119480,
+                "dealer": 17151,
+                "total": 175620,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 24,
@@ -826236,11 +826275,11 @@ window.DATA = {
               "volume": 455675.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -220361,
-                "trust": 246162,
-                "dealer": 22000,
-                "total": 47801,
-                "date": "2026-12-18"
+                "foreign": -155333,
+                "trust": 173000,
+                "dealer": 24000,
+                "total": 41667,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 0,
@@ -826275,11 +826314,11 @@ window.DATA = {
               "volume": 2773593.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 985649,
-                "trust": 201602,
-                "dealer": 761006,
-                "total": 1948257,
-                "date": "2026-12-18"
+                "foreign": 199620,
+                "trust": 175000,
+                "dealer": 87040,
+                "total": 461660,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 197,
@@ -826314,11 +826353,11 @@ window.DATA = {
               "volume": 90014871.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 18644993,
-                "trust": -29382536,
-                "dealer": -714551,
-                "total": -11452094,
-                "date": "2026-12-18"
+                "foreign": 33138432,
+                "trust": -28485000,
+                "dealer": 1911612,
+                "total": 6565044,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 2247,
@@ -826353,11 +826392,11 @@ window.DATA = {
               "volume": 1591264.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -177269,
-                "trust": 306297,
-                "dealer": 22706,
-                "total": 151734,
-                "date": "2026-12-18"
+                "foreign": -80032,
+                "trust": 2000,
+                "dealer": 31059,
+                "total": -46973,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 17,
@@ -826392,11 +826431,11 @@ window.DATA = {
               "volume": 893722.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 429190,
-                "trust": -305337,
-                "dealer": 14900,
-                "total": 138753,
-                "date": "2026-12-18"
+                "foreign": 228072,
+                "trust": -282000,
+                "dealer": 6131,
+                "total": -47797,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 12,
@@ -826478,7 +826517,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:05+08:00",
+        "fetchedAt": "2026-12-22T18:34:29+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -826634,6 +826673,11 @@ window.DATA = {
             "date": "2026-12-21",
             "nav": 11.05,
             "premiumPct": -0.09
+          },
+          {
+            "date": "2026-12-22",
+            "nav": 10.72,
+            "premiumPct": -0.65
           }
         ]
       },
@@ -1016211,7 +1016255,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-21",
-          "fetched_at": "2026-12-22T17:32:56+08:00",
+          "fetched_at": "2026-12-22T18:30:47+08:00",
           "count": 52,
           "self": {
             "open": 91.5,
@@ -1016225,7 +1016269,13 @@ window.DATA = {
             "volume": 137785525.0,
             "quoteDate": "2026-12-21"
           },
-          "selfInstitutional": null,
+          "selfInstitutional": {
+            "foreign": 3937244,
+            "trust": 2200000,
+            "dealer": 47879818,
+            "total": 54017062,
+            "date": "2026-12-21"
+          },
           "selfMargin": {
             "marginBuy": 2580,
             "marginSell": 5244,
@@ -1016259,11 +1016309,11 @@ window.DATA = {
               "volume": 28841692.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 6480117,
-                "trust": -2788631,
-                "dealer": 881056,
-                "total": 4572542,
-                "date": "2026-12-18"
+                "foreign": 6388746,
+                "trust": 583365,
+                "dealer": 1972371,
+                "total": 8944482,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 659,
@@ -1016298,11 +1016348,11 @@ window.DATA = {
               "volume": 9601713.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1882992,
-                "trust": -742335,
-                "dealer": 32103,
-                "total": 1172760,
-                "date": "2026-12-18"
+                "foreign": 2062942,
+                "trust": -90426,
+                "dealer": 333495,
+                "total": 2306011,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 336,
@@ -1016337,11 +1016387,11 @@ window.DATA = {
               "volume": 33359668.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2891897,
-                "trust": 13271665,
-                "dealer": 358469,
-                "total": 16522031,
-                "date": "2026-12-18"
+                "foreign": -3282728,
+                "trust": 10792803,
+                "dealer": 913665,
+                "total": 8423740,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 168,
@@ -1016376,11 +1016426,11 @@ window.DATA = {
               "volume": 13249157.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1633010,
-                "trust": 170608,
-                "dealer": -11221,
-                "total": 1792397,
-                "date": "2026-12-18"
+                "foreign": 192883,
+                "trust": 1300071,
+                "dealer": 36647,
+                "total": 1529601,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 405,
@@ -1016415,11 +1016465,11 @@ window.DATA = {
               "volume": 17664098.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2317035,
-                "trust": -2747905,
-                "dealer": 129657,
-                "total": -301213,
-                "date": "2026-12-18"
+                "foreign": 7396804,
+                "trust": -3598331,
+                "dealer": 315887,
+                "total": 4114360,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 358,
@@ -1016454,11 +1016504,11 @@ window.DATA = {
               "volume": 2737645.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -90244,
-                "trust": 114862,
-                "dealer": -105754,
-                "total": -81136,
-                "date": "2026-12-18"
+                "foreign": -54116,
+                "trust": -79200,
+                "dealer": 3799,
+                "total": -129517,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 112,
@@ -1016493,11 +1016543,11 @@ window.DATA = {
               "volume": 29822969.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4412696,
-                "trust": -8761191,
-                "dealer": 363846,
-                "total": -3984649,
-                "date": "2026-12-18"
+                "foreign": 8143566,
+                "trust": -8495036,
+                "dealer": 453624,
+                "total": 102154,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 121,
@@ -1016532,11 +1016582,11 @@ window.DATA = {
               "volume": 86133557.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -32040581,
-                "trust": 28887927,
-                "dealer": -150083,
-                "total": -3302737,
-                "date": "2026-12-18"
+                "foreign": -15728680,
+                "trust": 27728678,
+                "dealer": 1597237,
+                "total": 13597235,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 2596,
@@ -1016571,11 +1016621,11 @@ window.DATA = {
               "volume": 90014871.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 18644993,
-                "trust": -29382536,
-                "dealer": -714551,
-                "total": -11452094,
-                "date": "2026-12-18"
+                "foreign": 33138432,
+                "trust": -28485000,
+                "dealer": 1911612,
+                "total": 6565044,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 2247,
@@ -1016610,11 +1016660,11 @@ window.DATA = {
               "volume": 239249069.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 144917477,
-                "trust": -212745564,
-                "dealer": 3405682,
-                "total": -64422405,
-                "date": "2026-12-18"
+                "foreign": 99625690,
+                "trust": -127973162,
+                "dealer": 1727019,
+                "total": -26620453,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1674,
@@ -1016649,11 +1016699,11 @@ window.DATA = {
               "volume": 31827673.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -8199573,
-                "trust": 8846029,
-                "dealer": 362881,
-                "total": 1009337,
-                "date": "2026-12-18"
+                "foreign": -1891345,
+                "trust": 9016301,
+                "dealer": 509616,
+                "total": 7634572,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 261,
@@ -1016688,11 +1016738,11 @@ window.DATA = {
               "volume": 5991948.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 914072,
-                "trust": 136354,
-                "dealer": -102008,
-                "total": 948418,
-                "date": "2026-12-18"
+                "foreign": 258509,
+                "trust": -314347,
+                "dealer": 43296,
+                "total": -12542,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 376,
@@ -1016727,11 +1016777,11 @@ window.DATA = {
               "volume": 28343649.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -6601007,
-                "trust": 4553166,
-                "dealer": -387805,
-                "total": -2435646,
-                "date": "2026-12-18"
+                "foreign": 420337,
+                "trust": 87791,
+                "dealer": 187399,
+                "total": 695527,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1275,
@@ -1016766,11 +1016816,11 @@ window.DATA = {
               "volume": 22870317.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -19456023,
-                "trust": 23235687,
-                "dealer": -85801,
-                "total": 3693863,
-                "date": "2026-12-18"
+                "foreign": -13308585,
+                "trust": 15910322,
+                "dealer": -335926,
+                "total": 2265811,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 209,
@@ -1016805,11 +1016855,11 @@ window.DATA = {
               "volume": 2366738.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -115684,
-                "trust": 363773,
-                "dealer": -79958,
-                "total": 168131,
-                "date": "2026-12-18"
+                "foreign": 133651,
+                "trust": -95137,
+                "dealer": 59267,
+                "total": 97781,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 98,
@@ -1016844,11 +1016894,11 @@ window.DATA = {
               "volume": 87047765.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 28853551,
-                "trust": -23392769,
-                "dealer": -1223433,
-                "total": 4237349,
-                "date": "2026-12-18"
+                "foreign": 20612618,
+                "trust": -17409826,
+                "dealer": -429967,
+                "total": 2772825,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 383,
@@ -1016883,11 +1016933,11 @@ window.DATA = {
               "volume": 26551217.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2093651,
-                "trust": -474718,
-                "dealer": 563898,
-                "total": 2182831,
-                "date": "2026-12-18"
+                "foreign": 3807916,
+                "trust": 1640500,
+                "dealer": 585163,
+                "total": 6033579,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 82,
@@ -1016922,11 +1016972,11 @@ window.DATA = {
               "volume": 13005357.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2024309,
-                "trust": -319555,
-                "dealer": 390631,
-                "total": 2095385,
-                "date": "2026-12-18"
+                "foreign": 6924402,
+                "trust": 432161,
+                "dealer": 242830,
+                "total": 7599393,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 38,
@@ -1016961,11 +1017011,11 @@ window.DATA = {
               "volume": 54723318.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 17350813,
-                "trust": -16688225,
-                "dealer": 1474693,
-                "total": 2137281,
-                "date": "2026-12-18"
+                "foreign": 11018741,
+                "trust": -13796565,
+                "dealer": 974721,
+                "total": -1803103,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 64,
@@ -1017000,11 +1017050,11 @@ window.DATA = {
               "volume": 2228821.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -39689,
-                "trust": 93890,
-                "dealer": -9950,
-                "total": 44251,
-                "date": "2026-12-18"
+                "foreign": 207261,
+                "trust": -96712,
+                "dealer": 37572,
+                "total": 148121,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 147,
@@ -1017039,11 +1017089,11 @@ window.DATA = {
               "volume": 20637533.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2458200,
-                "trust": -849115,
-                "dealer": -142180,
-                "total": 1466905,
-                "date": "2026-12-18"
+                "foreign": 2946671,
+                "trust": -137599,
+                "dealer": 276323,
+                "total": 3085395,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 602,
@@ -1017078,11 +1017128,11 @@ window.DATA = {
               "volume": 3482625.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1839687,
-                "trust": -1699320,
-                "dealer": 139999,
-                "total": 280366,
-                "date": "2026-12-18"
+                "foreign": 1390005,
+                "trust": -1077175,
+                "dealer": 87678,
+                "total": 400508,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 47,
@@ -1017117,11 +1017167,11 @@ window.DATA = {
               "volume": 135257535.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 103537094,
-                "trust": -114644831,
-                "dealer": 2302340,
-                "total": -8805397,
-                "date": "2026-12-18"
+                "foreign": 95251224,
+                "trust": -110023796,
+                "dealer": 3391297,
+                "total": -11381275,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 197,
@@ -1017156,11 +1017206,11 @@ window.DATA = {
               "volume": 8217196.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -5076936,
-                "trust": 6011276,
-                "dealer": -49561,
-                "total": 884779,
-                "date": "2026-12-18"
+                "foreign": -4052098,
+                "trust": 4895963,
+                "dealer": 20202,
+                "total": 864067,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 84,
@@ -1017195,11 +1017245,11 @@ window.DATA = {
               "volume": 23832116.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2019061,
-                "trust": 8808420,
-                "dealer": 123998,
-                "total": 10951479,
-                "date": "2026-12-18"
+                "foreign": -2804061,
+                "trust": 2839370,
+                "dealer": 262121,
+                "total": 297430,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 710,
@@ -1017234,11 +1017284,11 @@ window.DATA = {
               "volume": 1544988.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 146349,
-                "trust": 164001,
-                "dealer": -26795,
-                "total": 283555,
-                "date": "2026-12-18"
+                "foreign": -64024,
+                "trust": 28042,
+                "dealer": -56216,
+                "total": -92198,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 163,
@@ -1017273,11 +1017323,11 @@ window.DATA = {
               "volume": 74971360.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 37736201,
-                "trust": -46920667,
-                "dealer": 1096149,
-                "total": -8088317,
-                "date": "2026-12-18"
+                "foreign": 13214541,
+                "trust": -42331446,
+                "dealer": 1514493,
+                "total": -27602412,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 696,
@@ -1017312,11 +1017362,11 @@ window.DATA = {
               "volume": 49458637.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 22754809,
-                "trust": -14454249,
-                "dealer": 1862382,
-                "total": 10162942,
-                "date": "2026-12-18"
+                "foreign": 6769610,
+                "trust": -7293061,
+                "dealer": 1109775,
+                "total": 586324,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1020,
@@ -1017361,11 +1017411,11 @@ window.DATA = {
               "volume": 15130127.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -8030924,
-                "trust": 7786315,
-                "dealer": 41585,
-                "total": -203024,
-                "date": "2026-12-18"
+                "foreign": -6877170,
+                "trust": 7277008,
+                "dealer": 172864,
+                "total": 572702,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 279,
@@ -1017400,11 +1017450,11 @@ window.DATA = {
               "volume": 1801258.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -185177,
-                "trust": 3396,
-                "dealer": 19010,
-                "total": -162771,
-                "date": "2026-12-18"
+                "foreign": 607706,
+                "trust": 88825,
+                "dealer": 9806,
+                "total": 706337,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 136,
@@ -1017439,11 +1017489,11 @@ window.DATA = {
               "volume": 11081650.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4633,
-                "trust": 120000,
-                "dealer": 27089,
-                "total": 151722,
-                "date": "2026-12-18"
+                "foreign": -1244528,
+                "trust": 976000,
+                "dealer": 175452,
+                "total": -93076,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 662,
@@ -1017478,11 +1017528,11 @@ window.DATA = {
               "volume": 1079366.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -325941,
-                "trust": -21202,
-                "dealer": -25056,
-                "total": -372199,
-                "date": "2026-12-18"
+                "foreign": 304319,
+                "trust": 27123,
+                "dealer": 8991,
+                "total": 340433,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 43,
@@ -1017517,11 +1017567,11 @@ window.DATA = {
               "volume": 28982888.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 11558834,
-                "trust": -15410788,
-                "dealer": 1148299,
-                "total": -2703655,
-                "date": "2026-12-18"
+                "foreign": 10027670,
+                "trust": -10958467,
+                "dealer": 672993,
+                "total": -257804,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 149,
@@ -1017556,11 +1017606,11 @@ window.DATA = {
               "volume": 43453444.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -19014980,
-                "trust": 11645649,
-                "dealer": -449796,
-                "total": -7819127,
-                "date": "2026-12-18"
+                "foreign": -5521317,
+                "trust": 7812409,
+                "dealer": 1715423,
+                "total": 4006515,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1090,
@@ -1017595,11 +1017645,11 @@ window.DATA = {
               "volume": 11932831.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 6989538,
-                "trust": -7124379,
-                "dealer": 471758,
-                "total": 336917,
-                "date": "2026-12-18"
+                "foreign": 6180079,
+                "trust": -4793101,
+                "dealer": 289683,
+                "total": 1676661,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 34,
@@ -1017634,11 +1017684,11 @@ window.DATA = {
               "volume": 2990194.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 698975,
-                "trust": -187271,
-                "dealer": 41320,
-                "total": 553024,
-                "date": "2026-12-18"
+                "foreign": 243491,
+                "trust": 127417,
+                "dealer": -13394,
+                "total": 357514,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 32,
@@ -1017673,11 +1017723,11 @@ window.DATA = {
               "volume": 208319070.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 140401430,
-                "trust": -151299356,
-                "dealer": 2596978,
-                "total": -8300948,
-                "date": "2026-12-18"
+                "foreign": 121207380,
+                "trust": -145481763,
+                "dealer": 3205555,
+                "total": -21068828,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 932,
@@ -1017712,11 +1017762,11 @@ window.DATA = {
               "volume": 67490909.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -28629511,
-                "trust": 1232471,
-                "dealer": -4063603,
-                "total": -31460643,
-                "date": "2026-12-18"
+                "foreign": 5923699,
+                "trust": -107754,
+                "dealer": 3048603,
+                "total": 8864548,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1337,
@@ -1017751,11 +1017801,11 @@ window.DATA = {
               "volume": 546506.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -144307,
-                "trust": 114490,
-                "dealer": -11200,
-                "total": -41017,
-                "date": "2026-12-18"
+                "foreign": 137011,
+                "trust": 35024,
+                "dealer": 16580,
+                "total": 188615,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 11,
@@ -1017790,11 +1017840,11 @@ window.DATA = {
               "volume": 10920057.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2800040,
-                "trust": -1932500,
-                "dealer": 190662,
-                "total": 1058202,
-                "date": "2026-12-18"
+                "foreign": 4003712,
+                "trust": -1402164,
+                "dealer": 402712,
+                "total": 3004260,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 176,
@@ -1017829,11 +1017879,11 @@ window.DATA = {
               "volume": 9821854.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 5370461,
-                "trust": -1919736,
-                "dealer": 878610,
-                "total": 4329335,
-                "date": "2026-12-18"
+                "foreign": 1159192,
+                "trust": 79010,
+                "dealer": 480538,
+                "total": 1718740,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 6,
@@ -1017868,11 +1017918,11 @@ window.DATA = {
               "volume": 47341879.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -132318145,
-                "trust": 122739416,
-                "dealer": 293392,
-                "total": -9285337,
-                "date": "2026-12-18"
+                "foreign": -13228598,
+                "trust": 13365044,
+                "dealer": -543606,
+                "total": -407160,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 254,
@@ -1017907,11 +1017957,11 @@ window.DATA = {
               "volume": 20396470.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -101714,
-                "trust": -3537473,
-                "dealer": 40497,
-                "total": -3598690,
-                "date": "2026-12-18"
+                "foreign": 4792278,
+                "trust": -3257784,
+                "dealer": 487427,
+                "total": 2021921,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 696,
@@ -1017946,11 +1017996,11 @@ window.DATA = {
               "volume": 2541847.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 219980,
-                "trust": -28996,
-                "dealer": -6680,
-                "total": 184304,
-                "date": "2026-12-18"
+                "foreign": 724492,
+                "trust": -665523,
+                "dealer": 32285,
+                "total": 91254,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 112,
@@ -1017985,11 +1018035,11 @@ window.DATA = {
               "volume": 13816923.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 259828,
-                "trust": -451522,
-                "dealer": -88585,
-                "total": -280279,
-                "date": "2026-12-18"
+                "foreign": 2106566,
+                "trust": -1276978,
+                "dealer": 131057,
+                "total": 960645,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 488,
@@ -1018024,11 +1018074,11 @@ window.DATA = {
               "volume": 6637920.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 3172189,
-                "trust": -3309928,
-                "dealer": 285719,
-                "total": 147980,
-                "date": "2026-12-18"
+                "foreign": 2477211,
+                "trust": -3010369,
+                "dealer": 78282,
+                "total": -454876,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1,
@@ -1018063,11 +1018113,11 @@ window.DATA = {
               "volume": 12036597.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 10299589,
-                "trust": -4087146,
-                "dealer": 467043,
-                "total": 6679486,
-                "date": "2026-12-18"
+                "foreign": 8143656,
+                "trust": -3258175,
+                "dealer": 245389,
+                "total": 5130870,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 15,
@@ -1018102,11 +1018152,11 @@ window.DATA = {
               "volume": 522419.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 20099,
-                "trust": 6393,
-                "dealer": 20546,
-                "total": 47038,
-                "date": "2026-12-18"
+                "foreign": 75935,
+                "trust": -7851,
+                "dealer": 4034,
+                "total": 72118,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 9,
@@ -1018141,11 +1018191,11 @@ window.DATA = {
               "volume": 3457509.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -136176,
-                "trust": -124734,
-                "dealer": 75696,
-                "total": -185214,
-                "date": "2026-12-18"
+                "foreign": 541306,
+                "trust": -761346,
+                "dealer": 118589,
+                "total": -101451,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 335,
@@ -1018180,11 +1018230,11 @@ window.DATA = {
               "volume": 40789133.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -27443448,
-                "trust": 27297516,
-                "dealer": 290528,
-                "total": 144596,
-                "date": "2026-12-18"
+                "foreign": -20039941,
+                "trust": 25504695,
+                "dealer": 522264,
+                "total": 5987018,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 269,
@@ -1018255,7 +1018305,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:05+08:00",
+        "fetchedAt": "2026-12-22T18:34:29+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -1288806,7 +1288856,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-21",
-          "fetched_at": "2026-12-22T07:20:44+08:00",
+          "fetched_at": "2026-12-22T18:30:47+08:00",
           "count": 75,
           "self": {
             "open": 53.4,
@@ -1294633,7 +1294683,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:05+08:00",
+        "fetchedAt": "2026-12-22T18:34:30+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -1294789,6 +1294839,11 @@ window.DATA = {
             "date": "2026-12-21",
             "nav": 54.4,
             "premiumPct": 0.28
+          },
+          {
+            "date": "2026-12-22",
+            "nav": 53.09,
+            "premiumPct": -0.17
           }
         ]
       },
@@ -1483597,7 +1483652,13 @@ window.DATA = {
             "volume": 28560404.0,
             "quoteDate": "2026-12-21"
           },
-          "selfInstitutional": null,
+          "selfInstitutional": {
+            "foreign": 2137332,
+            "trust": 175000,
+            "dealer": -7927329,
+            "total": -5614997,
+            "date": "2026-12-21"
+          },
           "selfMargin": {
             "marginBuy": 182,
             "marginSell": 216,
@@ -1483631,11 +1483692,11 @@ window.DATA = {
               "volume": 90014871.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 18644993,
-                "trust": -29382536,
-                "dealer": -714551,
-                "total": -11452094,
-                "date": "2026-12-18"
+                "foreign": 33138432,
+                "trust": -28485000,
+                "dealer": 1911612,
+                "total": 6565044,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 2247,
@@ -1483670,11 +1483731,11 @@ window.DATA = {
               "volume": 22870317.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -19456023,
-                "trust": 23235687,
-                "dealer": -85801,
-                "total": 3693863,
-                "date": "2026-12-18"
+                "foreign": -13308585,
+                "trust": 15910322,
+                "dealer": -335926,
+                "total": 2265811,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 209,
@@ -1483709,11 +1483770,11 @@ window.DATA = {
               "volume": 3482625.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1839687,
-                "trust": -1699320,
-                "dealer": 139999,
-                "total": 280366,
-                "date": "2026-12-18"
+                "foreign": 1390005,
+                "trust": -1077175,
+                "dealer": 87678,
+                "total": 400508,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 47,
@@ -1483748,11 +1483809,11 @@ window.DATA = {
               "volume": 10920057.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2800040,
-                "trust": -1932500,
-                "dealer": 190662,
-                "total": 1058202,
-                "date": "2026-12-18"
+                "foreign": 4003712,
+                "trust": -1402164,
+                "dealer": 402712,
+                "total": 3004260,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 176,
@@ -1483787,11 +1483848,11 @@ window.DATA = {
               "volume": 43453444.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -19014980,
-                "trust": 11645649,
-                "dealer": -449796,
-                "total": -7819127,
-                "date": "2026-12-18"
+                "foreign": -5521317,
+                "trust": 7812409,
+                "dealer": 1715423,
+                "total": 4006515,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1090,
@@ -1483826,11 +1483887,11 @@ window.DATA = {
               "volume": 23832116.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2019061,
-                "trust": 8808420,
-                "dealer": 123998,
-                "total": 10951479,
-                "date": "2026-12-18"
+                "foreign": -2804061,
+                "trust": 2839370,
+                "dealer": 262121,
+                "total": 297430,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 710,
@@ -1483865,11 +1483926,11 @@ window.DATA = {
               "volume": 74971360.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 37736201,
-                "trust": -46920667,
-                "dealer": 1096149,
-                "total": -8088317,
-                "date": "2026-12-18"
+                "foreign": 13214541,
+                "trust": -42331446,
+                "dealer": 1514493,
+                "total": -27602412,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 696,
@@ -1483904,11 +1483965,11 @@ window.DATA = {
               "volume": 239249069.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 144917477,
-                "trust": -212745564,
-                "dealer": 3405682,
-                "total": -64422405,
-                "date": "2026-12-18"
+                "foreign": 99625690,
+                "trust": -127973162,
+                "dealer": 1727019,
+                "total": -26620453,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1674,
@@ -1483943,11 +1484004,11 @@ window.DATA = {
               "volume": 33359668.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2891897,
-                "trust": 13271665,
-                "dealer": 358469,
-                "total": 16522031,
-                "date": "2026-12-18"
+                "foreign": -3282728,
+                "trust": 10792803,
+                "dealer": 913665,
+                "total": 8423740,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 168,
@@ -1483982,11 +1484043,11 @@ window.DATA = {
               "volume": 9336606.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4002908,
-                "trust": -3455050,
-                "dealer": 223366,
-                "total": 771224,
-                "date": "2026-12-18"
+                "foreign": 1490287,
+                "trust": -2620000,
+                "dealer": 160160,
+                "total": -969553,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 614,
@@ -1484021,11 +1484082,11 @@ window.DATA = {
               "volume": 11932831.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 6989538,
-                "trust": -7124379,
-                "dealer": 471758,
-                "total": 336917,
-                "date": "2026-12-18"
+                "foreign": 6180079,
+                "trust": -4793101,
+                "dealer": 289683,
+                "total": 1676661,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 34,
@@ -1484060,11 +1484121,11 @@ window.DATA = {
               "volume": 26551217.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2093651,
-                "trust": -474718,
-                "dealer": 563898,
-                "total": 2182831,
-                "date": "2026-12-18"
+                "foreign": 3807916,
+                "trust": 1640500,
+                "dealer": 585163,
+                "total": 6033579,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 82,
@@ -1484099,11 +1484160,11 @@ window.DATA = {
               "volume": 15130127.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -8030924,
-                "trust": 7786315,
-                "dealer": 41585,
-                "total": -203024,
-                "date": "2026-12-18"
+                "foreign": -6877170,
+                "trust": 7277008,
+                "dealer": 172864,
+                "total": 572702,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 279,
@@ -1484138,11 +1484199,11 @@ window.DATA = {
               "volume": 67490909.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -28629511,
-                "trust": 1232471,
-                "dealer": -4063603,
-                "total": -31460643,
-                "date": "2026-12-18"
+                "foreign": 5923699,
+                "trust": -107754,
+                "dealer": 3048603,
+                "total": 8864548,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1337,
@@ -1484177,11 +1484238,11 @@ window.DATA = {
               "volume": 12036597.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 10299589,
-                "trust": -4087146,
-                "dealer": 467043,
-                "total": 6679486,
-                "date": "2026-12-18"
+                "foreign": 8143656,
+                "trust": -3258175,
+                "dealer": 245389,
+                "total": 5130870,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 15,
@@ -1484216,11 +1484277,11 @@ window.DATA = {
               "volume": 49458637.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 22754809,
-                "trust": -14454249,
-                "dealer": 1862382,
-                "total": 10162942,
-                "date": "2026-12-18"
+                "foreign": 6769610,
+                "trust": -7293061,
+                "dealer": 1109775,
+                "total": 586324,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1020,
@@ -1484255,11 +1484316,11 @@ window.DATA = {
               "volume": 6637920.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 3172189,
-                "trust": -3309928,
-                "dealer": 285719,
-                "total": 147980,
-                "date": "2026-12-18"
+                "foreign": 2477211,
+                "trust": -3010369,
+                "dealer": 78282,
+                "total": -454876,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1,
@@ -1484294,11 +1484355,11 @@ window.DATA = {
               "volume": 54723318.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 17350813,
-                "trust": -16688225,
-                "dealer": 1474693,
-                "total": 2137281,
-                "date": "2026-12-18"
+                "foreign": 11018741,
+                "trust": -13796565,
+                "dealer": 974721,
+                "total": -1803103,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 64,
@@ -1484333,11 +1484394,11 @@ window.DATA = {
               "volume": 208319070.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 140401430,
-                "trust": -151299356,
-                "dealer": 2596978,
-                "total": -8300948,
-                "date": "2026-12-18"
+                "foreign": 121207380,
+                "trust": -145481763,
+                "dealer": 3205555,
+                "total": -21068828,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 932,
@@ -1484372,11 +1484433,11 @@ window.DATA = {
               "volume": 87047765.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 28853551,
-                "trust": -23392769,
-                "dealer": -1223433,
-                "total": 4237349,
-                "date": "2026-12-18"
+                "foreign": 20612618,
+                "trust": -17409826,
+                "dealer": -429967,
+                "total": 2772825,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 383,
@@ -1484411,11 +1484472,11 @@ window.DATA = {
               "volume": 135257535.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 103537094,
-                "trust": -114644831,
-                "dealer": 2302340,
-                "total": -8805397,
-                "date": "2026-12-18"
+                "foreign": 95251224,
+                "trust": -110023796,
+                "dealer": 3391297,
+                "total": -11381275,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 197,
@@ -1484450,11 +1484511,11 @@ window.DATA = {
               "volume": 86133557.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -32040581,
-                "trust": 28887927,
-                "dealer": -150083,
-                "total": -3302737,
-                "date": "2026-12-18"
+                "foreign": -15728680,
+                "trust": 27728678,
+                "dealer": 1597237,
+                "total": 13597235,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 2596,
@@ -1484489,11 +1484550,11 @@ window.DATA = {
               "volume": 2683758.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 225330,
-                "trust": 143165,
-                "dealer": 196,
-                "total": 368691,
-                "date": "2026-12-18"
+                "foreign": 35738,
+                "trust": -202000,
+                "dealer": 45177,
+                "total": -121085,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 207,
@@ -1484528,11 +1484589,11 @@ window.DATA = {
               "volume": 2365485.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 547682,
-                "trust": -369661,
-                "dealer": 42212,
-                "total": 220233,
-                "date": "2026-12-18"
+                "foreign": 453440,
+                "trust": -130581,
+                "dealer": 165935,
+                "total": 488794,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 55,
@@ -1484567,11 +1484628,11 @@ window.DATA = {
               "volume": 8217196.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -5076936,
-                "trust": 6011276,
-                "dealer": -49561,
-                "total": 884779,
-                "date": "2026-12-18"
+                "foreign": -4052098,
+                "trust": 4895963,
+                "dealer": 20202,
+                "total": 864067,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 84,
@@ -1484606,11 +1484667,11 @@ window.DATA = {
               "volume": 78110594.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 26811566,
-                "trust": -32353072,
-                "dealer": 486578,
-                "total": -5054928,
-                "date": "2026-12-18"
+                "foreign": 29113908,
+                "trust": -24333000,
+                "dealer": 3464972,
+                "total": 8245880,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 321,
@@ -1484645,11 +1484706,11 @@ window.DATA = {
               "volume": 25989437.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -10333030,
-                "trust": 15730271,
-                "dealer": -331847,
-                "total": 5065394,
-                "date": "2026-12-18"
+                "foreign": -11324708,
+                "trust": 10417793,
+                "dealer": -105298,
+                "total": -1012213,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 383,
@@ -1484684,11 +1484745,11 @@ window.DATA = {
               "volume": 6651719.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4064708,
-                "trust": -3078377,
-                "dealer": 475180,
-                "total": 1461511,
-                "date": "2026-12-18"
+                "foreign": 3268268,
+                "trust": -2914000,
+                "dealer": 278935,
+                "total": 633203,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 0,
@@ -1484723,11 +1484784,11 @@ window.DATA = {
               "volume": 5718191.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2176054,
-                "trust": -883146,
-                "dealer": 191284,
-                "total": 1484192,
-                "date": "2026-12-18"
+                "foreign": 2060978,
+                "trust": -113000,
+                "dealer": 241995,
+                "total": 2189973,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 22,
@@ -1484772,11 +1484833,11 @@ window.DATA = {
               "volume": 17643060.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 32876529,
-                "trust": -31789819,
-                "dealer": -372259,
-                "total": 714451,
-                "date": "2026-12-18"
+                "foreign": -5255688,
+                "trust": 5439426,
+                "dealer": 365763,
+                "total": 549501,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 661,
@@ -1484811,11 +1484872,11 @@ window.DATA = {
               "volume": 5829177.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 891754,
-                "trust": -234763,
-                "dealer": -57385,
-                "total": 599606,
-                "date": "2026-12-18"
+                "foreign": 1010725,
+                "trust": -788754,
+                "dealer": 161225,
+                "total": 383196,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 198,
@@ -1484850,11 +1484911,11 @@ window.DATA = {
               "volume": 7600572.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 3475841,
-                "trust": -847598,
-                "dealer": 310594,
-                "total": 2938837,
-                "date": "2026-12-18"
+                "foreign": 1700425,
+                "trust": -1238326,
+                "dealer": 278559,
+                "total": 740658,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 280,
@@ -1484889,11 +1484950,11 @@ window.DATA = {
               "volume": 13775982.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -2937689,
-                "trust": 3712964,
-                "dealer": 48521,
-                "total": 823796,
-                "date": "2026-12-18"
+                "foreign": -2046776,
+                "trust": 2961068,
+                "dealer": 90658,
+                "total": 1004950,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 345,
@@ -1484928,11 +1484989,11 @@ window.DATA = {
               "volume": 29989067.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -15617009,
-                "trust": 18608011,
-                "dealer": 73231,
-                "total": 3064233,
-                "date": "2026-12-18"
+                "foreign": -18085125,
+                "trust": 16024000,
+                "dealer": 113552,
+                "total": -1947573,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 482,
@@ -1484967,11 +1485028,11 @@ window.DATA = {
               "volume": 49496231.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 6522867,
-                "trust": 5834041,
-                "dealer": 183328,
-                "total": 12540236,
-                "date": "2026-12-18"
+                "foreign": 8678860,
+                "trust": 5479000,
+                "dealer": 814489,
+                "total": 14972349,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 3114,
@@ -1485006,11 +1485067,11 @@ window.DATA = {
               "volume": 4119777.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -2977852,
-                "trust": 1543470,
-                "dealer": 495609,
-                "total": -938773,
-                "date": "2026-12-18"
+                "foreign": -415161,
+                "trust": 56000,
+                "dealer": 283477,
+                "total": -75684,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 173,
@@ -1485045,11 +1485106,11 @@ window.DATA = {
               "volume": 17664098.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2317035,
-                "trust": -2747905,
-                "dealer": 129657,
-                "total": -301213,
-                "date": "2026-12-18"
+                "foreign": 7396804,
+                "trust": -3598331,
+                "dealer": 315887,
+                "total": 4114360,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 358,
@@ -1485084,11 +1485145,11 @@ window.DATA = {
               "volume": 9601713.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1882992,
-                "trust": -742335,
-                "dealer": 32103,
-                "total": 1172760,
-                "date": "2026-12-18"
+                "foreign": 2062942,
+                "trust": -90426,
+                "dealer": 333495,
+                "total": 2306011,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 336,
@@ -1485123,11 +1485184,11 @@ window.DATA = {
               "volume": 3948866.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 454684,
-                "trust": 423197,
-                "dealer": 66279,
-                "total": 944160,
-                "date": "2026-12-18"
+                "foreign": 897111,
+                "trust": 678000,
+                "dealer": 125028,
+                "total": 1700139,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 49,
@@ -1485162,11 +1485223,11 @@ window.DATA = {
               "volume": 28065028.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 9480382,
-                "trust": -3243587,
-                "dealer": 357385,
-                "total": 6594180,
-                "date": "2026-12-18"
+                "foreign": 6528027,
+                "trust": -1984483,
+                "dealer": 1621153,
+                "total": 6164697,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 165,
@@ -1485201,11 +1485262,11 @@ window.DATA = {
               "volume": 11068029.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 441849,
-                "trust": -911303,
-                "dealer": 103999,
-                "total": -365455,
-                "date": "2026-12-18"
+                "foreign": -2636144,
+                "trust": 1407000,
+                "dealer": 58259,
+                "total": -1170885,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 319,
@@ -1485240,11 +1485301,11 @@ window.DATA = {
               "volume": 6431577.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2567920,
-                "trust": -1001485,
-                "dealer": 357840,
-                "total": 1924275,
-                "date": "2026-12-18"
+                "foreign": 111072,
+                "trust": -996146,
+                "dealer": 230206,
+                "total": -654868,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 121,
@@ -1485279,11 +1485340,11 @@ window.DATA = {
               "volume": 2778259.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 112818,
-                "trust": -1339733,
-                "dealer": 176072,
-                "total": -1050843,
-                "date": "2026-12-18"
+                "foreign": 260445,
+                "trust": -1048000,
+                "dealer": 191843,
+                "total": -595712,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 381,
@@ -1485318,11 +1485379,11 @@ window.DATA = {
               "volume": 8573351.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2021979,
-                "trust": -1114410,
-                "dealer": 274563,
-                "total": 1182132,
-                "date": "2026-12-18"
+                "foreign": 4584370,
+                "trust": -600696,
+                "dealer": 545228,
+                "total": 4528902,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 83,
@@ -1485357,11 +1485418,11 @@ window.DATA = {
               "volume": 40789133.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -27443448,
-                "trust": 27297516,
-                "dealer": 290528,
-                "total": 144596,
-                "date": "2026-12-18"
+                "foreign": -20039941,
+                "trust": 25504695,
+                "dealer": 522264,
+                "total": 5987018,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 269,
@@ -1485396,11 +1485457,11 @@ window.DATA = {
               "volume": 8899475.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -981171,
-                "trust": 2066789,
-                "dealer": -85948,
-                "total": 999670,
-                "date": "2026-12-18"
+                "foreign": 976689,
+                "trust": 2323000,
+                "dealer": 170540,
+                "total": 3470229,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 433,
@@ -1485435,11 +1485496,11 @@ window.DATA = {
               "volume": 2227135.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 363806,
-                "trust": -6022,
-                "dealer": 66786,
-                "total": 424570,
-                "date": "2026-12-18"
+                "foreign": 917584,
+                "trust": -157245,
+                "dealer": 72341,
+                "total": 832680,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 61,
@@ -1485474,11 +1485535,11 @@ window.DATA = {
               "volume": 1339243.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 635855,
-                "trust": -173775,
-                "dealer": 71275,
-                "total": 533355,
-                "date": "2026-12-18"
+                "foreign": 355917,
+                "trust": -188000,
+                "dealer": 204327,
+                "total": 372244,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 51,
@@ -1485513,11 +1485574,11 @@ window.DATA = {
               "volume": 929019.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 529370,
-                "trust": -82334,
-                "dealer": 15470,
-                "total": 462506,
-                "date": "2026-12-18"
+                "foreign": 224465,
+                "trust": -15000,
+                "dealer": 24414,
+                "total": 233879,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 74,
@@ -1485552,11 +1485613,11 @@ window.DATA = {
               "volume": 10277153.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 837583,
-                "trust": -555896,
-                "dealer": 275096,
-                "total": 556783,
-                "date": "2026-12-18"
+                "foreign": -80467,
+                "trust": -569000,
+                "dealer": 395812,
+                "total": -253655,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 75,
@@ -1485591,11 +1485652,11 @@ window.DATA = {
               "volume": 22995628.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -10156265,
-                "trust": 5356994,
-                "dealer": -204401,
-                "total": -5003672,
-                "date": "2026-12-18"
+                "foreign": -4753702,
+                "trust": 2856000,
+                "dealer": -253031,
+                "total": -2150733,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1587,
@@ -1485630,11 +1485691,11 @@ window.DATA = {
               "volume": 43453751.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 23406394,
-                "trust": -25614631,
-                "dealer": 1304430,
-                "total": -903807,
-                "date": "2026-12-18"
+                "foreign": 7186466,
+                "trust": -14818000,
+                "dealer": -39731,
+                "total": -7671265,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 504,
@@ -1485669,11 +1485730,11 @@ window.DATA = {
               "volume": 5395177.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 98717,
-                "trust": -56021,
-                "dealer": 34422,
-                "total": 77118,
-                "date": "2026-12-18"
+                "foreign": -732116,
+                "trust": -115000,
+                "dealer": 73334,
+                "total": -773782,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 612,
@@ -1485708,11 +1485769,11 @@ window.DATA = {
               "volume": 24495572.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -12385695,
-                "trust": 15510743,
-                "dealer": -414619,
-                "total": 2710429,
-                "date": "2026-12-18"
+                "foreign": -9773309,
+                "trust": 14527000,
+                "dealer": 239078,
+                "total": 4992769,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 443,
@@ -1485747,11 +1485808,11 @@ window.DATA = {
               "volume": 1415623.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -430318,
-                "trust": 605999,
-                "dealer": 11732,
-                "total": 187413,
-                "date": "2026-12-18"
+                "foreign": -397736,
+                "trust": 738550,
+                "dealer": 1046,
+                "total": 341860,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 13,
@@ -1485765,6 +1485826,2188 @@ window.DATA = {
                 "shortPrevBalance": 85,
                 "shortBalance": 93,
                 "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "fetched_at": "2026-12-22T18:31:06+08:00",
+          "count": 56,
+          "self": {
+            "open": 45.68,
+            "high": 46.1,
+            "low": 45.15,
+            "close": 45.23,
+            "prevClose": 45.92,
+            "change": -0.69,
+            "changePct": -1.5,
+            "amplitude": 2.07,
+            "volume": 30726335.0,
+            "quoteDate": "2026-12-22"
+          },
+          "selfInstitutional": {
+            "foreign": -3538917,
+            "trust": 152000,
+            "dealer": -12415968,
+            "total": -15802885,
+            "date": "2026-12-22"
+          },
+          "selfMargin": null,
+          "holdings": [
+            {
+              "code": "1303",
+              "name": "南亞",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 5.67,
+              "shares": 213842653,
+              "open": 198.0,
+              "high": 205.5,
+              "low": 188.5,
+              "close": 191.0,
+              "prevClose": 201.0,
+              "change": -10.0,
+              "changePct": -4.98,
+              "amplitude": 8.46,
+              "volume": 79997483.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 18284583,
+                "trust": -23736308,
+                "dealer": 881794,
+                "total": -4569931,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 2247,
+                "marginSell": 1141,
+                "marginCashRedemption": 7,
+                "marginPrevBalance": 35272,
+                "marginBalance": 36371,
+                "shortBuy": 78,
+                "shortSell": 225,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 1082,
+                "shortBalance": 1229,
+                "offsetting": 36,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2382",
+              "name": "廣達",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 5.04,
+              "shares": 126524721,
+              "open": 285.5,
+              "high": 289.5,
+              "low": 283.5,
+              "close": 286.5,
+              "prevClose": 285.5,
+              "change": 1.0,
+              "changePct": 0.35,
+              "amplitude": 2.1,
+              "volume": 22962270.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -12523235,
+                "trust": 15484809,
+                "dealer": -963409,
+                "total": 1998165,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 209,
+                "marginSell": 283,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 12082,
+                "marginBalance": 12007,
+                "shortBuy": 8,
+                "shortSell": 37,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 207,
+                "shortBalance": 236,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2408",
+              "name": "南亞科",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 4.13,
+              "shares": 103111203,
+              "open": 292.5,
+              "high": 308.5,
+              "low": 288.5,
+              "close": 288.5,
+              "prevClose": 299.5,
+              "change": -11.0,
+              "changePct": -3.67,
+              "amplitude": 6.68,
+              "volume": 44684564.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -11610095,
+                "trust": 9305847,
+                "dealer": 138941,
+                "total": -2165307,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 1090,
+                "marginSell": 1880,
+                "marginCashRedemption": 12,
+                "marginPrevBalance": 41117,
+                "marginBalance": 40315,
+                "shortBuy": 44,
+                "shortSell": 399,
+                "shortStockRedemption": 1,
+                "shortPrevBalance": 908,
+                "shortBalance": 1262,
+                "offsetting": 36,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2357",
+              "name": "華碩",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 4.07,
+              "shares": 37068039,
+              "open": 803.0,
+              "high": 821.0,
+              "low": 790.0,
+              "close": 790.0,
+              "prevClose": 792.0,
+              "change": -2.0,
+              "changePct": -0.25,
+              "amplitude": 3.91,
+              "volume": 3032917.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 174083,
+                "trust": -330087,
+                "dealer": 26257,
+                "total": -129747,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 47,
+                "marginSell": 25,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1192,
+                "marginBalance": 1214,
+                "shortBuy": 1,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 27,
+                "shortBalance": 26,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2603",
+              "name": "長榮",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 3.85,
+              "shares": 106811603,
+              "open": 259.5,
+              "high": 263.5,
+              "low": 259.0,
+              "close": 259.5,
+              "prevClose": 262.0,
+              "change": -2.5,
+              "changePct": -0.95,
+              "amplitude": 1.72,
+              "volume": 5615875.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -1583738,
+                "trust": 1171069,
+                "dealer": -26772,
+                "total": -439441,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 176,
+                "marginSell": 325,
+                "marginCashRedemption": 3,
+                "marginPrevBalance": 5975,
+                "marginBalance": 5823,
+                "shortBuy": 6,
+                "shortSell": 25,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 285,
+                "shortBalance": 304,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3231",
+              "name": "緯創",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 3.55,
+              "shares": 172706773,
+              "open": 150.5,
+              "high": 153.5,
+              "low": 147.5,
+              "close": 148.0,
+              "prevClose": 152.5,
+              "change": -4.5,
+              "changePct": -2.95,
+              "amplitude": 3.93,
+              "volume": 20676564.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -1788341,
+                "trust": 1653713,
+                "dealer": -1691721,
+                "total": -1826349,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 710,
+                "marginSell": 646,
+                "marginCashRedemption": 4,
+                "marginPrevBalance": 40524,
+                "marginBalance": 40584,
+                "shortBuy": 22,
+                "shortSell": 53,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 512,
+                "shortBalance": 543,
+                "offsetting": 6,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2891",
+              "name": "中信金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 3.37,
+              "shares": 440207692,
+              "open": 55.3,
+              "high": 57.0,
+              "low": 55.1,
+              "close": 55.1,
+              "prevClose": 55.3,
+              "change": -0.2,
+              "changePct": -0.36,
+              "amplitude": 3.44,
+              "volume": 223719060.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 99681615,
+                "trust": -142521475,
+                "dealer": 842780,
+                "total": -41997080,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 1674,
+                "marginSell": 2461,
+                "marginCashRedemption": 32,
+                "marginPrevBalance": 8745,
+                "marginBalance": 7926,
+                "shortBuy": 1,
+                "shortSell": 73,
+                "shortStockRedemption": 575,
+                "shortPrevBalance": 643,
+                "shortBalance": 140,
+                "offsetting": 28,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2317",
+              "name": "鴻海",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 3.29,
+              "shares": 105042729,
+              "open": 227.0,
+              "high": 228.0,
+              "low": 223.0,
+              "close": 225.5,
+              "prevClose": 228.0,
+              "change": -2.5,
+              "changePct": -1.1,
+              "amplitude": 2.19,
+              "volume": 28733769.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -8239321,
+                "trust": 10347519,
+                "dealer": 151313,
+                "total": 2259511,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 168,
+                "marginSell": 558,
+                "marginCashRedemption": 17,
+                "marginPrevBalance": 42876,
+                "marginBalance": 42469,
+                "shortBuy": 38,
+                "shortSell": 30,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 628,
+                "shortBalance": 620,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2890",
+              "name": "永豐金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 3.19,
+              "shares": 707556965,
+              "open": 34.05,
+              "high": 34.2,
+              "low": 32.5,
+              "close": 32.5,
+              "prevClose": 34.05,
+              "change": -1.55,
+              "changePct": -4.55,
+              "amplitude": 4.99,
+              "volume": 82361164.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 7205348,
+                "trust": -38852499,
+                "dealer": 285734,
+                "total": -31361417,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 696,
+                "marginSell": 1688,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 4756,
+                "marginBalance": 3764,
+                "shortBuy": 99,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 170,
+                "shortBalance": 71,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2379",
+              "name": "瑞昱",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 3.08,
+              "shares": 26043792,
+              "open": 792.0,
+              "high": 850.0,
+              "low": 791.0,
+              "close": 850.0,
+              "prevClose": 773.0,
+              "change": 77.0,
+              "changePct": 9.96,
+              "amplitude": 7.63,
+              "volume": 20848042.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 4209760,
+                "trust": -2204000,
+                "dealer": -82912,
+                "total": 1922848,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 614,
+                "marginSell": 192,
+                "marginCashRedemption": 2,
+                "marginPrevBalance": 2276,
+                "marginBalance": 2696,
+                "shortBuy": 0,
+                "shortSell": 55,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 130,
+                "shortBalance": 185,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2301",
+              "name": "光寶科",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.83,
+              "shares": 96655059,
+              "open": 211.0,
+              "high": 216.5,
+              "low": 209.0,
+              "close": 211.0,
+              "prevClose": 215.5,
+              "change": -4.5,
+              "changePct": -2.09,
+              "amplitude": 3.48,
+              "volume": 14113727.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -8435628,
+                "trust": 7753933,
+                "dealer": -13513,
+                "total": -695208,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 279,
+                "marginSell": 202,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 9233,
+                "marginBalance": 9310,
+                "shortBuy": 4,
+                "shortSell": 12,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 55,
+                "shortBalance": 63,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "1216",
+              "name": "統一",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.78,
+              "shares": 259274857,
+              "open": 77.6,
+              "high": 77.8,
+              "low": 76.6,
+              "close": 77.2,
+              "prevClose": 77.4,
+              "change": -0.2,
+              "changePct": -0.26,
+              "amplitude": 1.55,
+              "volume": 9030568.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 4664421,
+                "trust": -3723262,
+                "dealer": 330777,
+                "total": 1271936,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 34,
+                "marginSell": 17,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 865,
+                "marginBalance": 882,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 6,
+                "shortBalance": 6,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2344",
+              "name": "華邦電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.71,
+              "shares": 187684136,
+              "open": 102.0,
+              "high": 110.0,
+              "low": 101.5,
+              "close": 104.0,
+              "prevClose": 103.5,
+              "change": 0.5,
+              "changePct": 0.48,
+              "amplitude": 8.21,
+              "volume": 72804411.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 10354636,
+                "trust": 323227,
+                "dealer": 1264746,
+                "total": 11942609,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 1337,
+                "marginSell": 2010,
+                "marginCashRedemption": 8,
+                "marginPrevBalance": 81157,
+                "marginBalance": 80476,
+                "shortBuy": 2126,
+                "shortSell": 1022,
+                "shortStockRedemption": 3258,
+                "shortPrevBalance": 9544,
+                "shortBalance": 5182,
+                "offsetting": 49,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2885",
+              "name": "元大金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.68,
+              "shares": 327460426,
+              "open": 60.5,
+              "high": 60.5,
+              "low": 58.9,
+              "close": 58.9,
+              "prevClose": 60.1,
+              "change": -1.2,
+              "changePct": -2.0,
+              "amplitude": 2.66,
+              "volume": 14793573.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 710262,
+                "trust": -878001,
+                "dealer": 490759,
+                "total": 323020,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 82,
+                "marginSell": 127,
+                "marginCashRedemption": 80,
+                "marginPrevBalance": 1140,
+                "marginBalance": 1015,
+                "shortBuy": 0,
+                "shortSell": 5,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 11,
+                "shortBalance": 16,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3045",
+              "name": "台灣大",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.65,
+              "shares": 151053788,
+              "open": 128.5,
+              "high": 129.0,
+              "low": 126.0,
+              "close": 126.5,
+              "prevClose": 127.5,
+              "change": -1.0,
+              "changePct": -0.78,
+              "amplitude": 2.35,
+              "volume": 11018221.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 6347426,
+                "trust": -2922736,
+                "dealer": 398467,
+                "total": 3823157,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 15,
+                "marginSell": 25,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 256,
+                "marginBalance": 246,
+                "shortBuy": 1,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 58,
+                "shortBalance": 57,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "6669",
+              "name": "緯穎",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.6,
+              "shares": 11513320,
+              "open": 1660.0,
+              "high": 1685.0,
+              "low": 1575.0,
+              "close": 1625.0,
+              "prevClose": 1675.0,
+              "change": -50.0,
+              "changePct": -2.99,
+              "amplitude": 6.57,
+              "volume": 6582656.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -3194989,
+                "trust": 3738925,
+                "dealer": -155866,
+                "total": 388070,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 84,
+                "marginSell": 243,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 3466,
+                "marginBalance": 3307,
+                "shortBuy": 14,
+                "shortSell": 4,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 205,
+                "shortBalance": 195,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2883",
+              "name": "凱基金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.53,
+              "shares": 640294882,
+              "open": 28.8,
+              "high": 28.85,
+              "low": 28.3,
+              "close": 28.4,
+              "prevClose": 28.9,
+              "change": -0.5,
+              "changePct": -1.73,
+              "amplitude": 1.9,
+              "volume": 31970956.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 5723463,
+                "trust": -8584551,
+                "dealer": 730178,
+                "total": -2130910,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 1020,
+                "marginSell": 134,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 9252,
+                "marginBalance": 10138,
+                "shortBuy": 7,
+                "shortSell": 17,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 145,
+                "shortBalance": 155,
+                "offsetting": 10,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "4904",
+              "name": "遠傳",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.51,
+              "shares": 176353708,
+              "open": 104.5,
+              "high": 104.5,
+              "low": 102.5,
+              "close": 102.5,
+              "prevClose": 103.5,
+              "change": -1.0,
+              "changePct": -0.97,
+              "amplitude": 1.93,
+              "volume": 7069776.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 1664512,
+                "trust": -2507709,
+                "dealer": 221039,
+                "total": -622158,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 1,
+                "marginSell": 1,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1584,
+                "marginBalance": 1584,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 47,
+                "shortBalance": 47,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2303",
+              "name": "聯電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.47,
+              "shares": 206798806,
+              "open": 87.0,
+              "high": 88.5,
+              "low": 84.5,
+              "close": 85.9,
+              "prevClose": 88.6,
+              "change": -2.7,
+              "changePct": -3.05,
+              "amplitude": 4.51,
+              "volume": 96205148.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -25165874,
+                "trust": 11046790,
+                "dealer": -4237,
+                "total": -14123321,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 2596,
+                "marginSell": 2069,
+                "marginCashRedemption": 75,
+                "marginPrevBalance": 105404,
+                "marginBalance": 105856,
+                "shortBuy": 40,
+                "shortSell": 246,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 664,
+                "shortBalance": 870,
+                "offsetting": 87,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2884",
+              "name": "玉山金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.44,
+              "shares": 461517271,
+              "open": 38.45,
+              "high": 38.5,
+              "low": 37.55,
+              "close": 38.05,
+              "prevClose": 38.2,
+              "change": -0.15,
+              "changePct": -0.39,
+              "amplitude": 2.49,
+              "volume": 36381853.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 9849489,
+                "trust": -12933480,
+                "dealer": 903438,
+                "total": -2180553,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 64,
+                "marginSell": 23,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 13688,
+                "marginBalance": 13729,
+                "shortBuy": 3,
+                "shortSell": 4,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 105,
+                "shortBalance": 106,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2887",
+              "name": "台新新光金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.32,
+              "shares": 532785776,
+              "open": 31.5,
+              "high": 31.65,
+              "low": 30.95,
+              "close": 31.3,
+              "prevClose": 31.7,
+              "change": -0.4,
+              "changePct": -1.26,
+              "amplitude": 2.21,
+              "volume": 59514196.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 7416321,
+                "trust": -10788104,
+                "dealer": 1121358,
+                "total": -2250425,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 383,
+                "marginSell": 1185,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 35900,
+                "marginBalance": 35098,
+                "shortBuy": 15,
+                "shortSell": 18,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 110,
+                "shortBalance": 113,
+                "offsetting": 3,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3034",
+              "name": "聯詠",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.86,
+              "shares": 30008968,
+              "open": 449.5,
+              "high": 462.0,
+              "low": 445.0,
+              "close": 445.0,
+              "prevClose": 448.0,
+              "change": -3.0,
+              "changePct": -0.67,
+              "amplitude": 3.79,
+              "volume": 2187706.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 96995,
+                "trust": -244300,
+                "dealer": 9882,
+                "total": -137423,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 55,
+                "marginSell": 24,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 2023,
+                "marginBalance": 2054,
+                "shortBuy": 9,
+                "shortSell": 7,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 41,
+                "shortBalance": 39,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3044",
+              "name": "健鼎",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.81,
+              "shares": 25919616,
+              "open": 518.0,
+              "high": 536.0,
+              "low": 500.0,
+              "close": 502.0,
+              "prevClose": 524.0,
+              "change": -22.0,
+              "changePct": -4.2,
+              "amplitude": 6.87,
+              "volume": 2154545.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 166803,
+                "trust": -245000,
+                "dealer": -8541,
+                "total": -86738,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 207,
+                "marginSell": 82,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 5222,
+                "marginBalance": 5347,
+                "shortBuy": 0,
+                "shortSell": 4,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 29,
+                "shortBalance": 33,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3036",
+              "name": "文曄",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.73,
+              "shares": 65184054,
+              "open": 187.0,
+              "high": 193.0,
+              "low": 186.5,
+              "close": 191.5,
+              "prevClose": 188.5,
+              "change": 3.0,
+              "changePct": 1.59,
+              "amplitude": 3.45,
+              "volume": 19265230.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -5304465,
+                "trust": 8840000,
+                "dealer": -167007,
+                "total": 3368528,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 383,
+                "marginSell": 413,
+                "marginCashRedemption": 5,
+                "marginPrevBalance": 9067,
+                "marginBalance": 9032,
+                "shortBuy": 26,
+                "shortSell": 262,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 871,
+                "shortBalance": 1107,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2618",
+              "name": "長榮航",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.73,
+              "shares": 265619039,
+              "open": 48.05,
+              "high": 48.2,
+              "low": 46.75,
+              "close": 46.75,
+              "prevClose": 47.65,
+              "change": -0.9,
+              "changePct": -1.89,
+              "amplitude": 3.04,
+              "volume": 46192074.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 23542135,
+                "trust": -29382150,
+                "dealer": 194308,
+                "total": -5645707,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 321,
+                "marginSell": 1891,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 12919,
+                "marginBalance": 11349,
+                "shortBuy": 71,
+                "shortSell": 1466,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 639,
+                "shortBalance": 2034,
+                "offsetting": 27,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2880",
+              "name": "華南金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.65,
+              "shares": 341474560,
+              "open": 36.4,
+              "high": 36.45,
+              "low": 34.5,
+              "close": 34.8,
+              "prevClose": 36.0,
+              "change": -1.2,
+              "changePct": -3.33,
+              "amplitude": 5.42,
+              "volume": 176985444.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 115245738,
+                "trust": -143524467,
+                "dealer": 1889781,
+                "total": -26388948,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 932,
+                "marginSell": 78,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1723,
+                "marginBalance": 2577,
+                "shortBuy": 8,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 155,
+                "shortBalance": 147,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "5876",
+              "name": "上海商銀",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.62,
+              "shares": 232805947,
+              "open": 51.2,
+              "high": 51.2,
+              "low": 50.1,
+              "close": 50.1,
+              "prevClose": 50.8,
+              "change": -0.7,
+              "changePct": -1.38,
+              "amplitude": 2.17,
+              "volume": 5325769.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 2573316,
+                "trust": -2833000,
+                "dealer": 226960,
+                "total": -32724,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 0,
+                "marginSell": 1,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 303,
+                "marginBalance": 302,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 13,
+                "shortBalance": 13,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "4938",
+              "name": "和碩",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.54,
+              "shares": 131820802,
+              "open": 84.6,
+              "high": 85.5,
+              "low": 84.0,
+              "close": 84.3,
+              "prevClose": 84.9,
+              "change": -0.6,
+              "changePct": -0.71,
+              "amplitude": 1.77,
+              "volume": 3345702.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 923036,
+                "trust": -675000,
+                "dealer": 110006,
+                "total": 358042,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 22,
+                "marginSell": 105,
+                "marginCashRedemption": 4,
+                "marginPrevBalance": 2628,
+                "marginBalance": 2541,
+                "shortBuy": 0,
+                "shortSell": 2,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 49,
+                "shortBalance": 51,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2886",
+              "name": "兆豐金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.54,
+              "shares": 262245865,
+              "open": 44.35,
+              "high": 44.55,
+              "low": 42.2,
+              "close": 42.2,
+              "prevClose": 44.35,
+              "change": -2.15,
+              "changePct": -4.85,
+              "amplitude": 5.3,
+              "volume": 159536309.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 83777224,
+                "trust": -107450036,
+                "dealer": 1144753,
+                "total": -22528059,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 197,
+                "marginSell": 54,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1528,
+                "marginBalance": 1671,
+                "shortBuy": 3,
+                "shortSell": 6,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 86,
+                "shortBalance": 89,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2449",
+              "name": "京元電子",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.22,
+              "shares": 51505599,
+              "open": 172.5,
+              "high": 179.5,
+              "low": 170.0,
+              "close": 170.0,
+              "prevClose": 176.0,
+              "change": -6.0,
+              "changePct": -3.41,
+              "amplitude": 5.4,
+              "volume": 14914899.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -5857360,
+                "trust": 5268250,
+                "dealer": -33878,
+                "total": -622988,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 661,
+                "marginSell": 386,
+                "marginCashRedemption": 13,
+                "marginPrevBalance": 19181,
+                "marginBalance": 19443,
+                "shortBuy": 177,
+                "shortSell": 84,
+                "shortStockRedemption": 1,
+                "shortPrevBalance": 602,
+                "shortBalance": 508,
+                "offsetting": 14,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "FITXN01",
+              "name": "臺股期貨 202701",
+              "market": "TF",
+              "assetType": "future",
+              "weight": 1.21,
+              "quantity": 1123.0,
+              "unit": "口",
+              "amount": null
+            },
+            {
+              "code": "6239",
+              "name": "力成",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.0,
+              "shares": 36583040,
+              "open": 196.5,
+              "high": 203.5,
+              "low": 195.5,
+              "close": 196.0,
+              "prevClose": 200.5,
+              "change": -4.5,
+              "changePct": -2.24,
+              "amplitude": 3.99,
+              "volume": 3379383.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 748545,
+                "trust": -896000,
+                "dealer": 3824,
+                "total": -143631,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 198,
+                "marginSell": 291,
+                "marginCashRedemption": 3,
+                "marginPrevBalance": 14389,
+                "marginBalance": 14293,
+                "shortBuy": 9,
+                "shortSell": 5,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 37,
+                "shortBalance": 33,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2376",
+              "name": "技嘉",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.99,
+              "shares": 28953169,
+              "open": 238.0,
+              "high": 246.0,
+              "low": 236.0,
+              "close": 246.0,
+              "prevClose": 238.0,
+              "change": 8.0,
+              "changePct": 3.36,
+              "amplitude": 4.2,
+              "volume": 10974630.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -2346639,
+                "trust": 4650000,
+                "dealer": -20619,
+                "total": 2282742,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 345,
+                "marginSell": 184,
+                "marginCashRedemption": 13,
+                "marginPrevBalance": 6470,
+                "marginBalance": 6618,
+                "shortBuy": 40,
+                "shortSell": 30,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 234,
+                "shortBalance": 224,
+                "offsetting": 3,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3702",
+              "name": "大聯大",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.96,
+              "shares": 80810817,
+              "open": 86.1,
+              "high": 87.6,
+              "low": 85.2,
+              "close": 85.7,
+              "prevClose": 86.1,
+              "change": -0.4,
+              "changePct": -0.46,
+              "amplitude": 2.79,
+              "volume": 28125498.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -16439120,
+                "trust": 15943600,
+                "dealer": 190535,
+                "total": -304985,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 482,
+                "marginSell": 212,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 10170,
+                "marginBalance": 10440,
+                "shortBuy": 0,
+                "shortSell": 323,
+                "shortStockRedemption": 291,
+                "shortPrevBalance": 1360,
+                "shortBalance": 1392,
+                "offsetting": 21,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2356",
+              "name": "英業達",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.95,
+              "shares": 167328339,
+              "open": 41.7,
+              "high": 42.15,
+              "low": 40.75,
+              "close": 40.75,
+              "prevClose": 41.65,
+              "change": -0.9,
+              "changePct": -2.16,
+              "amplitude": 3.36,
+              "volume": 6224648.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 319733,
+                "trust": -1547000,
+                "dealer": 173315,
+                "total": -1053952,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 280,
+                "marginSell": 232,
+                "marginCashRedemption": 48,
+                "marginPrevBalance": 20095,
+                "marginBalance": 20095,
+                "shortBuy": 2,
+                "shortSell": 10,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 53,
+                "shortBalance": 61,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "6285",
+              "name": "啟碁",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.93,
+              "shares": 24054109,
+              "open": 278.0,
+              "high": 301.0,
+              "low": 273.5,
+              "close": 279.5,
+              "prevClose": 277.0,
+              "change": 2.5,
+              "changePct": 0.9,
+              "amplitude": 9.93,
+              "volume": 75734293.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -662481,
+                "trust": 4752000,
+                "dealer": 375790,
+                "total": 4465309,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 3114,
+                "marginSell": 2823,
+                "marginCashRedemption": 10,
+                "marginPrevBalance": 12627,
+                "marginBalance": 12908,
+                "shortBuy": 84,
+                "shortSell": 336,
+                "shortStockRedemption": 64,
+                "shortPrevBalance": 1122,
+                "shortBalance": 1310,
+                "offsetting": 13,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2347",
+              "name": "聯強",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.86,
+              "shares": 83477977,
+              "open": 74.9,
+              "high": 75.2,
+              "low": 73.9,
+              "close": 73.9,
+              "prevClose": 74.9,
+              "change": -1.0,
+              "changePct": -1.34,
+              "amplitude": 1.74,
+              "volume": 3306597.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -1050264,
+                "trust": 43300,
+                "dealer": 98174,
+                "total": -908790,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 173,
+                "marginSell": 291,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 1153,
+                "marginBalance": 1034,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 4,
+                "shortBalance": 4,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "6505",
+              "name": "台塑化",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.83,
+              "shares": 80814560,
+              "open": 72.3,
+              "high": 75.3,
+              "low": 71.8,
+              "close": 73.7,
+              "prevClose": 73.0,
+              "change": 0.7,
+              "changePct": 0.96,
+              "amplitude": 4.79,
+              "volume": 33731142.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -24423870,
+                "trust": 26301422,
+                "dealer": 247520,
+                "total": 2125072,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 269,
+                "marginSell": 145,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 5332,
+                "marginBalance": 5455,
+                "shortBuy": 11,
+                "shortSell": 2,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 152,
+                "shortBalance": 143,
+                "offsetting": 2,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2377",
+              "name": "微星",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.77,
+              "shares": 41719583,
+              "open": 132.0,
+              "high": 133.5,
+              "low": 130.5,
+              "close": 132.0,
+              "prevClose": 133.0,
+              "change": -1.0,
+              "changePct": -0.75,
+              "amplitude": 2.26,
+              "volume": 2691910.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -302221,
+                "trust": 642000,
+                "dealer": 12013,
+                "total": 351792,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 49,
+                "marginSell": 216,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 9806,
+                "marginBalance": 9639,
+                "shortBuy": 12,
+                "shortSell": 14,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 120,
+                "shortBalance": 122,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2324",
+              "name": "仁寶",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.76,
+              "shares": 212227038,
+              "open": 25.55,
+              "high": 26.0,
+              "low": 25.35,
+              "close": 25.8,
+              "prevClose": 25.9,
+              "change": -0.1,
+              "changePct": -0.39,
+              "amplitude": 2.51,
+              "volume": 17744363.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 453833,
+                "trust": -2279000,
+                "dealer": 217092,
+                "total": -1608075,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 165,
+                "marginSell": 616,
+                "marginCashRedemption": 2,
+                "marginPrevBalance": 46056,
+                "marginBalance": 45603,
+                "shortBuy": 3,
+                "shortSell": 40,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 422,
+                "shortBalance": 459,
+                "offsetting": 6,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2027",
+              "name": "大成鋼",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.76,
+              "shares": 116104559,
+              "open": 46.9,
+              "high": 47.95,
+              "low": 46.9,
+              "close": 47.25,
+              "prevClose": 47.05,
+              "change": 0.2,
+              "changePct": 0.43,
+              "amplitude": 2.23,
+              "volume": 7778000.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -2204027,
+                "trust": 3237153,
+                "dealer": -11171,
+                "total": 1021955,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 319,
+                "marginSell": 103,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 19105,
+                "marginBalance": 19321,
+                "shortBuy": 4,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 142,
+                "shortBalance": 139,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2474",
+              "name": "可成",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.72,
+              "shares": 26839114,
+              "open": 192.0,
+              "high": 196.5,
+              "low": 192.0,
+              "close": 193.5,
+              "prevClose": 192.0,
+              "change": 1.5,
+              "changePct": 0.78,
+              "amplitude": 2.34,
+              "volume": 1988084.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 559838,
+                "trust": -606000,
+                "dealer": 167677,
+                "total": 121515,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 381,
+                "marginSell": 37,
+                "marginCashRedemption": 16,
+                "marginPrevBalance": 3609,
+                "marginBalance": 3937,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 0,
+                "shortBalance": 0,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "1102",
+              "name": "亞泥",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.71,
+              "shares": 159892384,
+              "open": 32.15,
+              "high": 32.35,
+              "low": 32.1,
+              "close": 32.1,
+              "prevClose": 32.15,
+              "change": -0.05,
+              "changePct": -0.16,
+              "amplitude": 0.78,
+              "volume": 3318273.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 495023,
+                "trust": -1321752,
+                "dealer": 162105,
+                "total": -664624,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 121,
+                "marginSell": 35,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1439,
+                "marginBalance": 1525,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 1,
+                "shortBalance": 1,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2353",
+              "name": "宏碁",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.6,
+              "shares": 148648538,
+              "open": 28.7,
+              "high": 29.2,
+              "low": 28.65,
+              "close": 28.85,
+              "prevClose": 29.0,
+              "change": -0.15,
+              "changePct": -0.52,
+              "amplitude": 1.9,
+              "volume": 6258091.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 1516408,
+                "trust": -802000,
+                "dealer": 38331,
+                "total": 752739,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 83,
+                "marginSell": 531,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 27970,
+                "marginBalance": 27521,
+                "shortBuy": 17,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 1086,
+                "shortBalance": 1070,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2454",
+              "name": "聯發科",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.53,
+              "shares": 1018673,
+              "open": 3830.0,
+              "high": 3900.0,
+              "low": 3720.0,
+              "close": 3730.0,
+              "prevClose": 3830.0,
+              "change": -100.0,
+              "changePct": -2.61,
+              "amplitude": 4.7,
+              "volume": 8101730.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 558034,
+                "trust": -358700,
+                "dealer": -11827,
+                "total": 187507,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 336,
+                "marginSell": 511,
+                "marginCashRedemption": 10,
+                "marginPrevBalance": 10874,
+                "marginBalance": 10689,
+                "shortBuy": 5,
+                "shortSell": 13,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 27,
+                "shortBalance": 35,
+                "offsetting": 2,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3005",
+              "name": "神基",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.53,
+              "shares": 31189869,
+              "open": 121.0,
+              "high": 125.0,
+              "low": 119.5,
+              "close": 122.0,
+              "prevClose": 121.0,
+              "change": 1.0,
+              "changePct": 0.83,
+              "amplitude": 4.55,
+              "volume": 8599137.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 21036,
+                "trust": 2370000,
+                "dealer": 96393,
+                "total": 2487429,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 433,
+                "marginSell": 330,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 2620,
+                "marginBalance": 2723,
+                "shortBuy": 0,
+                "shortSell": 13,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 0,
+                "shortBalance": 13,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3711",
+              "name": "日月光投控",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.53,
+              "shares": 7233847,
+              "open": 537.0,
+              "high": 554.0,
+              "low": 528.0,
+              "close": 530.0,
+              "prevClose": 548.0,
+              "change": -18.0,
+              "changePct": -3.28,
+              "amplitude": 4.74,
+              "volume": 13655453.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 131439,
+                "trust": -2370000,
+                "dealer": 24246,
+                "total": -2214315,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 358,
+                "marginSell": 581,
+                "marginCashRedemption": 9,
+                "marginPrevBalance": 9666,
+                "marginBalance": 9434,
+                "shortBuy": 108,
+                "shortSell": 41,
+                "shortStockRedemption": 1,
+                "shortPrevBalance": 236,
+                "shortBalance": 168,
+                "offsetting": 3,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "6213",
+              "name": "聯茂",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.5,
+              "shares": 8288872,
+              "open": 454.5,
+              "high": 479.0,
+              "low": 422.0,
+              "close": 435.5,
+              "prevClose": 458.5,
+              "change": -23.0,
+              "changePct": -5.02,
+              "amplitude": 12.43,
+              "volume": 22026470.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -1826135,
+                "trust": 2082000,
+                "dealer": -141742,
+                "total": 114123,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 1587,
+                "marginSell": 656,
+                "marginCashRedemption": 6,
+                "marginPrevBalance": 15329,
+                "marginBalance": 16254,
+                "shortBuy": 5,
+                "shortSell": 17,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 159,
+                "shortBalance": 171,
+                "offsetting": 4,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3023",
+              "name": "信邦",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.5,
+              "shares": 11909945,
+              "open": 282.0,
+              "high": 310.0,
+              "low": 276.0,
+              "close": 303.0,
+              "prevClose": 282.0,
+              "change": 21.0,
+              "changePct": 7.45,
+              "amplitude": 12.06,
+              "volume": 2876684.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 71873,
+                "trust": 617000,
+                "dealer": 23030,
+                "total": 711903,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 74,
+                "marginSell": 18,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1152,
+                "marginBalance": 1208,
+                "shortBuy": 3,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 15,
+                "shortBalance": 12,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2385",
+              "name": "群光",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.47,
+              "shares": 34937853,
+              "open": 96.8,
+              "high": 97.7,
+              "low": 96.4,
+              "close": 96.4,
+              "prevClose": 96.6,
+              "change": -0.2,
+              "changePct": -0.21,
+              "amplitude": 1.35,
+              "volume": 1693240.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 176153,
+                "trust": -34500,
+                "dealer": 29104,
+                "total": 170757,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 61,
+                "marginSell": 127,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 2509,
+                "marginBalance": 2442,
+                "shortBuy": 1,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 1,
+                "shortBalance": 0,
+                "offsetting": 2,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "1513",
+              "name": "中興電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.47,
+              "shares": 24206745,
+              "open": 140.0,
+              "high": 142.5,
+              "low": 139.5,
+              "close": 140.0,
+              "prevClose": 140.0,
+              "change": 0.0,
+              "changePct": 0.0,
+              "amplitude": 2.14,
+              "volume": 990216.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 417282,
+                "trust": -214208,
+                "dealer": 26203,
+                "total": 229277,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 51,
+                "marginSell": 66,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 5418,
+                "marginBalance": 5403,
+                "shortBuy": 1,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 29,
+                "shortBalance": 29,
+                "offsetting": 2,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3706",
+              "name": "神達",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.44,
+              "shares": 43939640,
+              "open": 68.7,
+              "high": 72.4,
+              "low": 67.8,
+              "close": 72.3,
+              "prevClose": 69.7,
+              "change": 2.6,
+              "changePct": 3.73,
+              "amplitude": 6.6,
+              "volume": 25885026.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -8466467,
+                "trust": 14869000,
+                "dealer": 132055,
+                "total": 6534588,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 443,
+                "marginSell": 682,
+                "marginCashRedemption": 8,
+                "marginPrevBalance": 18824,
+                "marginBalance": 18577,
+                "shortBuy": 703,
+                "shortSell": 720,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 946,
+                "shortBalance": 963,
+                "offsetting": 3,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "9904",
+              "name": "寶成",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.39,
+              "shares": 116742625,
+              "open": 24.15,
+              "high": 24.55,
+              "low": 24.05,
+              "close": 24.2,
+              "prevClose": 24.15,
+              "change": 0.05,
+              "changePct": 0.21,
+              "amplitude": 2.07,
+              "volume": 8622831.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 2334620,
+                "trust": -856652,
+                "dealer": 231715,
+                "total": 1709683,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 75,
+                "marginSell": 212,
+                "marginCashRedemption": 8,
+                "marginPrevBalance": 17744,
+                "marginBalance": 17599,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 4,
+                "shortBalance": 4,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "5269",
+              "name": "祥碩",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.38,
+              "shares": 2000768,
+              "open": 1275.0,
+              "high": 1400.0,
+              "low": 1255.0,
+              "close": 1375.0,
+              "prevClose": 1290.0,
+              "change": 85.0,
+              "changePct": 6.59,
+              "amplitude": 11.24,
+              "volume": 1888147.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -431084,
+                "trust": 788000,
+                "dealer": -58800,
+                "total": 298116,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 13,
+                "marginSell": 102,
+                "marginCashRedemption": 2,
+                "marginPrevBalance": 1369,
+                "marginBalance": 1278,
+                "shortBuy": 19,
+                "shortSell": 27,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 85,
+                "shortBalance": 93,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2645",
+              "name": "長榮航太",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.35,
+              "shares": 14190961,
+              "open": 173.5,
+              "high": 181.0,
+              "low": 173.0,
+              "close": 177.5,
+              "prevClose": 173.5,
+              "change": 4.0,
+              "changePct": 2.31,
+              "amplitude": 4.61,
+              "volume": 4881795.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 742234,
+                "trust": 398000,
+                "dealer": 212891,
+                "total": 1353125,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 612,
+                "marginSell": 178,
+                "marginCashRedemption": 2,
+                "marginPrevBalance": 3092,
+                "marginBalance": 3524,
+                "shortBuy": 0,
+                "shortSell": 12,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 8,
+                "shortBalance": 20,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2105",
+              "name": "正新",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.25,
+              "shares": 65184097,
+              "open": 28.1,
+              "high": 28.25,
+              "low": 27.8,
+              "close": 27.9,
+              "prevClose": 28.1,
+              "change": -0.2,
+              "changePct": -0.71,
+              "amplitude": 1.6,
+              "volume": 38311787.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 20493036,
+                "trust": -23296401,
+                "dealer": -124685,
+                "total": -2928050,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 504,
+                "marginSell": 47,
+                "marginCashRedemption": 2,
+                "marginPrevBalance": 5144,
+                "marginBalance": 5599,
+                "shortBuy": 1,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 17,
+                "shortBalance": 17,
+                "offsetting": 0,
                 "date": "2026-12-21"
               }
             }
@@ -1485840,7 +1488083,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:06+08:00",
+        "fetchedAt": "2026-12-22T18:34:30+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -1598598,7 +1600841,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-21",
-          "fetched_at": "2026-12-22T07:20:44+08:00",
+          "fetched_at": "2026-12-22T18:31:06+08:00",
           "count": 31,
           "self": {
             "open": 27.93,
@@ -1601066,7 +1603309,7 @@ window.DATA = {
           "公司治理及ESG"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:07+08:00",
+        "fetchedAt": "2026-12-22T18:34:31+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -1601221,6 +1603464,11 @@ window.DATA = {
           {
             "date": "2026-12-21",
             "nav": 28.18,
+            "premiumPct": 0.32
+          },
+          {
+            "date": "2026-12-22",
+            "nav": 27.88,
             "premiumPct": 0.32
           }
         ]
@@ -1714630,7 +1716878,13 @@ window.DATA = {
             "volume": 12360298.0,
             "quoteDate": "2026-12-21"
           },
-          "selfInstitutional": null,
+          "selfInstitutional": {
+            "foreign": 2988020,
+            "trust": 0,
+            "dealer": -985257,
+            "total": 2002763,
+            "date": "2026-12-21"
+          },
           "selfMargin": {
             "marginBuy": 37,
             "marginSell": 323,
@@ -1714664,11 +1716918,11 @@ window.DATA = {
               "volume": 28841692.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 6480117,
-                "trust": -2788631,
-                "dealer": 881056,
-                "total": 4572542,
-                "date": "2026-12-18"
+                "foreign": 6388746,
+                "trust": 583365,
+                "dealer": 1972371,
+                "total": 8944482,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 659,
@@ -1714703,11 +1716957,11 @@ window.DATA = {
               "volume": 9601713.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1882992,
-                "trust": -742335,
-                "dealer": 32103,
-                "total": 1172760,
-                "date": "2026-12-18"
+                "foreign": 2062942,
+                "trust": -90426,
+                "dealer": 333495,
+                "total": 2306011,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 336,
@@ -1714742,11 +1716996,11 @@ window.DATA = {
               "volume": 33359668.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2891897,
-                "trust": 13271665,
-                "dealer": 358469,
-                "total": 16522031,
-                "date": "2026-12-18"
+                "foreign": -3282728,
+                "trust": 10792803,
+                "dealer": 913665,
+                "total": 8423740,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 168,
@@ -1714781,11 +1717035,11 @@ window.DATA = {
               "volume": 13249157.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1633010,
-                "trust": 170608,
-                "dealer": -11221,
-                "total": 1792397,
-                "date": "2026-12-18"
+                "foreign": 192883,
+                "trust": 1300071,
+                "dealer": 36647,
+                "total": 1529601,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 405,
@@ -1714820,11 +1717074,11 @@ window.DATA = {
               "volume": 5991948.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 914072,
-                "trust": 136354,
-                "dealer": -102008,
-                "total": 948418,
-                "date": "2026-12-18"
+                "foreign": 258509,
+                "trust": -314347,
+                "dealer": 43296,
+                "total": -12542,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 376,
@@ -1714859,11 +1717113,11 @@ window.DATA = {
               "volume": 22870317.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -19456023,
-                "trust": 23235687,
-                "dealer": -85801,
-                "total": 3693863,
-                "date": "2026-12-18"
+                "foreign": -13308585,
+                "trust": 15910322,
+                "dealer": -335926,
+                "total": 2265811,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 209,
@@ -1714898,11 +1717152,11 @@ window.DATA = {
               "volume": 2737645.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -90244,
-                "trust": 114862,
-                "dealer": -105754,
-                "total": -81136,
-                "date": "2026-12-18"
+                "foreign": -54116,
+                "trust": -79200,
+                "dealer": 3799,
+                "total": -129517,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 112,
@@ -1714937,11 +1717191,11 @@ window.DATA = {
               "volume": 2366738.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -115684,
-                "trust": 363773,
-                "dealer": -79958,
-                "total": 168131,
-                "date": "2026-12-18"
+                "foreign": 133651,
+                "trust": -95137,
+                "dealer": 59267,
+                "total": 97781,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 98,
@@ -1714976,11 +1717230,11 @@ window.DATA = {
               "volume": 86133557.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -32040581,
-                "trust": 28887927,
-                "dealer": -150083,
-                "total": -3302737,
-                "date": "2026-12-18"
+                "foreign": -15728680,
+                "trust": 27728678,
+                "dealer": 1597237,
+                "total": 13597235,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 2596,
@@ -1715015,11 +1717269,11 @@ window.DATA = {
               "volume": 28343649.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -6601007,
-                "trust": 4553166,
-                "dealer": -387805,
-                "total": -2435646,
-                "date": "2026-12-18"
+                "foreign": 420337,
+                "trust": 87791,
+                "dealer": 187399,
+                "total": 695527,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1275,
@@ -1715064,11 +1717318,11 @@ window.DATA = {
               "volume": 23832116.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2019061,
-                "trust": 8808420,
-                "dealer": 123998,
-                "total": 10951479,
-                "date": "2026-12-18"
+                "foreign": -2804061,
+                "trust": 2839370,
+                "dealer": 262121,
+                "total": 297430,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 710,
@@ -1715103,11 +1717357,11 @@ window.DATA = {
               "volume": 546506.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -144307,
-                "trust": 114490,
-                "dealer": -11200,
-                "total": -41017,
-                "date": "2026-12-18"
+                "foreign": 137011,
+                "trust": 35024,
+                "dealer": 16580,
+                "total": 188615,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 11,
@@ -1715142,11 +1717396,11 @@ window.DATA = {
               "volume": 9336606.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4002908,
-                "trust": -3455050,
-                "dealer": 223366,
-                "total": 771224,
-                "date": "2026-12-18"
+                "foreign": 1490287,
+                "trust": -2620000,
+                "dealer": 160160,
+                "total": -969553,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 614,
@@ -1715181,11 +1717435,11 @@ window.DATA = {
               "volume": 2990194.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 698975,
-                "trust": -187271,
-                "dealer": 41320,
-                "total": 553024,
-                "date": "2026-12-18"
+                "foreign": 243491,
+                "trust": 127417,
+                "dealer": -13394,
+                "total": 357514,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 32,
@@ -1715220,11 +1717474,11 @@ window.DATA = {
               "volume": 1079366.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -325941,
-                "trust": -21202,
-                "dealer": -25056,
-                "total": -372199,
-                "date": "2026-12-18"
+                "foreign": 304319,
+                "trust": 27123,
+                "dealer": 8991,
+                "total": 340433,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 43,
@@ -1715259,11 +1717513,11 @@ window.DATA = {
               "volume": 12036597.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 10299589,
-                "trust": -4087146,
-                "dealer": 467043,
-                "total": 6679486,
-                "date": "2026-12-18"
+                "foreign": 8143656,
+                "trust": -3258175,
+                "dealer": 245389,
+                "total": 5130870,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 15,
@@ -1715330,11 +1717584,11 @@ window.DATA = {
               "volume": 2683758.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 225330,
-                "trust": 143165,
-                "dealer": 196,
-                "total": 368691,
-                "date": "2026-12-18"
+                "foreign": 35738,
+                "trust": -202000,
+                "dealer": 45177,
+                "total": -121085,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 207,
@@ -1715369,11 +1717623,11 @@ window.DATA = {
               "volume": 2365485.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 547682,
-                "trust": -369661,
-                "dealer": 42212,
-                "total": 220233,
-                "date": "2026-12-18"
+                "foreign": 453440,
+                "trust": -130581,
+                "dealer": 165935,
+                "total": 488794,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 55,
@@ -1715408,11 +1717662,11 @@ window.DATA = {
               "volume": 6637920.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 3172189,
-                "trust": -3309928,
-                "dealer": 285719,
-                "total": 147980,
-                "date": "2026-12-18"
+                "foreign": 2477211,
+                "trust": -3010369,
+                "dealer": 78282,
+                "total": -454876,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1,
@@ -1715447,11 +1717701,11 @@ window.DATA = {
               "volume": 2541847.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 219980,
-                "trust": -28996,
-                "dealer": -6680,
-                "total": 184304,
-                "date": "2026-12-18"
+                "foreign": 724492,
+                "trust": -665523,
+                "dealer": 32285,
+                "total": 91254,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 112,
@@ -1715486,11 +1717740,11 @@ window.DATA = {
               "volume": 20396470.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -101714,
-                "trust": -3537473,
-                "dealer": 40497,
-                "total": -3598690,
-                "date": "2026-12-18"
+                "foreign": 4792278,
+                "trust": -3257784,
+                "dealer": 487427,
+                "total": 2021921,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 696,
@@ -1715525,11 +1717779,11 @@ window.DATA = {
               "volume": 13816923.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 259828,
-                "trust": -451522,
-                "dealer": -88585,
-                "total": -280279,
-                "date": "2026-12-18"
+                "foreign": 2106566,
+                "trust": -1276978,
+                "dealer": 131057,
+                "total": 960645,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 488,
@@ -1715564,11 +1717818,11 @@ window.DATA = {
               "volume": 17643060.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 32876529,
-                "trust": -31789819,
-                "dealer": -372259,
-                "total": 714451,
-                "date": "2026-12-18"
+                "foreign": -5255688,
+                "trust": 5439426,
+                "dealer": 365763,
+                "total": 549501,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 661,
@@ -1715603,11 +1717857,11 @@ window.DATA = {
               "volume": 51169225.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -2387670,
-                "trust": 1669156,
-                "dealer": 4890,
-                "total": -713624,
-                "date": "2026-12-18"
+                "foreign": -8122131,
+                "trust": -3467179,
+                "dealer": -2100590,
+                "total": -13689900,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 3134,
@@ -1715642,11 +1717896,11 @@ window.DATA = {
               "volume": 46153920.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -811142,
-                "trust": -345,
-                "dealer": -1674013,
-                "total": -2485500,
-                "date": "2026-12-18"
+                "foreign": 12344610,
+                "trust": 45895,
+                "dealer": 2322081,
+                "total": 14712586,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 2778,
@@ -1715745,11 +1717999,11 @@ window.DATA = {
               "volume": 21853786.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 5170437,
-                "trust": -5537027,
-                "dealer": -45573,
-                "total": -412163,
-                "date": "2026-12-18"
+                "foreign": 1580620,
+                "trust": -520000,
+                "dealer": -101478,
+                "total": 959142,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 548,
@@ -1715784,11 +1718038,1197 @@ window.DATA = {
               "volume": 3457509.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -136176,
-                "trust": -124734,
-                "dealer": 75696,
-                "total": -185214,
-                "date": "2026-12-18"
+                "foreign": 541306,
+                "trust": -761346,
+                "dealer": 118589,
+                "total": -101451,
+                "date": "2026-12-21"
+              },
+              "margin": {
+                "marginBuy": 335,
+                "marginSell": 281,
+                "marginCashRedemption": 4,
+                "marginPrevBalance": 6674,
+                "marginBalance": 6724,
+                "shortBuy": 5,
+                "shortSell": 5,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 351,
+                "shortBalance": 351,
+                "offsetting": 208,
+                "date": "2026-12-21"
+              }
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "fetched_at": "2026-12-22T18:31:06+08:00",
+          "count": 31,
+          "self": {
+            "open": 38.79,
+            "high": 39.25,
+            "low": 37.89,
+            "close": 37.95,
+            "prevClose": 39.29,
+            "change": -1.34,
+            "changePct": -3.41,
+            "amplitude": 3.46,
+            "volume": 11459839.0,
+            "quoteDate": "2026-12-22"
+          },
+          "selfInstitutional": {
+            "foreign": -836498,
+            "trust": 0,
+            "dealer": -1082155,
+            "total": -1918653,
+            "date": "2026-12-22"
+          },
+          "selfMargin": null,
+          "holdings": [
+            {
+              "code": "2330",
+              "name": "台積電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 46.22,
+              "shares": 25642000,
+              "open": 2165.0,
+              "high": 2180.0,
+              "low": 2135.0,
+              "close": 2145.0,
+              "prevClose": 2195.0,
+              "change": -50.0,
+              "changePct": -2.28,
+              "amplitude": 2.05,
+              "volume": 23705444.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -6569925,
+                "trust": 353452,
+                "dealer": 744831,
+                "total": -5471642,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 659,
+                "marginSell": 1202,
+                "marginCashRedemption": 8,
+                "marginPrevBalance": 27964,
+                "marginBalance": 27413,
+                "shortBuy": 4,
+                "shortSell": 12,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 18,
+                "shortBalance": 26,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2454",
+              "name": "聯發科",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 10.71,
+              "shares": 3418000,
+              "open": 3830.0,
+              "high": 3900.0,
+              "low": 3720.0,
+              "close": 3730.0,
+              "prevClose": 3830.0,
+              "change": -100.0,
+              "changePct": -2.61,
+              "amplitude": 4.7,
+              "volume": 8101730.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 558034,
+                "trust": -358700,
+                "dealer": -11827,
+                "total": 187507,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 336,
+                "marginSell": 511,
+                "marginCashRedemption": 10,
+                "marginPrevBalance": 10874,
+                "marginBalance": 10689,
+                "shortBuy": 5,
+                "shortSell": 13,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 27,
+                "shortBalance": 35,
+                "offsetting": 2,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2317",
+              "name": "鴻海",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 5.25,
+              "shares": 27713000,
+              "open": 227.0,
+              "high": 228.0,
+              "low": 223.0,
+              "close": 225.5,
+              "prevClose": 228.0,
+              "change": -2.5,
+              "changePct": -1.1,
+              "amplitude": 2.19,
+              "volume": 28733769.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -8239321,
+                "trust": 10347519,
+                "dealer": 151313,
+                "total": 2259511,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 168,
+                "marginSell": 558,
+                "marginCashRedemption": 17,
+                "marginPrevBalance": 42876,
+                "marginBalance": 42469,
+                "shortBuy": 38,
+                "shortSell": 30,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 628,
+                "shortBalance": 620,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2308",
+              "name": "台達電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 4.19,
+              "shares": 4707000,
+              "open": 1100.0,
+              "high": 1115.0,
+              "low": 1045.0,
+              "close": 1060.0,
+              "prevClose": 1110.0,
+              "change": -50.0,
+              "changePct": -4.5,
+              "amplitude": 6.31,
+              "volume": 9402574.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -867043,
+                "trust": 59759,
+                "dealer": -20233,
+                "total": -827517,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 405,
+                "marginSell": 385,
+                "marginCashRedemption": 10,
+                "marginPrevBalance": 9009,
+                "marginBalance": 9019,
+                "shortBuy": 28,
+                "shortSell": 80,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 127,
+                "shortBalance": 179,
+                "offsetting": 4,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2382",
+              "name": "廣達",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.74,
+              "shares": 11392000,
+              "open": 285.5,
+              "high": 289.5,
+              "low": 283.5,
+              "close": 286.5,
+              "prevClose": 285.5,
+              "change": 1.0,
+              "changePct": 0.35,
+              "amplitude": 2.1,
+              "volume": 22962270.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -12523235,
+                "trust": 15484809,
+                "dealer": -963409,
+                "total": 1998165,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 209,
+                "marginSell": 283,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 12082,
+                "marginBalance": 12007,
+                "shortBuy": 8,
+                "shortSell": 37,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 207,
+                "shortBalance": 236,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2345",
+              "name": "智邦",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.73,
+              "shares": 1960000,
+              "open": 1820.0,
+              "high": 1840.0,
+              "low": 1660.0,
+              "close": 1660.0,
+              "prevClose": 1840.0,
+              "change": -180.0,
+              "changePct": -9.78,
+              "amplitude": 9.78,
+              "volume": 6296697.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 557448,
+                "trust": -949492,
+                "dealer": -35039,
+                "total": -427083,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 376,
+                "marginSell": 115,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 1964,
+                "marginBalance": 2224,
+                "shortBuy": 2,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 74,
+                "shortBalance": 73,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2383",
+              "name": "台光電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.33,
+              "shares": 819000,
+              "open": 3710.0,
+              "high": 3775.0,
+              "low": 3355.0,
+              "close": 3390.0,
+              "prevClose": 3725.0,
+              "change": -335.0,
+              "changePct": -8.99,
+              "amplitude": 11.28,
+              "volume": 4628659.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 474983,
+                "trust": -749133,
+                "dealer": 29167,
+                "total": -244983,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 112,
+                "marginSell": 185,
+                "marginCashRedemption": 4,
+                "marginPrevBalance": 2702,
+                "marginBalance": 2625,
+                "shortBuy": 0,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 8,
+                "shortBalance": 9,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3017",
+              "name": "奇鋐",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.32,
+              "shares": 1177000,
+              "open": 2450.0,
+              "high": 2465.0,
+              "low": 2295.0,
+              "close": 2345.0,
+              "prevClose": 2485.0,
+              "change": -140.0,
+              "changePct": -5.63,
+              "amplitude": 6.84,
+              "volume": 2762014.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 337216,
+                "trust": -307664,
+                "dealer": -56139,
+                "total": -26587,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 98,
+                "marginSell": 88,
+                "marginCashRedemption": 6,
+                "marginPrevBalance": 3038,
+                "marginBalance": 3042,
+                "shortBuy": 10,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 27,
+                "shortBalance": 17,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2303",
+              "name": "聯電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.89,
+              "shares": 26155000,
+              "open": 87.0,
+              "high": 88.5,
+              "low": 84.5,
+              "close": 85.9,
+              "prevClose": 88.6,
+              "change": -2.7,
+              "changePct": -3.05,
+              "amplitude": 4.51,
+              "volume": 96205148.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -25165874,
+                "trust": 11046790,
+                "dealer": -4237,
+                "total": -14123321,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 2596,
+                "marginSell": 2069,
+                "marginCashRedemption": 75,
+                "marginPrevBalance": 105404,
+                "marginBalance": 105856,
+                "shortBuy": 40,
+                "shortSell": 246,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 664,
+                "shortBalance": 870,
+                "offsetting": 87,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3037",
+              "name": "欣興",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.7,
+              "shares": 3443871,
+              "open": 644.0,
+              "high": 647.0,
+              "low": 586.0,
+              "close": 586.0,
+              "prevClose": 651.0,
+              "change": -65.0,
+              "changePct": -9.98,
+              "amplitude": 9.37,
+              "volume": 35725523.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -5726138,
+                "trust": -2730000,
+                "dealer": -168170,
+                "total": -8624308,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 1275,
+                "marginSell": 1353,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 29390,
+                "marginBalance": 29311,
+                "shortBuy": 60,
+                "shortSell": 80,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 378,
+                "shortBalance": 398,
+                "offsetting": 22,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "FITXN01",
+              "name": "台股期貨 2027/01",
+              "market": "TF",
+              "assetType": "future",
+              "weight": 1.68,
+              "quantity": 257.0,
+              "unit": "口",
+              "amount": null
+            },
+            {
+              "code": "3231",
+              "name": "緯創",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.66,
+              "shares": 13330000,
+              "open": 150.5,
+              "high": 153.5,
+              "low": 147.5,
+              "close": 148.0,
+              "prevClose": 152.5,
+              "change": -4.5,
+              "changePct": -2.95,
+              "amplitude": 3.93,
+              "volume": 20676564.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -1788341,
+                "trust": 1653713,
+                "dealer": -1691721,
+                "total": -1826349,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 710,
+                "marginSell": 646,
+                "marginCashRedemption": 4,
+                "marginPrevBalance": 40524,
+                "marginBalance": 40584,
+                "shortBuy": 22,
+                "shortSell": 53,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 512,
+                "shortBalance": 543,
+                "offsetting": 6,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2379",
+              "name": "瑞昱",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.48,
+              "shares": 2067000,
+              "open": 792.0,
+              "high": 850.0,
+              "low": 791.0,
+              "close": 850.0,
+              "prevClose": 773.0,
+              "change": 77.0,
+              "changePct": 9.96,
+              "amplitude": 7.63,
+              "volume": 20848042.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 4209760,
+                "trust": -2204000,
+                "dealer": -82912,
+                "total": 1922848,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 614,
+                "marginSell": 192,
+                "marginCashRedemption": 2,
+                "marginPrevBalance": 2276,
+                "marginBalance": 2696,
+                "shortBuy": 0,
+                "shortSell": 55,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 130,
+                "shortBalance": 185,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3008",
+              "name": "大立光",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.28,
+              "shares": 367000,
+              "open": 4165.0,
+              "high": 4280.0,
+              "low": 4100.0,
+              "close": 4155.0,
+              "prevClose": 4225.0,
+              "change": -70.0,
+              "changePct": -1.66,
+              "amplitude": 4.26,
+              "volume": 854112.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -22500,
+                "trust": -40720,
+                "dealer": -18596,
+                "total": -81816,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 43,
+                "marginSell": 100,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 1925,
+                "marginBalance": 1867,
+                "shortBuy": 0,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 35,
+                "shortBalance": 36,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2059",
+              "name": "川湖",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.26,
+              "shares": 274000,
+              "open": 5860.0,
+              "high": 5860.0,
+              "low": 5425.0,
+              "close": 5470.0,
+              "prevClose": 5850.0,
+              "change": -380.0,
+              "changePct": -6.5,
+              "amplitude": 7.44,
+              "volume": 571277.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 14229,
+                "trust": -25635,
+                "dealer": -8061,
+                "total": -19467,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 11,
+                "marginSell": 14,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 356,
+                "marginBalance": 353,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 1,
+                "shortBalance": 1,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2360",
+              "name": "致茂",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.22,
+              "shares": 1525000,
+              "open": 1015.0,
+              "high": 1020.0,
+              "low": 938.0,
+              "close": 952.0,
+              "prevClose": 1040.0,
+              "change": -88.0,
+              "changePct": -8.46,
+              "amplitude": 7.88,
+              "volume": 2749767.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -233183,
+                "trust": -34901,
+                "dealer": 18055,
+                "total": -250029,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 32,
+                "marginSell": 65,
+                "marginCashRedemption": 14,
+                "marginPrevBalance": 952,
+                "marginBalance": 905,
+                "shortBuy": 0,
+                "shortSell": 11,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 21,
+                "shortBalance": 32,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3045",
+              "name": "台灣大",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.08,
+              "shares": 10156000,
+              "open": 128.5,
+              "high": 129.0,
+              "low": 126.0,
+              "close": 126.5,
+              "prevClose": 127.5,
+              "change": -1.0,
+              "changePct": -0.78,
+              "amplitude": 2.35,
+              "volume": 11018221.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 6347426,
+                "trust": -2922736,
+                "dealer": 398467,
+                "total": 3823157,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 15,
+                "marginSell": 25,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 256,
+                "marginBalance": 246,
+                "shortBuy": 1,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 58,
+                "shortBalance": 57,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "6223",
+              "name": "旺矽",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.99,
+              "shares": 357000,
+              "open": 3535.0,
+              "high": 3545.0,
+              "low": 3240.0,
+              "close": 3295.0,
+              "prevClose": 3465.0,
+              "change": -170.0,
+              "changePct": -4.91,
+              "amplitude": 8.8,
+              "volume": 1396000.0,
+              "quoteDate": "2026-12-22",
+              "margin": {
+                "marginBuy": 106,
+                "marginSell": 42,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 761,
+                "marginBalance": 825,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 4,
+                "shortBalance": 4,
+                "offsetting": 0,
+                "date": "2026-12-22"
+              }
+            },
+            {
+              "code": "3034",
+              "name": "聯詠",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.95,
+              "shares": 2538000,
+              "open": 449.5,
+              "high": 462.0,
+              "low": 445.0,
+              "close": 445.0,
+              "prevClose": 448.0,
+              "change": -3.0,
+              "changePct": -0.67,
+              "amplitude": 3.79,
+              "volume": 2187706.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 96995,
+                "trust": -244300,
+                "dealer": 9882,
+                "total": -137423,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 55,
+                "marginSell": 24,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 2023,
+                "marginBalance": 2054,
+                "shortBuy": 9,
+                "shortSell": 7,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 41,
+                "shortBalance": 39,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "4904",
+              "name": "遠傳",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.94,
+              "shares": 10939000,
+              "open": 104.5,
+              "high": 104.5,
+              "low": 102.5,
+              "close": 102.5,
+              "prevClose": 103.5,
+              "change": -1.0,
+              "changePct": -0.97,
+              "amplitude": 1.93,
+              "volume": 7069776.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 1664512,
+                "trust": -2507709,
+                "dealer": 221039,
+                "total": -622158,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 1,
+                "marginSell": 1,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1584,
+                "marginBalance": 1584,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 47,
+                "shortBalance": 47,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3044",
+              "name": "健鼎",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.93,
+              "shares": 2195000,
+              "open": 518.0,
+              "high": 536.0,
+              "low": 500.0,
+              "close": 502.0,
+              "prevClose": 524.0,
+              "change": -22.0,
+              "changePct": -4.2,
+              "amplitude": 6.87,
+              "volume": 2154545.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 166803,
+                "trust": -245000,
+                "dealer": -8541,
+                "total": -86738,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 207,
+                "marginSell": 82,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 5222,
+                "marginBalance": 5347,
+                "shortBuy": 0,
+                "shortSell": 4,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 29,
+                "shortBalance": 33,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3665",
+              "name": "貿聯-KY",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.84,
+              "shares": 791541,
+              "open": 1315.0,
+              "high": 1330.0,
+              "low": 1235.0,
+              "close": 1265.0,
+              "prevClose": 1310.0,
+              "change": -45.0,
+              "changePct": -3.44,
+              "amplitude": 7.25,
+              "volume": 2894132.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 590511,
+                "trust": -436454,
+                "dealer": -22670,
+                "total": 131387,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 112,
+                "marginSell": 40,
+                "marginCashRedemption": 3,
+                "marginPrevBalance": 2743,
+                "marginBalance": 2812,
+                "shortBuy": 1,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 8,
+                "shortBalance": 7,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2368",
+              "name": "金像電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.79,
+              "shares": 1450000,
+              "open": 668.0,
+              "high": 697.0,
+              "low": 635.0,
+              "close": 646.0,
+              "prevClose": 664.0,
+              "change": -18.0,
+              "changePct": -2.71,
+              "amplitude": 9.34,
+              "volume": 13590046.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 661045,
+                "trust": -29934,
+                "dealer": -234897,
+                "total": 396214,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 488,
+                "marginSell": 458,
+                "marginCashRedemption": 8,
+                "marginPrevBalance": 7705,
+                "marginBalance": 7727,
+                "shortBuy": 8,
+                "shortSell": 13,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 96,
+                "shortBalance": 101,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "4958",
+              "name": "臻鼎-KY",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.77,
+              "shares": 3296000,
+              "open": 294.0,
+              "high": 301.0,
+              "low": 272.5,
+              "close": 278.5,
+              "prevClose": 295.0,
+              "change": -16.5,
+              "changePct": -5.59,
+              "amplitude": 9.66,
+              "volume": 19830792.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 2501022,
+                "trust": -2251592,
+                "dealer": 109916,
+                "total": 359346,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 696,
+                "marginSell": 383,
+                "marginCashRedemption": 10,
+                "marginPrevBalance": 23014,
+                "marginBalance": 23317,
+                "shortBuy": 0,
+                "shortSell": 39,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 122,
+                "shortBalance": 161,
+                "offsetting": 11,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2313",
+              "name": "華通",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.73,
+              "shares": 4822281,
+              "open": 178.0,
+              "high": 190.0,
+              "low": 175.0,
+              "close": 181.0,
+              "prevClose": 180.0,
+              "change": 1.0,
+              "changePct": 0.56,
+              "amplitude": 8.33,
+              "volume": 57874471.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -630622,
+                "trust": 1397000,
+                "dealer": 21244,
+                "total": 787622,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 3134,
+                "marginSell": 1346,
+                "marginCashRedemption": 13,
+                "marginPrevBalance": 27376,
+                "marginBalance": 29151,
+                "shortBuy": 65,
+                "shortSell": 373,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 767,
+                "shortBalance": 1075,
+                "offsetting": 3,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2449",
+              "name": "京元電子",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.71,
+              "shares": 4980950,
+              "open": 172.5,
+              "high": 179.5,
+              "low": 170.0,
+              "close": 170.0,
+              "prevClose": 176.0,
+              "change": -6.0,
+              "changePct": -3.41,
+              "amplitude": 5.4,
+              "volume": 14914899.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -5857360,
+                "trust": 5268250,
+                "dealer": -33878,
+                "total": -622988,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 661,
+                "marginSell": 386,
+                "marginCashRedemption": 13,
+                "marginPrevBalance": 19181,
+                "marginBalance": 19443,
+                "shortBuy": 177,
+                "shortSell": 84,
+                "shortStockRedemption": 1,
+                "shortPrevBalance": 602,
+                "shortBalance": 508,
+                "offsetting": 14,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "6770",
+              "name": "力積電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.64,
+              "shares": 15986000,
+              "open": 48.8,
+              "high": 49.9,
+              "low": 47.5,
+              "close": 47.8,
+              "prevClose": 49.15,
+              "change": -1.35,
+              "changePct": -2.75,
+              "amplitude": 4.88,
+              "volume": 49519860.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -4382797,
+                "trust": 5000,
+                "dealer": -219914,
+                "total": -4597711,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 2778,
+                "marginSell": 1739,
+                "marginCashRedemption": 73,
+                "marginPrevBalance": 101530,
+                "marginBalance": 102496,
+                "shortBuy": 192,
+                "shortSell": 933,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 985,
+                "shortBalance": 1726,
+                "offsetting": 15,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "6274",
+              "name": "台燿",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.56,
+              "shares": 1170000,
+              "open": 585.0,
+              "high": 604.0,
+              "low": 556.0,
+              "close": 565.0,
+              "prevClose": 589.0,
+              "change": -24.0,
+              "changePct": -4.07,
+              "amplitude": 8.15,
+              "volume": 2221000.0,
+              "quoteDate": "2026-12-22",
+              "margin": {
+                "marginBuy": 273,
+                "marginSell": 169,
+                "marginCashRedemption": 2,
+                "marginPrevBalance": 11267,
+                "marginBalance": 11369,
+                "shortBuy": 20,
+                "shortSell": 104,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 335,
+                "shortBalance": 251,
+                "offsetting": 285,
+                "date": "2026-12-22"
+              }
+            },
+            {
+              "code": "3081",
+              "name": "聯亞",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.52,
+              "shares": 414000,
+              "open": 1560.0,
+              "high": 1620.0,
+              "low": 1460.0,
+              "close": 1490.0,
+              "prevClose": 1580.0,
+              "change": -90.0,
+              "changePct": -5.7,
+              "amplitude": 10.13,
+              "volume": 4692000.0,
+              "quoteDate": "2026-12-22",
+              "margin": {
+                "marginBuy": 317,
+                "marginSell": 337,
+                "marginCashRedemption": 49,
+                "marginPrevBalance": 4433,
+                "marginBalance": 4364,
+                "shortBuy": 49,
+                "shortSell": 5,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 77,
+                "shortBalance": 121,
+                "offsetting": 0,
+                "date": "2026-12-22"
+              }
+            },
+            {
+              "code": "3189",
+              "name": "景碩",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.47,
+              "shares": 1408000,
+              "open": 421.0,
+              "high": 433.0,
+              "low": 389.5,
+              "close": 393.5,
+              "prevClose": 431.0,
+              "change": -37.5,
+              "changePct": -8.7,
+              "amplitude": 10.09,
+              "volume": 19888751.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -1258733,
+                "trust": -884000,
+                "dealer": -132778,
+                "total": -2275511,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 548,
+                "marginSell": 1218,
+                "marginCashRedemption": 8,
+                "marginPrevBalance": 14308,
+                "marginBalance": 13630,
+                "shortBuy": 3,
+                "shortSell": 193,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 90,
+                "shortBalance": 280,
+                "offsetting": 26,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "8046",
+              "name": "南電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.43,
+              "shares": 1029000,
+              "open": 515.0,
+              "high": 534.0,
+              "low": 486.0,
+              "close": 494.0,
+              "prevClose": 519.0,
+              "change": -25.0,
+              "changePct": -4.82,
+              "amplitude": 9.25,
+              "volume": 3656780.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -145239,
+                "trust": -189253,
+                "dealer": 131813,
+                "total": -202679,
+                "date": "2026-12-22"
               },
               "margin": {
                 "marginBuy": 335,
@@ -1715856,7 +1719296,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:07+08:00",
+        "fetchedAt": "2026-12-22T18:34:31+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -1716012,6 +1719452,11 @@ window.DATA = {
             "date": "2026-12-21",
             "nav": 39.16,
             "premiumPct": 0.33
+          },
+          {
+            "date": "2026-12-22",
+            "nav": 37.99,
+            "premiumPct": -0.11
           }
         ]
       },
@@ -1869111,7 +1872556,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-22",
-          "fetched_at": "2026-12-22T17:32:58+08:00",
+          "fetched_at": "2026-12-22T18:31:07+08:00",
           "count": 49,
           "self": {
             "open": 26.21,
@@ -1871065,7 +1874510,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:08+08:00",
+        "fetchedAt": "2026-12-22T18:34:32+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -1871221,6 +1874666,11 @@ window.DATA = {
             "date": "2026-12-21",
             "nav": 26.21,
             "premiumPct": 0.31
+          },
+          {
+            "date": "2026-12-22",
+            "nav": 26.12,
+            "premiumPct": 0.11
           }
         ]
       },
@@ -2056281,7 +2059731,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-21",
-          "fetched_at": "2026-12-22T17:32:58+08:00",
+          "fetched_at": "2026-12-22T18:31:07+08:00",
           "count": 51,
           "self": {
             "open": 33.22,
@@ -2056295,7 +2059745,13 @@ window.DATA = {
             "volume": 11129252.0,
             "quoteDate": "2026-12-21"
           },
-          "selfInstitutional": null,
+          "selfInstitutional": {
+            "foreign": -289000,
+            "trust": 0,
+            "dealer": 1481305,
+            "total": 1192305,
+            "date": "2026-12-21"
+          },
           "selfMargin": {
             "marginBuy": 30,
             "marginSell": 21,
@@ -2056329,11 +2059785,11 @@ window.DATA = {
               "volume": 28841692.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 6480117,
-                "trust": -2788631,
-                "dealer": 881056,
-                "total": 4572542,
-                "date": "2026-12-18"
+                "foreign": 6388746,
+                "trust": 583365,
+                "dealer": 1972371,
+                "total": 8944482,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 659,
@@ -2056368,11 +2059824,11 @@ window.DATA = {
               "volume": 9601713.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1882992,
-                "trust": -742335,
-                "dealer": 32103,
-                "total": 1172760,
-                "date": "2026-12-18"
+                "foreign": 2062942,
+                "trust": -90426,
+                "dealer": 333495,
+                "total": 2306011,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 336,
@@ -2056407,11 +2059863,11 @@ window.DATA = {
               "volume": 33359668.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2891897,
-                "trust": 13271665,
-                "dealer": 358469,
-                "total": 16522031,
-                "date": "2026-12-18"
+                "foreign": -3282728,
+                "trust": 10792803,
+                "dealer": 913665,
+                "total": 8423740,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 168,
@@ -2056446,11 +2059902,11 @@ window.DATA = {
               "volume": 13249157.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1633010,
-                "trust": 170608,
-                "dealer": -11221,
-                "total": 1792397,
-                "date": "2026-12-18"
+                "foreign": 192883,
+                "trust": 1300071,
+                "dealer": 36647,
+                "total": 1529601,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 405,
@@ -2056485,11 +2059941,11 @@ window.DATA = {
               "volume": 17664098.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2317035,
-                "trust": -2747905,
-                "dealer": 129657,
-                "total": -301213,
-                "date": "2026-12-18"
+                "foreign": 7396804,
+                "trust": -3598331,
+                "dealer": 315887,
+                "total": 4114360,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 358,
@@ -2056524,11 +2059980,11 @@ window.DATA = {
               "volume": 2737645.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -90244,
-                "trust": 114862,
-                "dealer": -105754,
-                "total": -81136,
-                "date": "2026-12-18"
+                "foreign": -54116,
+                "trust": -79200,
+                "dealer": 3799,
+                "total": -129517,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 112,
@@ -2056563,11 +2060019,11 @@ window.DATA = {
               "volume": 29822969.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4412696,
-                "trust": -8761191,
-                "dealer": 363846,
-                "total": -3984649,
-                "date": "2026-12-18"
+                "foreign": 8143566,
+                "trust": -8495036,
+                "dealer": 453624,
+                "total": 102154,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 121,
@@ -2056602,11 +2060058,11 @@ window.DATA = {
               "volume": 86133557.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -32040581,
-                "trust": 28887927,
-                "dealer": -150083,
-                "total": -3302737,
-                "date": "2026-12-18"
+                "foreign": -15728680,
+                "trust": 27728678,
+                "dealer": 1597237,
+                "total": 13597235,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 2596,
@@ -2056641,11 +2060097,11 @@ window.DATA = {
               "volume": 31827673.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -8199573,
-                "trust": 8846029,
-                "dealer": 362881,
-                "total": 1009337,
-                "date": "2026-12-18"
+                "foreign": -1891345,
+                "trust": 9016301,
+                "dealer": 509616,
+                "total": 7634572,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 261,
@@ -2056680,11 +2060136,11 @@ window.DATA = {
               "volume": 5991948.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 914072,
-                "trust": 136354,
-                "dealer": -102008,
-                "total": 948418,
-                "date": "2026-12-18"
+                "foreign": 258509,
+                "trust": -314347,
+                "dealer": 43296,
+                "total": -12542,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 376,
@@ -2056719,11 +2060175,11 @@ window.DATA = {
               "volume": 239249069.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 144917477,
-                "trust": -212745564,
-                "dealer": 3405682,
-                "total": -64422405,
-                "date": "2026-12-18"
+                "foreign": 99625690,
+                "trust": -127973162,
+                "dealer": 1727019,
+                "total": -26620453,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1674,
@@ -2056758,11 +2060214,11 @@ window.DATA = {
               "volume": 2366738.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -115684,
-                "trust": 363773,
-                "dealer": -79958,
-                "total": 168131,
-                "date": "2026-12-18"
+                "foreign": 133651,
+                "trust": -95137,
+                "dealer": 59267,
+                "total": 97781,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 98,
@@ -2056797,11 +2060253,11 @@ window.DATA = {
               "volume": 8217196.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -5076936,
-                "trust": 6011276,
-                "dealer": -49561,
-                "total": 884779,
-                "date": "2026-12-18"
+                "foreign": -4052098,
+                "trust": 4895963,
+                "dealer": 20202,
+                "total": 864067,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 84,
@@ -2056836,11 +2060292,11 @@ window.DATA = {
               "volume": 87047765.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 28853551,
-                "trust": -23392769,
-                "dealer": -1223433,
-                "total": 4237349,
-                "date": "2026-12-18"
+                "foreign": 20612618,
+                "trust": -17409826,
+                "dealer": -429967,
+                "total": 2772825,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 383,
@@ -2056875,11 +2060331,11 @@ window.DATA = {
               "volume": 26551217.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2093651,
-                "trust": -474718,
-                "dealer": 563898,
-                "total": 2182831,
-                "date": "2026-12-18"
+                "foreign": 3807916,
+                "trust": 1640500,
+                "dealer": 585163,
+                "total": 6033579,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 82,
@@ -2056914,11 +2060370,11 @@ window.DATA = {
               "volume": 20637533.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2458200,
-                "trust": -849115,
-                "dealer": -142180,
-                "total": 1466905,
-                "date": "2026-12-18"
+                "foreign": 2946671,
+                "trust": -137599,
+                "dealer": 276323,
+                "total": 3085395,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 602,
@@ -2056953,11 +2060409,11 @@ window.DATA = {
               "volume": 90014871.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 18644993,
-                "trust": -29382536,
-                "dealer": -714551,
-                "total": -11452094,
-                "date": "2026-12-18"
+                "foreign": 33138432,
+                "trust": -28485000,
+                "dealer": 1911612,
+                "total": 6565044,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 2247,
@@ -2056992,11 +2060448,11 @@ window.DATA = {
               "volume": 22870317.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -19456023,
-                "trust": 23235687,
-                "dealer": -85801,
-                "total": 3693863,
-                "date": "2026-12-18"
+                "foreign": -13308585,
+                "trust": 15910322,
+                "dealer": -335926,
+                "total": 2265811,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 209,
@@ -2057031,11 +2060487,11 @@ window.DATA = {
               "volume": 13005357.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2024309,
-                "trust": -319555,
-                "dealer": 390631,
-                "total": 2095385,
-                "date": "2026-12-18"
+                "foreign": 6924402,
+                "trust": 432161,
+                "dealer": 242830,
+                "total": 7599393,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 38,
@@ -2057070,11 +2060526,11 @@ window.DATA = {
               "volume": 49458637.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 22754809,
-                "trust": -14454249,
-                "dealer": 1862382,
-                "total": 10162942,
-                "date": "2026-12-18"
+                "foreign": 6769610,
+                "trust": -7293061,
+                "dealer": 1109775,
+                "total": 586324,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1020,
@@ -2057109,11 +2060565,11 @@ window.DATA = {
               "volume": 28343649.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -6601007,
-                "trust": 4553166,
-                "dealer": -387805,
-                "total": -2435646,
-                "date": "2026-12-18"
+                "foreign": 420337,
+                "trust": 87791,
+                "dealer": 187399,
+                "total": 695527,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1275,
@@ -2057158,11 +2060614,11 @@ window.DATA = {
               "volume": 54723318.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 17350813,
-                "trust": -16688225,
-                "dealer": 1474693,
-                "total": 2137281,
-                "date": "2026-12-18"
+                "foreign": 11018741,
+                "trust": -13796565,
+                "dealer": 974721,
+                "total": -1803103,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 64,
@@ -2057197,11 +2060653,11 @@ window.DATA = {
               "volume": 15130127.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -8030924,
-                "trust": 7786315,
-                "dealer": 41585,
-                "total": -203024,
-                "date": "2026-12-18"
+                "foreign": -6877170,
+                "trust": 7277008,
+                "dealer": 172864,
+                "total": 572702,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 279,
@@ -2057236,11 +2060692,11 @@ window.DATA = {
               "volume": 3482625.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1839687,
-                "trust": -1699320,
-                "dealer": 139999,
-                "total": 280366,
-                "date": "2026-12-18"
+                "foreign": 1390005,
+                "trust": -1077175,
+                "dealer": 87678,
+                "total": 400508,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 47,
@@ -2057275,11 +2060731,11 @@ window.DATA = {
               "volume": 1079366.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -325941,
-                "trust": -21202,
-                "dealer": -25056,
-                "total": -372199,
-                "date": "2026-12-18"
+                "foreign": 304319,
+                "trust": 27123,
+                "dealer": 8991,
+                "total": 340433,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 43,
@@ -2057314,11 +2060770,11 @@ window.DATA = {
               "volume": 2228821.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -39689,
-                "trust": 93890,
-                "dealer": -9950,
-                "total": 44251,
-                "date": "2026-12-18"
+                "foreign": 207261,
+                "trust": -96712,
+                "dealer": 37572,
+                "total": 148121,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 147,
@@ -2057353,11 +2060809,11 @@ window.DATA = {
               "volume": 23832116.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2019061,
-                "trust": 8808420,
-                "dealer": 123998,
-                "total": 10951479,
-                "date": "2026-12-18"
+                "foreign": -2804061,
+                "trust": 2839370,
+                "dealer": 262121,
+                "total": 297430,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 710,
@@ -2057392,11 +2060848,11 @@ window.DATA = {
               "volume": 9336606.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4002908,
-                "trust": -3455050,
-                "dealer": 223366,
-                "total": 771224,
-                "date": "2026-12-18"
+                "foreign": 1490287,
+                "trust": -2620000,
+                "dealer": 160160,
+                "total": -969553,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 614,
@@ -2057431,11 +2060887,11 @@ window.DATA = {
               "volume": 1544988.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 146349,
-                "trust": 164001,
-                "dealer": -26795,
-                "total": 283555,
-                "date": "2026-12-18"
+                "foreign": -64024,
+                "trust": 28042,
+                "dealer": -56216,
+                "total": -92198,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 163,
@@ -2057470,11 +2060926,11 @@ window.DATA = {
               "volume": 11081650.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4633,
-                "trust": 120000,
-                "dealer": 27089,
-                "total": 151722,
-                "date": "2026-12-18"
+                "foreign": -1244528,
+                "trust": 976000,
+                "dealer": 175452,
+                "total": -93076,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 662,
@@ -2057509,11 +2060965,11 @@ window.DATA = {
               "volume": 1801258.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -185177,
-                "trust": 3396,
-                "dealer": 19010,
-                "total": -162771,
-                "date": "2026-12-18"
+                "foreign": 607706,
+                "trust": 88825,
+                "dealer": 9806,
+                "total": 706337,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 136,
@@ -2057548,11 +2061004,11 @@ window.DATA = {
               "volume": 4063169.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 199137,
-                "trust": 99448,
-                "dealer": 40655,
-                "total": 339240,
-                "date": "2026-12-18"
+                "foreign": -33835,
+                "trust": 62000,
+                "dealer": 65373,
+                "total": 93538,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 294,
@@ -2057587,11 +2061043,11 @@ window.DATA = {
               "volume": 11932831.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 6989538,
-                "trust": -7124379,
-                "dealer": 471758,
-                "total": 336917,
-                "date": "2026-12-18"
+                "foreign": 6180079,
+                "trust": -4793101,
+                "dealer": 289683,
+                "total": 1676661,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 34,
@@ -2057626,11 +2061082,11 @@ window.DATA = {
               "volume": 74971360.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 37736201,
-                "trust": -46920667,
-                "dealer": 1096149,
-                "total": -8088317,
-                "date": "2026-12-18"
+                "foreign": 13214541,
+                "trust": -42331446,
+                "dealer": 1514493,
+                "total": -27602412,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 696,
@@ -2057665,11 +2061121,11 @@ window.DATA = {
               "volume": 28982888.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 11558834,
-                "trust": -15410788,
-                "dealer": 1148299,
-                "total": -2703655,
-                "date": "2026-12-18"
+                "foreign": 10027670,
+                "trust": -10958467,
+                "dealer": 672993,
+                "total": -257804,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 149,
@@ -2057704,11 +2061160,11 @@ window.DATA = {
               "volume": 546506.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -144307,
-                "trust": 114490,
-                "dealer": -11200,
-                "total": -41017,
-                "date": "2026-12-18"
+                "foreign": 137011,
+                "trust": 35024,
+                "dealer": 16580,
+                "total": 188615,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 11,
@@ -2057775,11 +2061231,11 @@ window.DATA = {
               "volume": 135257535.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 103537094,
-                "trust": -114644831,
-                "dealer": 2302340,
-                "total": -8805397,
-                "date": "2026-12-18"
+                "foreign": 95251224,
+                "trust": -110023796,
+                "dealer": 3391297,
+                "total": -11381275,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 197,
@@ -2057814,11 +2061270,11 @@ window.DATA = {
               "volume": 2365485.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 547682,
-                "trust": -369661,
-                "dealer": 42212,
-                "total": 220233,
-                "date": "2026-12-18"
+                "foreign": 453440,
+                "trust": -130581,
+                "dealer": 165935,
+                "total": 488794,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 55,
@@ -2057853,11 +2061309,11 @@ window.DATA = {
               "volume": 208319070.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 140401430,
-                "trust": -151299356,
-                "dealer": 2596978,
-                "total": -8300948,
-                "date": "2026-12-18"
+                "foreign": 121207380,
+                "trust": -145481763,
+                "dealer": 3205555,
+                "total": -21068828,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 932,
@@ -2057892,11 +2061348,11 @@ window.DATA = {
               "volume": 2990194.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 698975,
-                "trust": -187271,
-                "dealer": 41320,
-                "total": 553024,
-                "date": "2026-12-18"
+                "foreign": 243491,
+                "trust": 127417,
+                "dealer": -13394,
+                "total": 357514,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 32,
@@ -2057931,11 +2061387,11 @@ window.DATA = {
               "volume": 9821854.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 5370461,
-                "trust": -1919736,
-                "dealer": 878610,
-                "total": 4329335,
-                "date": "2026-12-18"
+                "foreign": 1159192,
+                "trust": 79010,
+                "dealer": 480538,
+                "total": 1718740,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 6,
@@ -2057970,11 +2061426,11 @@ window.DATA = {
               "volume": 20396470.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -101714,
-                "trust": -3537473,
-                "dealer": 40497,
-                "total": -3598690,
-                "date": "2026-12-18"
+                "foreign": 4792278,
+                "trust": -3257784,
+                "dealer": 487427,
+                "total": 2021921,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 696,
@@ -2058041,11 +2061497,11 @@ window.DATA = {
               "volume": 13816923.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 259828,
-                "trust": -451522,
-                "dealer": -88585,
-                "total": -280279,
-                "date": "2026-12-18"
+                "foreign": 2106566,
+                "trust": -1276978,
+                "dealer": 131057,
+                "total": 960645,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 488,
@@ -2058080,11 +2061536,11 @@ window.DATA = {
               "volume": 43453444.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -19014980,
-                "trust": 11645649,
-                "dealer": -449796,
-                "total": -7819127,
-                "date": "2026-12-18"
+                "foreign": -5521317,
+                "trust": 7812409,
+                "dealer": 1715423,
+                "total": 4006515,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1090,
@@ -2058119,11 +2061575,11 @@ window.DATA = {
               "volume": 67490909.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -28629511,
-                "trust": 1232471,
-                "dealer": -4063603,
-                "total": -31460643,
-                "date": "2026-12-18"
+                "foreign": 5923699,
+                "trust": -107754,
+                "dealer": 3048603,
+                "total": 8864548,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1337,
@@ -2058158,11 +2061614,11 @@ window.DATA = {
               "volume": 68511386.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2873549,
-                "trust": -85065,
-                "dealer": 1415293,
-                "total": 4203777,
-                "date": "2026-12-18"
+                "foreign": 17734597,
+                "trust": 56984,
+                "dealer": 3288226,
+                "total": 21079807,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 2635,
@@ -2058197,11 +2061653,11 @@ window.DATA = {
               "volume": 12036597.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 10299589,
-                "trust": -4087146,
-                "dealer": 467043,
-                "total": 6679486,
-                "date": "2026-12-18"
+                "foreign": 8143656,
+                "trust": -3258175,
+                "dealer": 245389,
+                "total": 5130870,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 15,
@@ -2058236,11 +2061692,11 @@ window.DATA = {
               "volume": 6651719.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4064708,
-                "trust": -3078377,
-                "dealer": 475180,
-                "total": 1461511,
-                "date": "2026-12-18"
+                "foreign": 3268268,
+                "trust": -2914000,
+                "dealer": 278935,
+                "total": 633203,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 0,
@@ -2058301,7 +2061757,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:09+08:00",
+        "fetchedAt": "2026-12-22T18:34:32+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -2058457,6 +2061913,11 @@ window.DATA = {
             "date": "2026-12-21",
             "nav": 33.78,
             "premiumPct": 0.15
+          },
+          {
+            "date": "2026-12-22",
+            "nav": 32.92,
+            "premiumPct": 0.24
           }
         ]
       },
@@ -2240573,7 +2244034,13 @@ window.DATA = {
             "volume": 4483096.0,
             "quoteDate": "2026-12-21"
           },
-          "selfInstitutional": null,
+          "selfInstitutional": {
+            "foreign": -1068102,
+            "trust": 0,
+            "dealer": 1151474,
+            "total": 83372,
+            "date": "2026-12-21"
+          },
           "selfMargin": {
             "marginBuy": 35,
             "marginSell": 28,
@@ -2240607,11 +2244074,11 @@ window.DATA = {
               "volume": 28841692.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 6480117,
-                "trust": -2788631,
-                "dealer": 881056,
-                "total": 4572542,
-                "date": "2026-12-18"
+                "foreign": 6388746,
+                "trust": 583365,
+                "dealer": 1972371,
+                "total": 8944482,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 659,
@@ -2240646,11 +2244113,11 @@ window.DATA = {
               "volume": 9601713.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1882992,
-                "trust": -742335,
-                "dealer": 32103,
-                "total": 1172760,
-                "date": "2026-12-18"
+                "foreign": 2062942,
+                "trust": -90426,
+                "dealer": 333495,
+                "total": 2306011,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 336,
@@ -2240685,11 +2244152,11 @@ window.DATA = {
               "volume": 33359668.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2891897,
-                "trust": 13271665,
-                "dealer": 358469,
-                "total": 16522031,
-                "date": "2026-12-18"
+                "foreign": -3282728,
+                "trust": 10792803,
+                "dealer": 913665,
+                "total": 8423740,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 168,
@@ -2240724,11 +2244191,11 @@ window.DATA = {
               "volume": 13249157.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1633010,
-                "trust": 170608,
-                "dealer": -11221,
-                "total": 1792397,
-                "date": "2026-12-18"
+                "foreign": 192883,
+                "trust": 1300071,
+                "dealer": 36647,
+                "total": 1529601,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 405,
@@ -2240763,11 +2244230,11 @@ window.DATA = {
               "volume": 17664098.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2317035,
-                "trust": -2747905,
-                "dealer": 129657,
-                "total": -301213,
-                "date": "2026-12-18"
+                "foreign": 7396804,
+                "trust": -3598331,
+                "dealer": 315887,
+                "total": 4114360,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 358,
@@ -2240802,11 +2244269,11 @@ window.DATA = {
               "volume": 2737645.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -90244,
-                "trust": 114862,
-                "dealer": -105754,
-                "total": -81136,
-                "date": "2026-12-18"
+                "foreign": -54116,
+                "trust": -79200,
+                "dealer": 3799,
+                "total": -129517,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 112,
@@ -2240841,11 +2244308,11 @@ window.DATA = {
               "volume": 29822969.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4412696,
-                "trust": -8761191,
-                "dealer": 363846,
-                "total": -3984649,
-                "date": "2026-12-18"
+                "foreign": 8143566,
+                "trust": -8495036,
+                "dealer": 453624,
+                "total": 102154,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 121,
@@ -2240880,11 +2244347,11 @@ window.DATA = {
               "volume": 86133557.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -32040581,
-                "trust": 28887927,
-                "dealer": -150083,
-                "total": -3302737,
-                "date": "2026-12-18"
+                "foreign": -15728680,
+                "trust": 27728678,
+                "dealer": 1597237,
+                "total": 13597235,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 2596,
@@ -2240919,11 +2244386,11 @@ window.DATA = {
               "volume": 90014871.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 18644993,
-                "trust": -29382536,
-                "dealer": -714551,
-                "total": -11452094,
-                "date": "2026-12-18"
+                "foreign": 33138432,
+                "trust": -28485000,
+                "dealer": 1911612,
+                "total": 6565044,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 2247,
@@ -2240958,11 +2244425,11 @@ window.DATA = {
               "volume": 239249069.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 144917477,
-                "trust": -212745564,
-                "dealer": 3405682,
-                "total": -64422405,
-                "date": "2026-12-18"
+                "foreign": 99625690,
+                "trust": -127973162,
+                "dealer": 1727019,
+                "total": -26620453,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1674,
@@ -2240997,11 +2244464,11 @@ window.DATA = {
               "volume": 31827673.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -8199573,
-                "trust": 8846029,
-                "dealer": 362881,
-                "total": 1009337,
-                "date": "2026-12-18"
+                "foreign": -1891345,
+                "trust": 9016301,
+                "dealer": 509616,
+                "total": 7634572,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 261,
@@ -2241036,11 +2244503,11 @@ window.DATA = {
               "volume": 5991948.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 914072,
-                "trust": 136354,
-                "dealer": -102008,
-                "total": 948418,
-                "date": "2026-12-18"
+                "foreign": 258509,
+                "trust": -314347,
+                "dealer": 43296,
+                "total": -12542,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 376,
@@ -2241075,11 +2244542,11 @@ window.DATA = {
               "volume": 28343649.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -6601007,
-                "trust": 4553166,
-                "dealer": -387805,
-                "total": -2435646,
-                "date": "2026-12-18"
+                "foreign": 420337,
+                "trust": 87791,
+                "dealer": 187399,
+                "total": 695527,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1275,
@@ -2241114,11 +2244581,11 @@ window.DATA = {
               "volume": 22870317.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -19456023,
-                "trust": 23235687,
-                "dealer": -85801,
-                "total": 3693863,
-                "date": "2026-12-18"
+                "foreign": -13308585,
+                "trust": 15910322,
+                "dealer": -335926,
+                "total": 2265811,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 209,
@@ -2241153,11 +2244620,11 @@ window.DATA = {
               "volume": 2366738.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -115684,
-                "trust": 363773,
-                "dealer": -79958,
-                "total": 168131,
-                "date": "2026-12-18"
+                "foreign": 133651,
+                "trust": -95137,
+                "dealer": 59267,
+                "total": 97781,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 98,
@@ -2241192,11 +2244659,11 @@ window.DATA = {
               "volume": 87047765.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 28853551,
-                "trust": -23392769,
-                "dealer": -1223433,
-                "total": 4237349,
-                "date": "2026-12-18"
+                "foreign": 20612618,
+                "trust": -17409826,
+                "dealer": -429967,
+                "total": 2772825,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 383,
@@ -2241231,11 +2244698,11 @@ window.DATA = {
               "volume": 26551217.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2093651,
-                "trust": -474718,
-                "dealer": 563898,
-                "total": 2182831,
-                "date": "2026-12-18"
+                "foreign": 3807916,
+                "trust": 1640500,
+                "dealer": 585163,
+                "total": 6033579,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 82,
@@ -2241270,11 +2244737,11 @@ window.DATA = {
               "volume": 13005357.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2024309,
-                "trust": -319555,
-                "dealer": 390631,
-                "total": 2095385,
-                "date": "2026-12-18"
+                "foreign": 6924402,
+                "trust": 432161,
+                "dealer": 242830,
+                "total": 7599393,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 38,
@@ -2241309,11 +2244776,11 @@ window.DATA = {
               "volume": 54723318.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 17350813,
-                "trust": -16688225,
-                "dealer": 1474693,
-                "total": 2137281,
-                "date": "2026-12-18"
+                "foreign": 11018741,
+                "trust": -13796565,
+                "dealer": 974721,
+                "total": -1803103,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 64,
@@ -2241348,11 +2244815,11 @@ window.DATA = {
               "volume": 2228821.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -39689,
-                "trust": 93890,
-                "dealer": -9950,
-                "total": 44251,
-                "date": "2026-12-18"
+                "foreign": 207261,
+                "trust": -96712,
+                "dealer": 37572,
+                "total": 148121,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 147,
@@ -2241387,11 +2244854,11 @@ window.DATA = {
               "volume": 20637533.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2458200,
-                "trust": -849115,
-                "dealer": -142180,
-                "total": 1466905,
-                "date": "2026-12-18"
+                "foreign": 2946671,
+                "trust": -137599,
+                "dealer": 276323,
+                "total": 3085395,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 602,
@@ -2241426,11 +2244893,11 @@ window.DATA = {
               "volume": 3482625.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 1839687,
-                "trust": -1699320,
-                "dealer": 139999,
-                "total": 280366,
-                "date": "2026-12-18"
+                "foreign": 1390005,
+                "trust": -1077175,
+                "dealer": 87678,
+                "total": 400508,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 47,
@@ -2241465,11 +2244932,11 @@ window.DATA = {
               "volume": 135257535.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 103537094,
-                "trust": -114644831,
-                "dealer": 2302340,
-                "total": -8805397,
-                "date": "2026-12-18"
+                "foreign": 95251224,
+                "trust": -110023796,
+                "dealer": 3391297,
+                "total": -11381275,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 197,
@@ -2241504,11 +2244971,11 @@ window.DATA = {
               "volume": 8217196.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -5076936,
-                "trust": 6011276,
-                "dealer": -49561,
-                "total": 884779,
-                "date": "2026-12-18"
+                "foreign": -4052098,
+                "trust": 4895963,
+                "dealer": 20202,
+                "total": 864067,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 84,
@@ -2241543,11 +2245010,11 @@ window.DATA = {
               "volume": 23832116.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2019061,
-                "trust": 8808420,
-                "dealer": 123998,
-                "total": 10951479,
-                "date": "2026-12-18"
+                "foreign": -2804061,
+                "trust": 2839370,
+                "dealer": 262121,
+                "total": 297430,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 710,
@@ -2241582,11 +2245049,11 @@ window.DATA = {
               "volume": 74971360.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 37736201,
-                "trust": -46920667,
-                "dealer": 1096149,
-                "total": -8088317,
-                "date": "2026-12-18"
+                "foreign": 13214541,
+                "trust": -42331446,
+                "dealer": 1514493,
+                "total": -27602412,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 696,
@@ -2241621,11 +2245088,11 @@ window.DATA = {
               "volume": 49458637.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 22754809,
-                "trust": -14454249,
-                "dealer": 1862382,
-                "total": 10162942,
-                "date": "2026-12-18"
+                "foreign": 6769610,
+                "trust": -7293061,
+                "dealer": 1109775,
+                "total": 586324,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1020,
@@ -2241660,11 +2245127,11 @@ window.DATA = {
               "volume": 1544988.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 146349,
-                "trust": 164001,
-                "dealer": -26795,
-                "total": 283555,
-                "date": "2026-12-18"
+                "foreign": -64024,
+                "trust": 28042,
+                "dealer": -56216,
+                "total": -92198,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 163,
@@ -2241699,11 +2245166,11 @@ window.DATA = {
               "volume": 15130127.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -8030924,
-                "trust": 7786315,
-                "dealer": 41585,
-                "total": -203024,
-                "date": "2026-12-18"
+                "foreign": -6877170,
+                "trust": 7277008,
+                "dealer": 172864,
+                "total": 572702,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 279,
@@ -2241738,11 +2245205,11 @@ window.DATA = {
               "volume": 1801258.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -185177,
-                "trust": 3396,
-                "dealer": 19010,
-                "total": -162771,
-                "date": "2026-12-18"
+                "foreign": 607706,
+                "trust": 88825,
+                "dealer": 9806,
+                "total": 706337,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 136,
@@ -2241777,11 +2245244,11 @@ window.DATA = {
               "volume": 1079366.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -325941,
-                "trust": -21202,
-                "dealer": -25056,
-                "total": -372199,
-                "date": "2026-12-18"
+                "foreign": 304319,
+                "trust": 27123,
+                "dealer": 8991,
+                "total": 340433,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 43,
@@ -2241826,11 +2245293,11 @@ window.DATA = {
               "volume": 11081650.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 4633,
-                "trust": 120000,
-                "dealer": 27089,
-                "total": 151722,
-                "date": "2026-12-18"
+                "foreign": -1244528,
+                "trust": 976000,
+                "dealer": 175452,
+                "total": -93076,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 662,
@@ -2241865,11 +2245332,11 @@ window.DATA = {
               "volume": 43453444.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -19014980,
-                "trust": 11645649,
-                "dealer": -449796,
-                "total": -7819127,
-                "date": "2026-12-18"
+                "foreign": -5521317,
+                "trust": 7812409,
+                "dealer": 1715423,
+                "total": 4006515,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1090,
@@ -2241904,11 +2245371,11 @@ window.DATA = {
               "volume": 28982888.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 11558834,
-                "trust": -15410788,
-                "dealer": 1148299,
-                "total": -2703655,
-                "date": "2026-12-18"
+                "foreign": 10027670,
+                "trust": -10958467,
+                "dealer": 672993,
+                "total": -257804,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 149,
@@ -2241943,11 +2245410,11 @@ window.DATA = {
               "volume": 2990194.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 698975,
-                "trust": -187271,
-                "dealer": 41320,
-                "total": 553024,
-                "date": "2026-12-18"
+                "foreign": 243491,
+                "trust": 127417,
+                "dealer": -13394,
+                "total": 357514,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 32,
@@ -2241982,11 +2245449,11 @@ window.DATA = {
               "volume": 11932831.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 6989538,
-                "trust": -7124379,
-                "dealer": 471758,
-                "total": 336917,
-                "date": "2026-12-18"
+                "foreign": 6180079,
+                "trust": -4793101,
+                "dealer": 289683,
+                "total": 1676661,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 34,
@@ -2242021,11 +2245488,11 @@ window.DATA = {
               "volume": 208319070.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 140401430,
-                "trust": -151299356,
-                "dealer": 2596978,
-                "total": -8300948,
-                "date": "2026-12-18"
+                "foreign": 121207380,
+                "trust": -145481763,
+                "dealer": 3205555,
+                "total": -21068828,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 932,
@@ -2242060,11 +2245527,11 @@ window.DATA = {
               "volume": 546506.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -144307,
-                "trust": 114490,
-                "dealer": -11200,
-                "total": -41017,
-                "date": "2026-12-18"
+                "foreign": 137011,
+                "trust": 35024,
+                "dealer": 16580,
+                "total": 188615,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 11,
@@ -2242099,11 +2245566,11 @@ window.DATA = {
               "volume": 67490909.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -28629511,
-                "trust": 1232471,
-                "dealer": -4063603,
-                "total": -31460643,
-                "date": "2026-12-18"
+                "foreign": 5923699,
+                "trust": -107754,
+                "dealer": 3048603,
+                "total": 8864548,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1337,
@@ -2242138,11 +2245605,11 @@ window.DATA = {
               "volume": 10920057.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 2800040,
-                "trust": -1932500,
-                "dealer": 190662,
-                "total": 1058202,
-                "date": "2026-12-18"
+                "foreign": 4003712,
+                "trust": -1402164,
+                "dealer": 402712,
+                "total": 3004260,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 176,
@@ -2242177,11 +2245644,11 @@ window.DATA = {
               "volume": 9821854.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 5370461,
-                "trust": -1919736,
-                "dealer": 878610,
-                "total": 4329335,
-                "date": "2026-12-18"
+                "foreign": 1159192,
+                "trust": 79010,
+                "dealer": 480538,
+                "total": 1718740,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 6,
@@ -2242216,11 +2245683,11 @@ window.DATA = {
               "volume": 47341879.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -132318145,
-                "trust": 122739416,
-                "dealer": 293392,
-                "total": -9285337,
-                "date": "2026-12-18"
+                "foreign": -13228598,
+                "trust": 13365044,
+                "dealer": -543606,
+                "total": -407160,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 254,
@@ -2242255,11 +2245722,11 @@ window.DATA = {
               "volume": 2541847.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 219980,
-                "trust": -28996,
-                "dealer": -6680,
-                "total": 184304,
-                "date": "2026-12-18"
+                "foreign": 724492,
+                "trust": -665523,
+                "dealer": 32285,
+                "total": 91254,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 112,
@@ -2242294,11 +2245761,11 @@ window.DATA = {
               "volume": 20396470.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -101714,
-                "trust": -3537473,
-                "dealer": 40497,
-                "total": -3598690,
-                "date": "2026-12-18"
+                "foreign": 4792278,
+                "trust": -3257784,
+                "dealer": 487427,
+                "total": 2021921,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 696,
@@ -2242333,11 +2245800,11 @@ window.DATA = {
               "volume": 13816923.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 259828,
-                "trust": -451522,
-                "dealer": -88585,
-                "total": -280279,
-                "date": "2026-12-18"
+                "foreign": 2106566,
+                "trust": -1276978,
+                "dealer": 131057,
+                "total": 960645,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 488,
@@ -2242372,11 +2245839,11 @@ window.DATA = {
               "volume": 6637920.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 3172189,
-                "trust": -3309928,
-                "dealer": 285719,
-                "total": 147980,
-                "date": "2026-12-18"
+                "foreign": 2477211,
+                "trust": -3010369,
+                "dealer": 78282,
+                "total": -454876,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 1,
@@ -2242411,11 +2245878,11 @@ window.DATA = {
               "volume": 12036597.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 10299589,
-                "trust": -4087146,
-                "dealer": 467043,
-                "total": 6679486,
-                "date": "2026-12-18"
+                "foreign": 8143656,
+                "trust": -3258175,
+                "dealer": 245389,
+                "total": 5130870,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 15,
@@ -2242450,11 +2245917,11 @@ window.DATA = {
               "volume": 522419.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": 20099,
-                "trust": 6393,
-                "dealer": 20546,
-                "total": 47038,
-                "date": "2026-12-18"
+                "foreign": 75935,
+                "trust": -7851,
+                "dealer": 4034,
+                "total": 72118,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 9,
@@ -2242489,11 +2245956,11 @@ window.DATA = {
               "volume": 3457509.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -136176,
-                "trust": -124734,
-                "dealer": 75696,
-                "total": -185214,
-                "date": "2026-12-18"
+                "foreign": 541306,
+                "trust": -761346,
+                "dealer": 118589,
+                "total": -101451,
+                "date": "2026-12-21"
               },
               "margin": {
                 "marginBuy": 335,
@@ -2242528,11 +2245995,1998 @@ window.DATA = {
               "volume": 40789133.0,
               "quoteDate": "2026-12-21",
               "inst": {
-                "foreign": -27443448,
-                "trust": 27297516,
-                "dealer": 290528,
-                "total": 144596,
-                "date": "2026-12-18"
+                "foreign": -20039941,
+                "trust": 25504695,
+                "dealer": 522264,
+                "total": 5987018,
+                "date": "2026-12-21"
+              },
+              "margin": {
+                "marginBuy": 269,
+                "marginSell": 145,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 5332,
+                "marginBalance": 5455,
+                "shortBuy": 11,
+                "shortSell": 2,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 152,
+                "shortBalance": 143,
+                "offsetting": 2,
+                "date": "2026-12-21"
+              }
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "fetched_at": "2026-12-22T18:31:14+08:00",
+          "count": 51,
+          "self": {
+            "open": 207.7,
+            "high": 208.85,
+            "low": 203.35,
+            "close": 203.55,
+            "prevClose": 209.8,
+            "change": -6.25,
+            "changePct": -2.98,
+            "amplitude": 2.62,
+            "volume": 3400401.0,
+            "quoteDate": "2026-12-22"
+          },
+          "selfInstitutional": {
+            "foreign": -220358,
+            "trust": 0,
+            "dealer": -969243,
+            "total": -1189601,
+            "date": "2026-12-22"
+          },
+          "selfMargin": null,
+          "holdings": [
+            {
+              "code": "2330",
+              "name": "台積電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 60.05,
+              "shares": 113036064,
+              "open": 2165.0,
+              "high": 2180.0,
+              "low": 2135.0,
+              "close": 2145.0,
+              "prevClose": 2195.0,
+              "change": -50.0,
+              "changePct": -2.28,
+              "amplitude": 2.05,
+              "volume": 23705444.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -6569925,
+                "trust": 353452,
+                "dealer": 744831,
+                "total": -5471642,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 659,
+                "marginSell": 1202,
+                "marginCashRedemption": 8,
+                "marginPrevBalance": 27964,
+                "marginBalance": 27413,
+                "shortBuy": 4,
+                "shortSell": 12,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 18,
+                "shortBalance": 26,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2454",
+              "name": "聯發科",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 6.3,
+              "shares": 6819042,
+              "open": 3830.0,
+              "high": 3900.0,
+              "low": 3720.0,
+              "close": 3730.0,
+              "prevClose": 3830.0,
+              "change": -100.0,
+              "changePct": -2.61,
+              "amplitude": 4.7,
+              "volume": 8101730.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 558034,
+                "trust": -358700,
+                "dealer": -11827,
+                "total": 187507,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 336,
+                "marginSell": 511,
+                "marginCashRedemption": 10,
+                "marginPrevBalance": 10874,
+                "marginBalance": 10689,
+                "shortBuy": 5,
+                "shortSell": 13,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 27,
+                "shortBalance": 35,
+                "offsetting": 2,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2317",
+              "name": "鴻海",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 3.16,
+              "shares": 56558679,
+              "open": 227.0,
+              "high": 228.0,
+              "low": 223.0,
+              "close": 225.5,
+              "prevClose": 228.0,
+              "change": -2.5,
+              "changePct": -1.1,
+              "amplitude": 2.19,
+              "volume": 28733769.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -8239321,
+                "trust": 10347519,
+                "dealer": 151313,
+                "total": 2259511,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 168,
+                "marginSell": 558,
+                "marginCashRedemption": 17,
+                "marginPrevBalance": 42876,
+                "marginBalance": 42469,
+                "shortBuy": 38,
+                "shortSell": 30,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 628,
+                "shortBalance": 620,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2308",
+              "name": "台達電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.35,
+              "shares": 8943581,
+              "open": 1100.0,
+              "high": 1115.0,
+              "low": 1045.0,
+              "close": 1060.0,
+              "prevClose": 1110.0,
+              "change": -50.0,
+              "changePct": -4.5,
+              "amplitude": 6.31,
+              "volume": 9402574.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -867043,
+                "trust": 59759,
+                "dealer": -20233,
+                "total": -827517,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 405,
+                "marginSell": 385,
+                "marginCashRedemption": 10,
+                "marginPrevBalance": 9009,
+                "marginBalance": 9019,
+                "shortBuy": 28,
+                "shortSell": 80,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 127,
+                "shortBalance": 179,
+                "offsetting": 4,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3711",
+              "name": "日月光投控",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 2.02,
+              "shares": 15367577,
+              "open": 537.0,
+              "high": 554.0,
+              "low": 528.0,
+              "close": 530.0,
+              "prevClose": 548.0,
+              "change": -18.0,
+              "changePct": -3.28,
+              "amplitude": 4.74,
+              "volume": 13655453.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 131439,
+                "trust": -2370000,
+                "dealer": 24246,
+                "total": -2214315,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 358,
+                "marginSell": 581,
+                "marginCashRedemption": 9,
+                "marginPrevBalance": 9666,
+                "marginBalance": 9434,
+                "shortBuy": 108,
+                "shortSell": 41,
+                "shortStockRedemption": 1,
+                "shortPrevBalance": 236,
+                "shortBalance": 168,
+                "offsetting": 3,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2881",
+              "name": "富邦金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.22,
+              "shares": 38632543,
+              "open": 128.0,
+              "high": 129.0,
+              "low": 126.5,
+              "close": 128.0,
+              "prevClose": 129.5,
+              "change": -1.5,
+              "changePct": -1.16,
+              "amplitude": 1.93,
+              "volume": 22109380.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 4502965,
+                "trust": -7427469,
+                "dealer": 178962,
+                "total": -2745542,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 121,
+                "marginSell": 115,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 5174,
+                "marginBalance": 5180,
+                "shortBuy": 25,
+                "shortSell": 102,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 64,
+                "shortBalance": 141,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2303",
+              "name": "聯電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.15,
+              "shares": 54028891,
+              "open": 87.0,
+              "high": 88.5,
+              "low": 84.5,
+              "close": 85.9,
+              "prevClose": 88.6,
+              "change": -2.7,
+              "changePct": -3.05,
+              "amplitude": 4.51,
+              "volume": 96205148.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -25165874,
+                "trust": 11046790,
+                "dealer": -4237,
+                "total": -14123321,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 2596,
+                "marginSell": 2069,
+                "marginCashRedemption": 75,
+                "marginPrevBalance": 105404,
+                "marginBalance": 105856,
+                "shortBuy": 40,
+                "shortSell": 246,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 664,
+                "shortBalance": 870,
+                "offsetting": 87,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2383",
+              "name": "台光電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.13,
+              "shares": 1346000,
+              "open": 3710.0,
+              "high": 3775.0,
+              "low": 3355.0,
+              "close": 3390.0,
+              "prevClose": 3725.0,
+              "change": -335.0,
+              "changePct": -8.99,
+              "amplitude": 11.28,
+              "volume": 4628659.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 474983,
+                "trust": -749133,
+                "dealer": 29167,
+                "total": -244983,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 112,
+                "marginSell": 185,
+                "marginCashRedemption": 4,
+                "marginPrevBalance": 2702,
+                "marginBalance": 2625,
+                "shortBuy": 0,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 8,
+                "shortBalance": 9,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2891",
+              "name": "中信金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.12,
+              "shares": 81943506,
+              "open": 55.3,
+              "high": 57.0,
+              "low": 55.1,
+              "close": 55.1,
+              "prevClose": 55.3,
+              "change": -0.2,
+              "changePct": -0.36,
+              "amplitude": 3.44,
+              "volume": 223719060.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 99681615,
+                "trust": -142521475,
+                "dealer": 842780,
+                "total": -41997080,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 1674,
+                "marginSell": 2461,
+                "marginCashRedemption": 32,
+                "marginPrevBalance": 8745,
+                "marginBalance": 7926,
+                "shortBuy": 1,
+                "shortSell": 73,
+                "shortStockRedemption": 575,
+                "shortPrevBalance": 643,
+                "shortBalance": 140,
+                "offsetting": 28,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "1303",
+              "name": "南亞",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.08,
+              "shares": 22816502,
+              "open": 198.0,
+              "high": 205.5,
+              "low": 188.5,
+              "close": 191.0,
+              "prevClose": 201.0,
+              "change": -10.0,
+              "changePct": -4.98,
+              "amplitude": 8.46,
+              "volume": 79997483.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 18284583,
+                "trust": -23736308,
+                "dealer": 881794,
+                "total": -4569931,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 2247,
+                "marginSell": 1141,
+                "marginCashRedemption": 7,
+                "marginPrevBalance": 35272,
+                "marginBalance": 36371,
+                "shortBuy": 78,
+                "shortSell": 225,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 1082,
+                "shortBalance": 1229,
+                "offsetting": 36,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2882",
+              "name": "國泰金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 1.05,
+              "shares": 44174200,
+              "open": 95.8,
+              "high": 97.2,
+              "low": 95.2,
+              "close": 95.9,
+              "prevClose": 96.5,
+              "change": -0.6,
+              "changePct": -0.62,
+              "amplitude": 2.07,
+              "volume": 20398572.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -8837989,
+                "trust": 9302592,
+                "dealer": 162285,
+                "total": 626888,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 261,
+                "marginSell": 292,
+                "marginCashRedemption": 10,
+                "marginPrevBalance": 4806,
+                "marginBalance": 4765,
+                "shortBuy": 2,
+                "shortSell": 30,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 105,
+                "shortBalance": 133,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2345",
+              "name": "智邦",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.94,
+              "shares": 2295000,
+              "open": 1820.0,
+              "high": 1840.0,
+              "low": 1660.0,
+              "close": 1660.0,
+              "prevClose": 1840.0,
+              "change": -180.0,
+              "changePct": -9.78,
+              "amplitude": 9.78,
+              "volume": 6296697.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 557448,
+                "trust": -949492,
+                "dealer": -35039,
+                "total": -427083,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 376,
+                "marginSell": 115,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 1964,
+                "marginBalance": 2224,
+                "shortBuy": 2,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 74,
+                "shortBalance": 73,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2382",
+              "name": "廣達",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.92,
+              "shares": 13020301,
+              "open": 285.5,
+              "high": 289.5,
+              "low": 283.5,
+              "close": 286.5,
+              "prevClose": 285.5,
+              "change": 1.0,
+              "changePct": 0.35,
+              "amplitude": 2.1,
+              "volume": 22962270.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -12523235,
+                "trust": 15484809,
+                "dealer": -963409,
+                "total": 1998165,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 209,
+                "marginSell": 283,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 12082,
+                "marginBalance": 12007,
+                "shortBuy": 8,
+                "shortSell": 37,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 207,
+                "shortBalance": 236,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3037",
+              "name": "欣興",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.92,
+              "shares": 6365000,
+              "open": 644.0,
+              "high": 647.0,
+              "low": 586.0,
+              "close": 586.0,
+              "prevClose": 651.0,
+              "change": -65.0,
+              "changePct": -9.98,
+              "amplitude": 9.37,
+              "volume": 35725523.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -5726138,
+                "trust": -2730000,
+                "dealer": -168170,
+                "total": -8624308,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 1275,
+                "marginSell": 1353,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 29390,
+                "marginBalance": 29311,
+                "shortBuy": 60,
+                "shortSell": 80,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 378,
+                "shortBalance": 398,
+                "offsetting": 22,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3017",
+              "name": "奇鋐",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.86,
+              "shares": 1482000,
+              "open": 2450.0,
+              "high": 2465.0,
+              "low": 2295.0,
+              "close": 2345.0,
+              "prevClose": 2485.0,
+              "change": -140.0,
+              "changePct": -5.63,
+              "amplitude": 6.84,
+              "volume": 2762014.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 337216,
+                "trust": -307664,
+                "dealer": -56139,
+                "total": -26587,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 98,
+                "marginSell": 88,
+                "marginCashRedemption": 6,
+                "marginPrevBalance": 3038,
+                "marginBalance": 3042,
+                "shortBuy": 10,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 27,
+                "shortBalance": 17,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2887",
+              "name": "台新新光金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.84,
+              "shares": 108548005,
+              "open": 31.5,
+              "high": 31.65,
+              "low": 30.95,
+              "close": 31.3,
+              "prevClose": 31.7,
+              "change": -0.4,
+              "changePct": -1.26,
+              "amplitude": 2.21,
+              "volume": 59514196.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 7416321,
+                "trust": -10788104,
+                "dealer": 1121358,
+                "total": -2250425,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 383,
+                "marginSell": 1185,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 35900,
+                "marginBalance": 35098,
+                "shortBuy": 15,
+                "shortSell": 18,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 110,
+                "shortBalance": 113,
+                "offsetting": 3,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2885",
+              "name": "元大金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.77,
+              "shares": 53113834,
+              "open": 60.5,
+              "high": 60.5,
+              "low": 58.9,
+              "close": 58.9,
+              "prevClose": 60.1,
+              "change": -1.2,
+              "changePct": -2.0,
+              "amplitude": 2.66,
+              "volume": 14793573.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 710262,
+                "trust": -878001,
+                "dealer": 490759,
+                "total": 323020,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 82,
+                "marginSell": 127,
+                "marginCashRedemption": 80,
+                "marginPrevBalance": 1140,
+                "marginBalance": 1015,
+                "shortBuy": 0,
+                "shortSell": 5,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 11,
+                "shortBalance": 16,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2412",
+              "name": "中華電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.75,
+              "shares": 17671072,
+              "open": 174.0,
+              "high": 174.5,
+              "low": 171.0,
+              "close": 172.5,
+              "prevClose": 172.5,
+              "change": 0.0,
+              "changePct": 0.0,
+              "amplitude": 2.03,
+              "volume": 7421568.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 933103,
+                "trust": 369379,
+                "dealer": 372870,
+                "total": 1675352,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 38,
+                "marginSell": 37,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 867,
+                "marginBalance": 868,
+                "shortBuy": 2,
+                "shortSell": 3,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 301,
+                "shortBalance": 302,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2884",
+              "name": "玉山金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.7,
+              "shares": 74027867,
+              "open": 38.45,
+              "high": 38.5,
+              "low": 37.55,
+              "close": 38.05,
+              "prevClose": 38.2,
+              "change": -0.15,
+              "changePct": -0.39,
+              "amplitude": 2.49,
+              "volume": 36381853.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 9849489,
+                "trust": -12933480,
+                "dealer": 903438,
+                "total": -2180553,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 64,
+                "marginSell": 23,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 13688,
+                "marginBalance": 13729,
+                "shortBuy": 3,
+                "shortSell": 4,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 105,
+                "shortBalance": 106,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3443",
+              "name": "創意",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.65,
+              "shares": 394000,
+              "open": 6845.0,
+              "high": 7065.0,
+              "low": 6690.0,
+              "close": 6700.0,
+              "prevClose": 6800.0,
+              "change": -100.0,
+              "changePct": -1.47,
+              "amplitude": 5.51,
+              "volume": 1950134.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 89311,
+                "trust": -11146,
+                "dealer": -31707,
+                "total": 46458,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 147,
+                "marginSell": 86,
+                "marginCashRedemption": 2,
+                "marginPrevBalance": 2194,
+                "marginBalance": 2253,
+                "shortBuy": 20,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 76,
+                "shortBalance": 57,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2327",
+              "name": "國巨*",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.61,
+              "shares": 7293728,
+              "open": 348.0,
+              "high": 358.5,
+              "low": 338.5,
+              "close": 339.5,
+              "prevClose": 355.0,
+              "change": -15.5,
+              "changePct": -4.37,
+              "amplitude": 5.63,
+              "volume": 24240550.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -909502,
+                "trust": -373303,
+                "dealer": -99176,
+                "total": -1381981,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 602,
+                "marginSell": 642,
+                "marginCashRedemption": 13,
+                "marginPrevBalance": 32616,
+                "marginBalance": 32563,
+                "shortBuy": 16,
+                "shortSell": 67,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 404,
+                "shortBalance": 455,
+                "offsetting": 12,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2357",
+              "name": "華碩",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.61,
+              "shares": 3125657,
+              "open": 803.0,
+              "high": 821.0,
+              "low": 790.0,
+              "close": 790.0,
+              "prevClose": 792.0,
+              "change": -2.0,
+              "changePct": -0.25,
+              "amplitude": 3.91,
+              "volume": 3032917.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 174083,
+                "trust": -330087,
+                "dealer": 26257,
+                "total": -129747,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 47,
+                "marginSell": 25,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1192,
+                "marginBalance": 1214,
+                "shortBuy": 1,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 27,
+                "shortBalance": 26,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "6669",
+              "name": "緯穎",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.58,
+              "shares": 1436085,
+              "open": 1660.0,
+              "high": 1685.0,
+              "low": 1575.0,
+              "close": 1625.0,
+              "prevClose": 1675.0,
+              "change": -50.0,
+              "changePct": -2.99,
+              "amplitude": 6.57,
+              "volume": 6582656.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -3194989,
+                "trust": 3738925,
+                "dealer": -155866,
+                "total": 388070,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 84,
+                "marginSell": 243,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 3466,
+                "marginBalance": 3307,
+                "shortBuy": 14,
+                "shortSell": 4,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 205,
+                "shortBalance": 195,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2886",
+              "name": "兆豐金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.57,
+              "shares": 54746130,
+              "open": 44.35,
+              "high": 44.55,
+              "low": 42.2,
+              "close": 42.2,
+              "prevClose": 44.35,
+              "change": -2.15,
+              "changePct": -4.85,
+              "amplitude": 5.3,
+              "volume": 159536309.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 83777224,
+                "trust": -107450036,
+                "dealer": 1144753,
+                "total": -22528059,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 197,
+                "marginSell": 54,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1528,
+                "marginBalance": 1671,
+                "shortBuy": 3,
+                "shortSell": 6,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 86,
+                "shortBalance": 89,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3231",
+              "name": "緯創",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.55,
+              "shares": 15083000,
+              "open": 150.5,
+              "high": 153.5,
+              "low": 147.5,
+              "close": 148.0,
+              "prevClose": 152.5,
+              "change": -4.5,
+              "changePct": -2.95,
+              "amplitude": 3.93,
+              "volume": 20676564.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -1788341,
+                "trust": 1653713,
+                "dealer": -1691721,
+                "total": -1826349,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 710,
+                "marginSell": 646,
+                "marginCashRedemption": 4,
+                "marginPrevBalance": 40524,
+                "marginBalance": 40584,
+                "shortBuy": 22,
+                "shortSell": 53,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 512,
+                "shortBalance": 543,
+                "offsetting": 6,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2883",
+              "name": "凱基金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.51,
+              "shares": 72943545,
+              "open": 28.8,
+              "high": 28.85,
+              "low": 28.3,
+              "close": 28.4,
+              "prevClose": 28.9,
+              "change": -0.5,
+              "changePct": -1.73,
+              "amplitude": 1.9,
+              "volume": 31970956.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 5723463,
+                "trust": -8584551,
+                "dealer": 730178,
+                "total": -2130910,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 1020,
+                "marginSell": 134,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 9252,
+                "marginBalance": 10138,
+                "shortBuy": 7,
+                "shortSell": 17,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 145,
+                "shortBalance": 155,
+                "offsetting": 10,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2890",
+              "name": "永豐金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.51,
+              "shares": 62772134,
+              "open": 34.05,
+              "high": 34.2,
+              "low": 32.5,
+              "close": 32.5,
+              "prevClose": 34.05,
+              "change": -1.55,
+              "changePct": -4.55,
+              "amplitude": 4.99,
+              "volume": 82361164.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 7205348,
+                "trust": -38852499,
+                "dealer": 285734,
+                "total": -31361417,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 696,
+                "marginSell": 1688,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 4756,
+                "marginBalance": 3764,
+                "shortBuy": 99,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 170,
+                "shortBalance": 71,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3653",
+              "name": "健策",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.49,
+              "shares": 403000,
+              "open": 5190.0,
+              "high": 5210.0,
+              "low": 4840.0,
+              "close": 4945.0,
+              "prevClose": 5220.0,
+              "change": -275.0,
+              "changePct": -5.27,
+              "amplitude": 7.09,
+              "volume": 899381.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 20610,
+                "trust": -17540,
+                "dealer": -29954,
+                "total": -26884,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 163,
+                "marginSell": 67,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1469,
+                "marginBalance": 1565,
+                "shortBuy": 3,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 52,
+                "shortBalance": 49,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "6446",
+              "name": "藥華藥",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.48,
+              "shares": 1463000,
+              "open": 1290.0,
+              "high": 1350.0,
+              "low": 1280.0,
+              "close": 1325.0,
+              "prevClose": 1290.0,
+              "change": 35.0,
+              "changePct": 2.71,
+              "amplitude": 5.43,
+              "volume": 2787962.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 674998,
+                "trust": 437942,
+                "dealer": 38588,
+                "total": 1151528,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 136,
+                "marginSell": 124,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 6734,
+                "marginBalance": 6746,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 10,
+                "shortBalance": 10,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2301",
+              "name": "光寶科",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.47,
+              "shares": 9059000,
+              "open": 211.0,
+              "high": 216.5,
+              "low": 209.0,
+              "close": 211.0,
+              "prevClose": 215.5,
+              "change": -4.5,
+              "changePct": -2.09,
+              "amplitude": 3.48,
+              "volume": 14113727.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -8435628,
+                "trust": 7753933,
+                "dealer": -13513,
+                "total": -695208,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 279,
+                "marginSell": 202,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 9233,
+                "marginBalance": 9310,
+                "shortBuy": 4,
+                "shortSell": 12,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 55,
+                "shortBalance": 63,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3008",
+              "name": "大立光",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.45,
+              "shares": 434468,
+              "open": 4165.0,
+              "high": 4280.0,
+              "low": 4100.0,
+              "close": 4155.0,
+              "prevClose": 4225.0,
+              "change": -70.0,
+              "changePct": -1.66,
+              "amplitude": 4.26,
+              "volume": 854112.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -22500,
+                "trust": -40720,
+                "dealer": -18596,
+                "total": -81816,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 43,
+                "marginSell": 100,
+                "marginCashRedemption": 1,
+                "marginPrevBalance": 1925,
+                "marginBalance": 1867,
+                "shortBuy": 0,
+                "shortSell": 1,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 35,
+                "shortBalance": 36,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "1216",
+              "name": "統一",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.44,
+              "shares": 22887765,
+              "open": 77.6,
+              "high": 77.8,
+              "low": 76.6,
+              "close": 77.2,
+              "prevClose": 77.4,
+              "change": -0.2,
+              "changePct": -0.26,
+              "amplitude": 1.55,
+              "volume": 9030568.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 4664421,
+                "trust": -3723262,
+                "dealer": 330777,
+                "total": 1271936,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 34,
+                "marginSell": 17,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 865,
+                "marginBalance": 882,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 6,
+                "shortBalance": 6,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "FITXN01",
+              "name": "2027/01台股指數期貨",
+              "market": "TF",
+              "assetType": "future",
+              "weight": 0.44,
+              "quantity": 226.0,
+              "unit": "口",
+              "amount": null
+            },
+            {
+              "code": "2395",
+              "name": "研華",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.43,
+              "shares": 2134538,
+              "open": 847.0,
+              "high": 855.0,
+              "low": 803.0,
+              "close": 818.0,
+              "prevClose": 853.0,
+              "change": -35.0,
+              "changePct": -4.1,
+              "amplitude": 6.1,
+              "volume": 11608659.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -507898,
+                "trust": -65625,
+                "dealer": 117033,
+                "total": -456490,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 662,
+                "marginSell": 448,
+                "marginCashRedemption": 2,
+                "marginPrevBalance": 1939,
+                "marginBalance": 2151,
+                "shortBuy": 4,
+                "shortSell": 15,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 53,
+                "shortBalance": 64,
+                "offsetting": 4,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2408",
+              "name": "南亞科",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.43,
+              "shares": 5974000,
+              "open": 292.5,
+              "high": 308.5,
+              "low": 288.5,
+              "close": 288.5,
+              "prevClose": 299.5,
+              "change": -11.0,
+              "changePct": -3.67,
+              "amplitude": 6.68,
+              "volume": 44684564.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -11610095,
+                "trust": 9305847,
+                "dealer": 138941,
+                "total": -2165307,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 1090,
+                "marginSell": 1880,
+                "marginCashRedemption": 12,
+                "marginPrevBalance": 41117,
+                "marginBalance": 40315,
+                "shortBuy": 44,
+                "shortSell": 399,
+                "shortStockRedemption": 1,
+                "shortPrevBalance": 908,
+                "shortBalance": 1262,
+                "offsetting": 36,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2892",
+              "name": "第一金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.42,
+              "shares": 51876640,
+              "open": 34.5,
+              "high": 34.5,
+              "low": 33.0,
+              "close": 33.0,
+              "prevClose": 34.5,
+              "change": -1.5,
+              "changePct": -4.35,
+              "amplitude": 4.35,
+              "volume": 21715251.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -4858576,
+                "trust": -5070596,
+                "dealer": -8157,
+                "total": -9937329,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 149,
+                "marginSell": 31,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1983,
+                "marginBalance": 2101,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 32,
+                "shortBalance": 32,
+                "offsetting": 1,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2360",
+              "name": "致茂",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.4,
+              "shares": 1707000,
+              "open": 1015.0,
+              "high": 1020.0,
+              "low": 938.0,
+              "close": 952.0,
+              "prevClose": 1040.0,
+              "change": -88.0,
+              "changePct": -8.46,
+              "amplitude": 7.88,
+              "volume": 2749767.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -233183,
+                "trust": -34901,
+                "dealer": 18055,
+                "total": -250029,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 32,
+                "marginSell": 65,
+                "marginCashRedemption": 14,
+                "marginPrevBalance": 952,
+                "marginBalance": 905,
+                "shortBuy": 0,
+                "shortSell": 11,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 21,
+                "shortBalance": 32,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2880",
+              "name": "華南金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.37,
+              "shares": 43006416,
+              "open": 36.4,
+              "high": 36.45,
+              "low": 34.5,
+              "close": 34.8,
+              "prevClose": 36.0,
+              "change": -1.2,
+              "changePct": -3.33,
+              "amplitude": 5.42,
+              "volume": 176985444.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 115245738,
+                "trust": -143524467,
+                "dealer": 1889781,
+                "total": -26388948,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 932,
+                "marginSell": 78,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1723,
+                "marginBalance": 2577,
+                "shortBuy": 8,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 155,
+                "shortBalance": 147,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2344",
+              "name": "華邦電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.37,
+              "shares": 14329000,
+              "open": 102.0,
+              "high": 110.0,
+              "low": 101.5,
+              "close": 104.0,
+              "prevClose": 103.5,
+              "change": 0.5,
+              "changePct": 0.48,
+              "amplitude": 8.21,
+              "volume": 72804411.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 10354636,
+                "trust": 323227,
+                "dealer": 1264746,
+                "total": 11942609,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 1337,
+                "marginSell": 2010,
+                "marginCashRedemption": 8,
+                "marginPrevBalance": 81157,
+                "marginBalance": 80476,
+                "shortBuy": 2126,
+                "shortSell": 1022,
+                "shortStockRedemption": 3258,
+                "shortPrevBalance": 9544,
+                "shortBalance": 5182,
+                "offsetting": 49,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2059",
+              "name": "川湖",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.35,
+              "shares": 255000,
+              "open": 5860.0,
+              "high": 5860.0,
+              "low": 5425.0,
+              "close": 5470.0,
+              "prevClose": 5850.0,
+              "change": -380.0,
+              "changePct": -6.5,
+              "amplitude": 7.44,
+              "volume": 571277.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 14229,
+                "trust": -25635,
+                "dealer": -8061,
+                "total": -19467,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 11,
+                "marginSell": 14,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 356,
+                "marginBalance": 353,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 1,
+                "shortBalance": 1,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2603",
+              "name": "長榮",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.32,
+              "shares": 5031000,
+              "open": 259.5,
+              "high": 263.5,
+              "low": 259.0,
+              "close": 259.5,
+              "prevClose": 262.0,
+              "change": -2.5,
+              "changePct": -0.95,
+              "amplitude": 1.72,
+              "volume": 5615875.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -1583738,
+                "trust": 1171069,
+                "dealer": -26772,
+                "total": -439441,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 176,
+                "marginSell": 325,
+                "marginCashRedemption": 3,
+                "marginPrevBalance": 5975,
+                "marginBalance": 5823,
+                "shortBuy": 6,
+                "shortSell": 25,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 285,
+                "shortBalance": 304,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "5880",
+              "name": "合庫金",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.31,
+              "shares": 49700411,
+              "open": 25.25,
+              "high": 25.25,
+              "low": 24.8,
+              "close": 24.8,
+              "prevClose": 25.1,
+              "change": -0.3,
+              "changePct": -1.2,
+              "amplitude": 1.79,
+              "volume": 8748994.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -3747825,
+                "trust": 84262,
+                "dealer": 241307,
+                "total": -3422256,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 6,
+                "marginSell": 13,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1668,
+                "marginBalance": 1661,
+                "shortBuy": 2,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 66,
+                "shortBalance": 64,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "1301",
+              "name": "台塑",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.28,
+              "shares": 19129000,
+              "open": 60.0,
+              "high": 61.4,
+              "low": 58.6,
+              "close": 58.6,
+              "prevClose": 61.1,
+              "change": -2.5,
+              "changePct": -4.09,
+              "amplitude": 4.58,
+              "volume": 17384348.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -2134676,
+                "trust": 62318,
+                "dealer": 400332,
+                "total": -1672026,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 254,
+                "marginSell": 724,
+                "marginCashRedemption": 13,
+                "marginPrevBalance": 19313,
+                "marginBalance": 18830,
+                "shortBuy": 316,
+                "shortSell": 598,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 568,
+                "shortBalance": 850,
+                "offsetting": 38,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3665",
+              "name": "貿聯-KY",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.27,
+              "shares": 847000,
+              "open": 1315.0,
+              "high": 1330.0,
+              "low": 1235.0,
+              "close": 1265.0,
+              "prevClose": 1310.0,
+              "change": -45.0,
+              "changePct": -3.44,
+              "amplitude": 7.25,
+              "volume": 2894132.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 590511,
+                "trust": -436454,
+                "dealer": -22670,
+                "total": 131387,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 112,
+                "marginSell": 40,
+                "marginCashRedemption": 3,
+                "marginPrevBalance": 2743,
+                "marginBalance": 2812,
+                "shortBuy": 1,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 8,
+                "shortBalance": 7,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "2368",
+              "name": "金像電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.26,
+              "shares": 1655000,
+              "open": 668.0,
+              "high": 697.0,
+              "low": 635.0,
+              "close": 646.0,
+              "prevClose": 664.0,
+              "change": -18.0,
+              "changePct": -2.71,
+              "amplitude": 9.34,
+              "volume": 13590046.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 661045,
+                "trust": -29934,
+                "dealer": -234897,
+                "total": 396214,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 488,
+                "marginSell": 458,
+                "marginCashRedemption": 8,
+                "marginPrevBalance": 7705,
+                "marginBalance": 7727,
+                "shortBuy": 8,
+                "shortSell": 13,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 96,
+                "shortBalance": 101,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "4958",
+              "name": "臻鼎-KY",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.26,
+              "shares": 3739000,
+              "open": 294.0,
+              "high": 301.0,
+              "low": 272.5,
+              "close": 278.5,
+              "prevClose": 295.0,
+              "change": -16.5,
+              "changePct": -5.59,
+              "amplitude": 9.66,
+              "volume": 19830792.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 2501022,
+                "trust": -2251592,
+                "dealer": 109916,
+                "total": 359346,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 696,
+                "marginSell": 383,
+                "marginCashRedemption": 10,
+                "marginPrevBalance": 23014,
+                "marginBalance": 23317,
+                "shortBuy": 0,
+                "shortSell": 39,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 122,
+                "shortBalance": 161,
+                "offsetting": 11,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "4904",
+              "name": "遠傳",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.21,
+              "shares": 8216506,
+              "open": 104.5,
+              "high": 104.5,
+              "low": 102.5,
+              "close": 102.5,
+              "prevClose": 103.5,
+              "change": -1.0,
+              "changePct": -0.97,
+              "amplitude": 1.93,
+              "volume": 7069776.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 1664512,
+                "trust": -2507709,
+                "dealer": 221039,
+                "total": -622158,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 1,
+                "marginSell": 1,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 1584,
+                "marginBalance": 1584,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 47,
+                "shortBalance": 47,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "3045",
+              "name": "台灣大",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.21,
+              "shares": 6622368,
+              "open": 128.5,
+              "high": 129.0,
+              "low": 126.0,
+              "close": 126.5,
+              "prevClose": 127.5,
+              "change": -1.0,
+              "changePct": -0.78,
+              "amplitude": 2.35,
+              "volume": 11018221.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 6347426,
+                "trust": -2922736,
+                "dealer": 398467,
+                "total": 3823157,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 15,
+                "marginSell": 25,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 256,
+                "marginBalance": 246,
+                "shortBuy": 1,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 58,
+                "shortBalance": 57,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "7769",
+              "name": "鴻勁",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.17,
+              "shares": 264000,
+              "open": 2800.0,
+              "high": 2830.0,
+              "low": 2575.0,
+              "close": 2635.0,
+              "prevClose": 2820.0,
+              "change": -185.0,
+              "changePct": -6.56,
+              "amplitude": 9.04,
+              "volume": 1134696.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": 140214,
+                "trust": -333730,
+                "dealer": -41273,
+                "total": -234789,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 9,
+                "marginSell": 21,
+                "marginCashRedemption": 0,
+                "marginPrevBalance": 710,
+                "marginBalance": 698,
+                "shortBuy": 0,
+                "shortSell": 0,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 2,
+                "shortBalance": 2,
+                "offsetting": 0,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "8046",
+              "name": "南電",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.14,
+              "shares": 1160000,
+              "open": 515.0,
+              "high": 534.0,
+              "low": 486.0,
+              "close": 494.0,
+              "prevClose": 519.0,
+              "change": -25.0,
+              "changePct": -4.82,
+              "amplitude": 9.25,
+              "volume": 3656780.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -145239,
+                "trust": -189253,
+                "dealer": 131813,
+                "total": -202679,
+                "date": "2026-12-22"
+              },
+              "margin": {
+                "marginBuy": 335,
+                "marginSell": 281,
+                "marginCashRedemption": 4,
+                "marginPrevBalance": 6674,
+                "marginBalance": 6724,
+                "shortBuy": 5,
+                "shortSell": 5,
+                "shortStockRedemption": 0,
+                "shortPrevBalance": 351,
+                "shortBalance": 351,
+                "offsetting": 208,
+                "date": "2026-12-21"
+              }
+            },
+            {
+              "code": "6505",
+              "name": "台塑化",
+              "market": "TW",
+              "assetType": "stock",
+              "weight": 0.1,
+              "shares": 5314203,
+              "open": 72.3,
+              "high": 75.3,
+              "low": 71.8,
+              "close": 73.7,
+              "prevClose": 73.0,
+              "change": 0.7,
+              "changePct": 0.96,
+              "amplitude": 4.79,
+              "volume": 33731142.0,
+              "quoteDate": "2026-12-22",
+              "inst": {
+                "foreign": -24423870,
+                "trust": 26301422,
+                "dealer": 247520,
+                "total": 2125072,
+                "date": "2026-12-22"
               },
               "margin": {
                 "marginBuy": 269,
@@ -2242593,7 +2248047,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:10+08:00",
+        "fetchedAt": "2026-12-22T18:34:33+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -2242749,6 +2248203,11 @@ window.DATA = {
             "date": "2026-12-21",
             "nav": 209.12,
             "premiumPct": 0.33
+          },
+          {
+            "date": "2026-12-22",
+            "nav": 203.67,
+            "premiumPct": -0.06
           }
         ]
       },
@@ -2250944,7 +2256403,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-22",
-          "fetched_at": "2026-12-22T17:33:06+08:00",
+          "fetched_at": "2026-12-22T18:31:14+08:00",
           "count": 4,
           "self": {
             "open": 24.87,
@@ -2251051,7 +2256510,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:10+08:00",
+        "fetchedAt": "2026-12-22T18:34:33+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -2309538,6 +2314997,624 @@ window.DATA = {
               "quoteDate": "2026-12-18"
             }
           ]
+        },
+        {
+          "date": "2026-12-21",
+          "fetched_at": "2026-12-22T18:31:14+08:00",
+          "count": 31,
+          "self": {
+            "open": 73.8,
+            "high": 74.75,
+            "low": 73.2,
+            "close": 74.75,
+            "prevClose": 71.85,
+            "change": 2.9,
+            "changePct": 4.04,
+            "amplitude": 2.16,
+            "volume": 10992581.0,
+            "quoteDate": "2026-12-21"
+          },
+          "selfInstitutional": {
+            "foreign": 2357950,
+            "trust": 0,
+            "dealer": 1805297,
+            "total": 4163247,
+            "date": "2026-12-21"
+          },
+          "selfMargin": {
+            "marginBuy": 198,
+            "marginSell": 182,
+            "marginCashRedemption": 6,
+            "marginPrevBalance": 7213,
+            "marginBalance": 7223,
+            "shortBuy": 11,
+            "shortSell": 24,
+            "shortStockRedemption": 0,
+            "shortPrevBalance": 132,
+            "shortBalance": 145,
+            "offsetting": 9,
+            "date": "2026-12-21"
+          },
+          "holdings": [
+            {
+              "code": "AVGO",
+              "name": "Broadcom",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 11.52,
+              "shares": 671409,
+              "open": 393.81,
+              "high": 403.0,
+              "low": 389.83,
+              "close": 399.79,
+              "prevClose": 391.05,
+              "change": 8.74,
+              "changePct": 2.24,
+              "amplitude": 3.37,
+              "volume": 28925500,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "NVDA",
+              "name": "NVIDIA",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 10.4,
+              "shares": 1712787,
+              "open": 145.02,
+              "high": 145.93,
+              "low": 140.19,
+              "close": 141.44,
+              "prevClose": 141.22,
+              "change": 0.22,
+              "changePct": 0.16,
+              "amplitude": 4.06,
+              "volume": 235451500,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "MU",
+              "name": "Micron",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 8.66,
+              "shares": 252282,
+              "open": 803.49,
+              "high": 807.77,
+              "low": 781.66,
+              "close": 800.0,
+              "prevClose": 806.37,
+              "change": -6.37,
+              "changePct": -0.79,
+              "amplitude": 3.24,
+              "volume": 28538800,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "MRVL",
+              "name": "Marvell",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 4.46,
+              "shares": 593765,
+              "open": 174.64,
+              "high": 175.68,
+              "low": 170.31,
+              "close": 174.9,
+              "prevClose": 175.2,
+              "change": -0.3,
+              "changePct": -0.17,
+              "amplitude": 3.07,
+              "volume": 16113600,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "AMD",
+              "name": "AMD",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 4.36,
+              "shares": 201165,
+              "open": 506.34,
+              "high": 514.3,
+              "low": 494.18,
+              "close": 504.94,
+              "prevClose": 512.84,
+              "change": -7.9,
+              "changePct": -1.54,
+              "amplitude": 3.92,
+              "volume": 19914900,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "ASML",
+              "name": "ASML Holding",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.95,
+              "shares": 65384,
+              "open": 1416.27,
+              "high": 1422.94,
+              "low": 1383.66,
+              "close": 1408.56,
+              "prevClose": 1434.43,
+              "change": -25.87,
+              "changePct": -1.8,
+              "amplitude": 2.74,
+              "volume": 1324300,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "ADI",
+              "name": "Analog Devices",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.88,
+              "shares": 245260,
+              "open": 365.42,
+              "high": 368.71,
+              "low": 359.12,
+              "close": 368.22,
+              "prevClose": 367.15,
+              "change": 1.07,
+              "changePct": 0.29,
+              "amplitude": 2.61,
+              "volume": 3081000,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "TXN",
+              "name": "Texas Instruments",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.88,
+              "shares": 302540,
+              "open": 297.51,
+              "high": 299.38,
+              "low": 292.55,
+              "close": 299.03,
+              "prevClose": 299.9,
+              "change": -0.87,
+              "changePct": -0.29,
+              "amplitude": 2.28,
+              "volume": 4857000,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "KLAC",
+              "name": "KLA",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.72,
+              "shares": 589535,
+              "open": 150.98,
+              "high": 151.49,
+              "low": 143.64,
+              "close": 147.04,
+              "prevClose": 152.82,
+              "change": -5.78,
+              "changePct": -3.78,
+              "amplitude": 5.14,
+              "volume": 9163900,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "INTC",
+              "name": "Intel",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.69,
+              "shares": 1453621,
+              "open": 58.18,
+              "high": 59.32,
+              "low": 56.35,
+              "close": 59.2,
+              "prevClose": 58.8,
+              "change": 0.4,
+              "changePct": 0.68,
+              "amplitude": 5.05,
+              "volume": 76046800,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "MPWR",
+              "name": "Monolithic Power Systems",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.66,
+              "shares": 55695,
+              "open": 1538.82,
+              "high": 1542.63,
+              "low": 1491.0,
+              "close": 1532.54,
+              "prevClose": 1537.67,
+              "change": -5.13,
+              "changePct": -0.33,
+              "amplitude": 3.36,
+              "volume": 961500,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "TSM",
+              "name": "TSMC(ADR)",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.62,
+              "shares": 235527,
+              "open": 361.11,
+              "high": 363.14,
+              "low": 353.84,
+              "close": 358.04,
+              "prevClose": 355.06,
+              "change": 2.98,
+              "changePct": 0.84,
+              "amplitude": 2.62,
+              "volume": 10450800,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "QCOM",
+              "name": "QUALCOMM",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.57,
+              "shares": 504038,
+              "open": 166.73,
+              "high": 166.73,
+              "low": 162.11,
+              "close": 165.15,
+              "prevClose": 168.85,
+              "change": -3.7,
+              "changePct": -2.19,
+              "amplitude": 2.74,
+              "volume": 9020700,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "LRCX",
+              "name": "Lam Research",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.56,
+              "shares": 434443,
+              "open": 194.03,
+              "high": 194.4,
+              "low": 186.09,
+              "close": 191.13,
+              "prevClose": 197.18,
+              "change": -6.05,
+              "changePct": -3.07,
+              "amplitude": 4.21,
+              "volume": 11696400,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "AMAT",
+              "name": "Applied Materials",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.54,
+              "shares": 259489,
+              "open": 324.66,
+              "high": 325.37,
+              "low": 309.97,
+              "close": 317.75,
+              "prevClose": 328.26,
+              "change": -10.51,
+              "changePct": -3.2,
+              "amplitude": 4.69,
+              "volume": 6939000,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "NXPI",
+              "name": "NXP Semiconductors",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 3.36,
+              "shares": 287854,
+              "open": 271.9,
+              "high": 272.75,
+              "low": 264.85,
+              "close": 272.35,
+              "prevClose": 273.59,
+              "change": -1.24,
+              "changePct": -0.45,
+              "amplitude": 2.89,
+              "volume": 3024100,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "COHR",
+              "name": "Coherent",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 2.75,
+              "shares": 224934,
+              "open": 293.17,
+              "high": 293.17,
+              "low": 279.98,
+              "close": 284.54,
+              "prevClose": 293.34,
+              "change": -8.8,
+              "changePct": -3.0,
+              "amplitude": 4.5,
+              "volume": 5286600,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "ALAB",
+              "name": "Astera Labs",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.92,
+              "shares": 199608,
+              "open": 230.41,
+              "high": 233.0,
+              "low": 217.57,
+              "close": 224.49,
+              "prevClose": 240.62,
+              "change": -16.13,
+              "changePct": -6.7,
+              "amplitude": 6.41,
+              "volume": 4745200,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "TER",
+              "name": "Teradyne",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.87,
+              "shares": 178300,
+              "open": 245.11,
+              "high": 245.11,
+              "low": 235.33,
+              "close": 244.31,
+              "prevClose": 245.48,
+              "change": -1.17,
+              "changePct": -0.48,
+              "amplitude": 3.98,
+              "volume": 2938100,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "MCHP",
+              "name": "Microchip Technology",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.73,
+              "shares": 621524,
+              "open": 63.72,
+              "high": 65.01,
+              "low": 62.67,
+              "close": 64.93,
+              "prevClose": 64.51,
+              "change": 0.42,
+              "changePct": 0.65,
+              "amplitude": 3.63,
+              "volume": 10378700,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "ARM",
+              "name": "Arm",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.42,
+              "shares": 167943,
+              "open": 194.9,
+              "high": 199.69,
+              "low": 191.79,
+              "close": 197.2,
+              "prevClose": 195.25,
+              "change": 1.95,
+              "changePct": 1.0,
+              "amplitude": 4.05,
+              "volume": 4446500,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "ON",
+              "name": "ON Semiconductor",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.36,
+              "shares": 444578,
+              "open": 71.28,
+              "high": 71.5,
+              "low": 69.23,
+              "close": 71.07,
+              "prevClose": 71.8,
+              "change": -0.73,
+              "changePct": -1.02,
+              "amplitude": 3.16,
+              "volume": 8092800,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "LSCC",
+              "name": "Lattice Semiconductor",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.32,
+              "shares": 162427,
+              "open": 186.45,
+              "high": 190.79,
+              "low": 178.57,
+              "close": 190.08,
+              "prevClose": 185.09,
+              "change": 4.99,
+              "changePct": 2.7,
+              "amplitude": 6.6,
+              "volume": 3824700,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "ENTG",
+              "name": "Entegris",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.17,
+              "shares": 174503,
+              "open": 160.51,
+              "high": 160.51,
+              "low": 152.01,
+              "close": 156.83,
+              "prevClose": 159.95,
+              "change": -3.12,
+              "changePct": -1.95,
+              "amplitude": 5.31,
+              "volume": 2468000,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "Q",
+              "name": "Qnity",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.17,
+              "shares": 238735,
+              "open": 116.06,
+              "high": 116.06,
+              "low": 112.65,
+              "close": 114.5,
+              "prevClose": 115.69,
+              "change": -1.19,
+              "changePct": -1.03,
+              "amplitude": 2.95,
+              "volume": 1238800,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "GFS",
+              "name": "GlobalFoundries",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.08,
+              "shares": 634845,
+              "open": 39.71,
+              "high": 40.0,
+              "low": 38.89,
+              "close": 39.5,
+              "prevClose": 40.12,
+              "change": -0.62,
+              "changePct": -1.55,
+              "amplitude": 2.77,
+              "volume": 3562900,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "MTSI",
+              "name": "MACOM Technology Solutions",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 1.0,
+              "shares": 87694,
+              "open": 266.93,
+              "high": 271.79,
+              "low": 253.81,
+              "close": 265.71,
+              "prevClose": 271.81,
+              "change": -6.1,
+              "changePct": -2.24,
+              "amplitude": 6.61,
+              "volume": 1084100,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "",
+              "name": "小型那斯達克100指數 2027/03",
+              "market": "",
+              "assetType": "stock",
+              "weight": 0.94,
+              "shares": 39
+            },
+            {
+              "code": "CRDO",
+              "name": "Credo",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 0.89,
+              "shares": 206374,
+              "open": 102.02,
+              "high": 102.82,
+              "low": 96.9,
+              "close": 100.83,
+              "prevClose": 102.41,
+              "change": -1.58,
+              "changePct": -1.54,
+              "amplitude": 5.78,
+              "volume": 6484700,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "TSEM",
+              "name": "Tower Semiconductor",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 0.78,
+              "shares": 124655,
+              "open": 146.0,
+              "high": 147.56,
+              "low": 141.43,
+              "close": 146.41,
+              "prevClose": 146.83,
+              "change": -0.42,
+              "changePct": -0.29,
+              "amplitude": 4.17,
+              "volume": 1427000,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            },
+            {
+              "code": "SITM",
+              "name": "SiTime",
+              "market": "US",
+              "assetType": "stock",
+              "weight": 0.74,
+              "shares": 99521,
+              "open": 176.44,
+              "high": 176.44,
+              "low": 167.32,
+              "close": 172.34,
+              "prevClose": 175.14,
+              "change": -2.8,
+              "changePct": -1.6,
+              "amplitude": 5.21,
+              "volume": 1393200,
+              "currency": "USD",
+              "quoteDate": "2026-12-21"
+            }
+          ]
         }
       ],
       "dividends": [
@@ -2309568,7 +2315645,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-22T17:35:09+08:00",
+        "fetchedAt": "2026-12-22T18:34:33+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",

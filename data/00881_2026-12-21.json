@@ -14,7 +14,13 @@
     "volume": 12360298.0,
     "quoteDate": "2026-12-21"
   },
-  "selfInstitutional": null,
+  "selfInstitutional": {
+    "foreign": 2988020,
+    "trust": 0,
+    "dealer": -985257,
+    "total": 2002763,
+    "date": "2026-12-21"
+  },
   "selfMargin": {
     "marginBuy": 37,
     "marginSell": 323,
@@ -48,11 +54,11 @@
       "volume": 28841692.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 6480117,
-        "trust": -2788631,
-        "dealer": 881056,
-        "total": 4572542,
-        "date": "2026-12-18"
+        "foreign": 6388746,
+        "trust": 583365,
+        "dealer": 1972371,
+        "total": 8944482,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 659,
@@ -87,11 +93,11 @@
       "volume": 9601713.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 1882992,
-        "trust": -742335,
-        "dealer": 32103,
-        "total": 1172760,
-        "date": "2026-12-18"
+        "foreign": 2062942,
+        "trust": -90426,
+        "dealer": 333495,
+        "total": 2306011,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 336,
@@ -126,11 +132,11 @@
       "volume": 33359668.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 2891897,
-        "trust": 13271665,
-        "dealer": 358469,
-        "total": 16522031,
-        "date": "2026-12-18"
+        "foreign": -3282728,
+        "trust": 10792803,
+        "dealer": 913665,
+        "total": 8423740,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 168,
@@ -165,11 +171,11 @@
       "volume": 13249157.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 1633010,
-        "trust": 170608,
-        "dealer": -11221,
-        "total": 1792397,
-        "date": "2026-12-18"
+        "foreign": 192883,
+        "trust": 1300071,
+        "dealer": 36647,
+        "total": 1529601,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 405,
@@ -204,11 +210,11 @@
       "volume": 5991948.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 914072,
-        "trust": 136354,
-        "dealer": -102008,
-        "total": 948418,
-        "date": "2026-12-18"
+        "foreign": 258509,
+        "trust": -314347,
+        "dealer": 43296,
+        "total": -12542,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 376,
@@ -243,11 +249,11 @@
       "volume": 22870317.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": -19456023,
-        "trust": 23235687,
-        "dealer": -85801,
-        "total": 3693863,
-        "date": "2026-12-18"
+        "foreign": -13308585,
+        "trust": 15910322,
+        "dealer": -335926,
+        "total": 2265811,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 209,
@@ -282,11 +288,11 @@
       "volume": 2737645.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": -90244,
-        "trust": 114862,
-        "dealer": -105754,
-        "total": -81136,
-        "date": "2026-12-18"
+        "foreign": -54116,
+        "trust": -79200,
+        "dealer": 3799,
+        "total": -129517,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 112,
@@ -321,11 +327,11 @@
       "volume": 2366738.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": -115684,
-        "trust": 363773,
-        "dealer": -79958,
-        "total": 168131,
-        "date": "2026-12-18"
+        "foreign": 133651,
+        "trust": -95137,
+        "dealer": 59267,
+        "total": 97781,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 98,
@@ -360,11 +366,11 @@
       "volume": 86133557.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": -32040581,
-        "trust": 28887927,
-        "dealer": -150083,
-        "total": -3302737,
-        "date": "2026-12-18"
+        "foreign": -15728680,
+        "trust": 27728678,
+        "dealer": 1597237,
+        "total": 13597235,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 2596,
@@ -399,11 +405,11 @@
       "volume": 28343649.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": -6601007,
-        "trust": 4553166,
-        "dealer": -387805,
-        "total": -2435646,
-        "date": "2026-12-18"
+        "foreign": 420337,
+        "trust": 87791,
+        "dealer": 187399,
+        "total": 695527,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 1275,
@@ -448,11 +454,11 @@
       "volume": 23832116.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 2019061,
-        "trust": 8808420,
-        "dealer": 123998,
-        "total": 10951479,
-        "date": "2026-12-18"
+        "foreign": -2804061,
+        "trust": 2839370,
+        "dealer": 262121,
+        "total": 297430,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 710,
@@ -487,11 +493,11 @@
       "volume": 546506.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": -144307,
-        "trust": 114490,
-        "dealer": -11200,
-        "total": -41017,
-        "date": "2026-12-18"
+        "foreign": 137011,
+        "trust": 35024,
+        "dealer": 16580,
+        "total": 188615,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 11,
@@ -526,11 +532,11 @@
       "volume": 9336606.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 4002908,
-        "trust": -3455050,
-        "dealer": 223366,
-        "total": 771224,
-        "date": "2026-12-18"
+        "foreign": 1490287,
+        "trust": -2620000,
+        "dealer": 160160,
+        "total": -969553,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 614,
@@ -565,11 +571,11 @@
       "volume": 2990194.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 698975,
-        "trust": -187271,
-        "dealer": 41320,
-        "total": 553024,
-        "date": "2026-12-18"
+        "foreign": 243491,
+        "trust": 127417,
+        "dealer": -13394,
+        "total": 357514,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 32,
@@ -604,11 +610,11 @@
       "volume": 1079366.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": -325941,
-        "trust": -21202,
-        "dealer": -25056,
-        "total": -372199,
-        "date": "2026-12-18"
+        "foreign": 304319,
+        "trust": 27123,
+        "dealer": 8991,
+        "total": 340433,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 43,
@@ -643,11 +649,11 @@
       "volume": 12036597.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 10299589,
-        "trust": -4087146,
-        "dealer": 467043,
-        "total": 6679486,
-        "date": "2026-12-18"
+        "foreign": 8143656,
+        "trust": -3258175,
+        "dealer": 245389,
+        "total": 5130870,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 15,
@@ -714,11 +720,11 @@
       "volume": 2683758.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 225330,
-        "trust": 143165,
-        "dealer": 196,
-        "total": 368691,
-        "date": "2026-12-18"
+        "foreign": 35738,
+        "trust": -202000,
+        "dealer": 45177,
+        "total": -121085,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 207,
@@ -753,11 +759,11 @@
       "volume": 2365485.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 547682,
-        "trust": -369661,
-        "dealer": 42212,
-        "total": 220233,
-        "date": "2026-12-18"
+        "foreign": 453440,
+        "trust": -130581,
+        "dealer": 165935,
+        "total": 488794,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 55,
@@ -792,11 +798,11 @@
       "volume": 6637920.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 3172189,
-        "trust": -3309928,
-        "dealer": 285719,
-        "total": 147980,
-        "date": "2026-12-18"
+        "foreign": 2477211,
+        "trust": -3010369,
+        "dealer": 78282,
+        "total": -454876,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 1,
@@ -831,11 +837,11 @@
       "volume": 2541847.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 219980,
-        "trust": -28996,
-        "dealer": -6680,
-        "total": 184304,
-        "date": "2026-12-18"
+        "foreign": 724492,
+        "trust": -665523,
+        "dealer": 32285,
+        "total": 91254,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 112,
@@ -870,11 +876,11 @@
       "volume": 20396470.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": -101714,
-        "trust": -3537473,
-        "dealer": 40497,
-        "total": -3598690,
-        "date": "2026-12-18"
+        "foreign": 4792278,
+        "trust": -3257784,
+        "dealer": 487427,
+        "total": 2021921,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 696,
@@ -909,11 +915,11 @@
       "volume": 13816923.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 259828,
-        "trust": -451522,
-        "dealer": -88585,
-        "total": -280279,
-        "date": "2026-12-18"
+        "foreign": 2106566,
+        "trust": -1276978,
+        "dealer": 131057,
+        "total": 960645,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 488,
@@ -948,11 +954,11 @@
       "volume": 17643060.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 32876529,
-        "trust": -31789819,
-        "dealer": -372259,
-        "total": 714451,
-        "date": "2026-12-18"
+        "foreign": -5255688,
+        "trust": 5439426,
+        "dealer": 365763,
+        "total": 549501,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 661,
@@ -987,11 +993,11 @@
       "volume": 51169225.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": -2387670,
-        "trust": 1669156,
-        "dealer": 4890,
-        "total": -713624,
-        "date": "2026-12-18"
+        "foreign": -8122131,
+        "trust": -3467179,
+        "dealer": -2100590,
+        "total": -13689900,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 3134,
@@ -1026,11 +1032,11 @@
       "volume": 46153920.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": -811142,
-        "trust": -345,
-        "dealer": -1674013,
-        "total": -2485500,
-        "date": "2026-12-18"
+        "foreign": 12344610,
+        "trust": 45895,
+        "dealer": 2322081,
+        "total": 14712586,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 2778,
@@ -1129,11 +1135,11 @@
       "volume": 21853786.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": 5170437,
-        "trust": -5537027,
-        "dealer": -45573,
-        "total": -412163,
-        "date": "2026-12-18"
+        "foreign": 1580620,
+        "trust": -520000,
+        "dealer": -101478,
+        "total": 959142,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 548,
@@ -1168,11 +1174,11 @@
       "volume": 3457509.0,
       "quoteDate": "2026-12-21",
       "inst": {
-        "foreign": -136176,
-        "trust": -124734,
-        "dealer": 75696,
-        "total": -185214,
-        "date": "2026-12-18"
+        "foreign": 541306,
+        "trust": -761346,
+        "dealer": 118589,
+        "total": -101451,
+        "date": "2026-12-21"
       },
       "margin": {
         "marginBuy": 335,
