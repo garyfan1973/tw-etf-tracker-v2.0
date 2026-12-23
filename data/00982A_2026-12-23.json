@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "fetched_at": "2026-12-23T17:30:51+08:00",
+  "fetched_at": "2026-12-23T18:31:42+08:00",
   "count": 55,
   "self": {
     "open": 15.86,
@@ -109,7 +109,7 @@
       "change": -80.0,
       "changePct": -3.73,
       "amplitude": 3.5,
-      "volume": 25865548.0,
+      "volume": 26016548.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": -3433843,
@@ -368,7 +368,7 @@
       "change": -230.0,
       "changePct": -9.81,
       "amplitude": 10.23,
-      "volume": 2755010.0,
+      "volume": 2784010.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": 627923,
@@ -595,7 +595,7 @@
       "change": -33.5,
       "changePct": -9.99,
       "amplitude": 10.43,
-      "volume": 2906887.0,
+      "volume": 2980887.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": 354816,
@@ -634,7 +634,7 @@
       "change": -5.0,
       "changePct": -0.61,
       "amplitude": 5.87,
-      "volume": 6601603.0,
+      "volume": 6631603.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": -526502,
@@ -673,7 +673,7 @@
       "change": -4.5,
       "changePct": -3.04,
       "amplitude": 4.39,
-      "volume": 16577837.0,
+      "volume": 16701837.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": -252117,
@@ -1535,7 +1535,7 @@
       "change": -465.0,
       "changePct": -9.97,
       "amplitude": 10.18,
-      "volume": 3112084.0,
+      "volume": 3154084.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": 139578,
@@ -1847,7 +1847,7 @@
       "change": -670.0,
       "changePct": -10.0,
       "amplitude": 10.0,
-      "volume": 2153281.0,
+      "volume": 2179281.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": 411195,
@@ -2067,7 +2067,7 @@
       "change": -80.0,
       "changePct": -4.92,
       "amplitude": 6.15,
-      "volume": 6623249.0,
+      "volume": 6675249.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": -2473105,

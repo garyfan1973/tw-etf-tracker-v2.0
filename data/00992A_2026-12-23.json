@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "fetched_at": "2026-12-23T17:31:07+08:00",
+  "fetched_at": "2026-12-23T18:31:59+08:00",
   "count": 42,
   "self": {
     "open": 11.59,
@@ -38,7 +38,7 @@
       "change": -80.0,
       "changePct": -3.73,
       "amplitude": 3.5,
-      "volume": 25865548.0,
+      "volume": 26016548.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": -3433843,
@@ -77,7 +77,7 @@
       "change": -165.0,
       "changePct": -9.94,
       "amplitude": 6.02,
-      "volume": 7121729.0,
+      "volume": 7176729.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": 1065494,
@@ -155,7 +155,7 @@
       "change": -230.0,
       "changePct": -9.81,
       "amplitude": 10.23,
-      "volume": 2755010.0,
+      "volume": 2784010.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": 627923,
@@ -311,7 +311,7 @@
       "change": -465.0,
       "changePct": -9.97,
       "amplitude": 10.18,
-      "volume": 3112084.0,
+      "volume": 3154084.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": 139578,
@@ -350,7 +350,7 @@
       "change": -670.0,
       "changePct": -10.0,
       "amplitude": 10.0,
-      "volume": 2153281.0,
+      "volume": 2179281.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": 411195,
@@ -389,7 +389,7 @@
       "change": -54.0,
       "changePct": -9.22,
       "amplitude": 10.41,
-      "volume": 31397080.0,
+      "volume": 31429080.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": 5907547,
@@ -673,7 +673,7 @@
       "change": -80.0,
       "changePct": -4.92,
       "amplitude": 6.15,
-      "volume": 6623249.0,
+      "volume": 6675249.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": -2473105,
@@ -712,7 +712,7 @@
       "change": -465.0,
       "changePct": -9.4,
       "amplitude": 7.99,
-      "volume": 1257133.0,
+      "volume": 1261133.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": 316986,
@@ -1017,7 +1017,7 @@
       "change": -5.0,
       "changePct": -0.61,
       "amplitude": 5.87,
-      "volume": 6601603.0,
+      "volume": 6631603.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": -526502,
@@ -1056,7 +1056,7 @@
       "change": -4.5,
       "changePct": -3.04,
       "amplitude": 4.39,
-      "volume": 16577837.0,
+      "volume": 16701837.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": -252117,
@@ -1095,7 +1095,7 @@
       "change": -21.0,
       "changePct": -9.86,
       "amplitude": 9.39,
-      "volume": 6345930.0,
+      "volume": 6510930.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": -238567,
@@ -1432,7 +1432,7 @@
       "change": -12.0,
       "changePct": -4.16,
       "amplitude": 9.53,
-      "volume": 49318427.0,
+      "volume": 49319427.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": -10913387,
@@ -1471,7 +1471,7 @@
       "change": -9.0,
       "changePct": -1.14,
       "amplitude": 2.53,
-      "volume": 2396262.0,
+      "volume": 2407262.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": 227620,
@@ -1581,7 +1581,7 @@
       "change": -4.0,
       "changePct": -3.85,
       "amplitude": 6.25,
-      "volume": 52232795.0,
+      "volume": 52632795.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": -3614846,

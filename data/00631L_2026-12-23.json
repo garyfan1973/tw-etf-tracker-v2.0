@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "fetched_at": "2026-12-23T17:31:30+08:00",
+  "fetched_at": "2026-12-23T18:32:28+08:00",
   "count": 4,
   "self": {
     "open": 23.99,
@@ -48,7 +48,7 @@
       "change": -80.0,
       "changePct": -3.73,
       "amplitude": 3.5,
-      "volume": 25865548.0,
+      "volume": 26016548.0,
       "quoteDate": "2026-12-23",
       "inst": {
         "foreign": -3433843,
