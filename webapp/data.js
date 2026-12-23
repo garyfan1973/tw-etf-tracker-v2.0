@@ -1,5 +1,5 @@
 window.DATA = {
-  "generated_at": "2026-12-23T19:33:29+08:00",
+  "generated_at": "2026-12-23T20:32:23+08:00",
   "etfs": {
     "00981A": {
       "name": "主動統一台股增長",
@@ -186307,7 +186307,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-23T19:30:51+08:00",
+          "fetched_at": "2026-12-23T20:30:35+08:00",
           "count": 53,
           "self": {
             "open": 19.93,
@@ -186348,10 +186348,10 @@ window.DATA = {
               "volume": 26016548.0,
               "quoteDate": "2026-12-23",
               "inst": {
-                "foreign": -3433843,
+                "foreign": -3410843,
                 "trust": -66728,
                 "dealer": 437845,
-                "total": -3062726,
+                "total": -3039726,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -186388,9 +186388,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -53565,
-                "trust": -639961,
+                "trust": -638301,
                 "dealer": -27850,
-                "total": -721376,
+                "total": -719716,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -186427,9 +186427,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 627923,
-                "trust": -507907,
+                "trust": -512907,
                 "dealer": 64135,
-                "total": 184151,
+                "total": 179151,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -186466,9 +186466,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 936378,
-                "trust": -429308,
+                "trust": -623308,
                 "dealer": -37343,
-                "total": 469727,
+                "total": 275727,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -186505,9 +186505,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 358006,
-                "trust": -3125390,
+                "trust": -3148390,
                 "dealer": -54287,
-                "total": -2821671,
+                "total": -2844671,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -186544,9 +186544,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 1065494,
-                "trust": -1733940,
+                "trust": -1853940,
                 "dealer": -48182,
-                "total": -716628,
+                "total": -836628,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -186632,9 +186632,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 5907547,
-                "trust": -1651363,
+                "trust": -3417363,
                 "dealer": 179957,
-                "total": 4436141,
+                "total": 2670141,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -186820,9 +186820,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -2473105,
-                "trust": 3609272,
+                "trust": 3435272,
                 "dealer": -226117,
-                "total": 910050,
+                "total": 736050,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -187345,9 +187345,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 110097486,
-                "trust": -133146457,
+                "trust": -133073457,
                 "dealer": 1397525,
-                "total": -21651446,
+                "total": -21578446,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -188129,9 +188129,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 474640,
-                "trust": -5000,
+                "trust": -370400,
                 "dealer": -19245,
-                "total": 450395,
+                "total": 84995,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -188342,7 +188342,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:23+08:00",
+        "fetchedAt": "2026-12-23T20:31:44+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -396781,7 +396781,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-23T19:30:52+08:00",
+          "fetched_at": "2026-12-23T20:30:35+08:00",
           "count": 55,
           "self": {
             "open": 15.86,
@@ -396855,9 +396855,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -53565,
-                "trust": -639961,
+                "trust": -638301,
                 "dealer": -27850,
-                "total": -721376,
+                "total": -719716,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -396893,10 +396893,10 @@ window.DATA = {
               "volume": 26016548.0,
               "quoteDate": "2026-12-23",
               "inst": {
-                "foreign": -3433843,
+                "foreign": -3410843,
                 "trust": -66728,
                 "dealer": 437845,
-                "total": -3062726,
+                "total": -3039726,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -397043,9 +397043,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 936378,
-                "trust": -429308,
+                "trust": -623308,
                 "dealer": -37343,
-                "total": 469727,
+                "total": 275727,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -397153,9 +397153,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 627923,
-                "trust": -507907,
+                "trust": -512907,
                 "dealer": 64135,
-                "total": 184151,
+                "total": 179151,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -397192,9 +397192,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 358006,
-                "trust": -3125390,
+                "trust": -3148390,
                 "dealer": -54287,
-                "total": -2821671,
+                "total": -2844671,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -397990,9 +397990,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -1311872,
-                "trust": 5120000,
+                "trust": 6605000,
                 "dealer": 51964,
-                "total": 3860092,
+                "total": 5345092,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -398029,9 +398029,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -99669,
-                "trust": 0,
+                "trust": 276000,
                 "dealer": 15197,
-                "total": -84472,
+                "total": 191528,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -398320,9 +398320,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 139578,
-                "trust": -41000,
+                "trust": -108000,
                 "dealer": -64733,
-                "total": 33845,
+                "total": -33155,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -398476,9 +398476,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 998378,
-                "trust": 359296,
+                "trust": 771296,
                 "dealer": 33267,
-                "total": 1390941,
+                "total": 1802941,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -398852,9 +398852,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -2473105,
-                "trust": 3609272,
+                "trust": 3435272,
                 "dealer": -226117,
-                "total": 910050,
+                "total": 736050,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -398931,7 +398931,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:23+08:00",
+        "fetchedAt": "2026-12-23T20:31:45+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -496701,7 +496701,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-22",
-          "fetched_at": "2026-12-23T19:31:08+08:00",
+          "fetched_at": "2026-12-23T20:30:47+08:00",
           "count": 33,
           "self": {
             "open": 13.59,
@@ -497459,7 +497459,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:24+08:00",
+        "fetchedAt": "2026-12-23T20:31:53+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -650914,7 +650914,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-23T19:31:09+08:00",
+          "fetched_at": "2026-12-23T20:30:47+08:00",
           "count": 42,
           "self": {
             "open": 11.59,
@@ -650955,10 +650955,10 @@ window.DATA = {
               "volume": 26016548.0,
               "quoteDate": "2026-12-23",
               "inst": {
-                "foreign": -3433843,
+                "foreign": -3410843,
                 "trust": -66728,
                 "dealer": 437845,
-                "total": -3062726,
+                "total": -3039726,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -650995,9 +650995,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 1065494,
-                "trust": -1733940,
+                "trust": -1853940,
                 "dealer": -48182,
-                "total": -716628,
+                "total": -836628,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -651073,9 +651073,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 627923,
-                "trust": -507907,
+                "trust": -512907,
                 "dealer": 64135,
-                "total": 184151,
+                "total": 179151,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -651112,9 +651112,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 936378,
-                "trust": -429308,
+                "trust": -623308,
                 "dealer": -37343,
-                "total": 469727,
+                "total": 275727,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -651151,9 +651151,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -53565,
-                "trust": -639961,
+                "trust": -638301,
                 "dealer": -27850,
-                "total": -721376,
+                "total": -719716,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -651229,9 +651229,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 139578,
-                "trust": -41000,
+                "trust": -108000,
                 "dealer": -64733,
-                "total": 33845,
+                "total": -33155,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -651307,9 +651307,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 5907547,
-                "trust": -1651363,
+                "trust": -3417363,
                 "dealer": 179957,
-                "total": 4436141,
+                "total": 2670141,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -651488,9 +651488,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 27223038,
-                "trust": -24152794,
+                "trust": -24194794,
                 "dealer": 815277,
-                "total": 3885521,
+                "total": 3843521,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -651591,9 +651591,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -2473105,
-                "trust": 3609272,
+                "trust": 3435272,
                 "dealer": -226117,
-                "total": 910050,
+                "total": 736050,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -651669,9 +651669,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 474640,
-                "trust": -5000,
+                "trust": -370400,
                 "dealer": -19245,
-                "total": 450395,
+                "total": 84995,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -651747,9 +651747,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 2072465,
-                "trust": -1500972,
+                "trust": -1815972,
                 "dealer": -78350,
-                "total": 493143,
+                "total": 178143,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -651825,9 +651825,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 2631363,
-                "trust": -550000,
+                "trust": -2238000,
                 "dealer": 213186,
-                "total": 2294549,
+                "total": 606549,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -651896,9 +651896,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 358006,
-                "trust": -3125390,
+                "trust": -3148390,
                 "dealer": -54287,
-                "total": -2821671,
+                "total": -2844671,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -652549,7 +652549,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:24+08:00",
+        "fetchedAt": "2026-12-23T20:31:55+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -839974,7 +839974,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-23T19:31:09+08:00",
+          "fetched_at": "2026-12-23T20:30:47+08:00",
           "count": 56,
           "self": {
             "open": 10.61,
@@ -840015,10 +840015,10 @@ window.DATA = {
               "volume": 26016548.0,
               "quoteDate": "2026-12-23",
               "inst": {
-                "foreign": -3433843,
+                "foreign": -3410843,
                 "trust": -66728,
                 "dealer": 437845,
-                "total": -3062726,
+                "total": -3039726,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -840055,9 +840055,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -53565,
-                "trust": -639961,
+                "trust": -638301,
                 "dealer": -27850,
-                "total": -721376,
+                "total": -719716,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -840094,9 +840094,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 936378,
-                "trust": -429308,
+                "trust": -623308,
                 "dealer": -37343,
-                "total": 469727,
+                "total": 275727,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -840133,9 +840133,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 627923,
-                "trust": -507907,
+                "trust": -512907,
                 "dealer": 64135,
-                "total": 184151,
+                "total": 179151,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -840250,9 +840250,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 139578,
-                "trust": -41000,
+                "trust": -108000,
                 "dealer": -64733,
-                "total": 33845,
+                "total": -33155,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -840392,9 +840392,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 1065494,
-                "trust": -1733940,
+                "trust": -1853940,
                 "dealer": -48182,
-                "total": -716628,
+                "total": -836628,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -840658,9 +840658,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 358006,
-                "trust": -3125390,
+                "trust": -3148390,
                 "dealer": -54287,
-                "total": -2821671,
+                "total": -2844671,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -840697,9 +840697,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 5907547,
-                "trust": -1651363,
+                "trust": -3417363,
                 "dealer": 179957,
-                "total": 4436141,
+                "total": 2670141,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -840924,9 +840924,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -2473105,
-                "trust": 3609272,
+                "trust": 3435272,
                 "dealer": -226117,
-                "total": 910050,
+                "total": 736050,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -841183,9 +841183,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 110097486,
-                "trust": -133146457,
+                "trust": -133073457,
                 "dealer": 1397525,
-                "total": -21651446,
+                "total": -21578446,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -841624,9 +841624,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 2631363,
-                "trust": -550000,
+                "trust": -2238000,
                 "dealer": 213186,
-                "total": 2294549,
+                "total": 606549,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -842078,9 +842078,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 27223038,
-                "trust": -24152794,
+                "trust": -24194794,
                 "dealer": 815277,
-                "total": 3885521,
+                "total": 3843521,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -842163,7 +842163,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:24+08:00",
+        "fetchedAt": "2026-12-23T20:31:56+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -1035926,7 +1035926,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-23T19:31:09+08:00",
+          "fetched_at": "2026-12-23T20:30:48+08:00",
           "count": 52,
           "self": {
             "open": 89.95,
@@ -1035967,10 +1035967,10 @@ window.DATA = {
               "volume": 26016548.0,
               "quoteDate": "2026-12-23",
               "inst": {
-                "foreign": -3433843,
+                "foreign": -3410843,
                 "trust": -66728,
                 "dealer": 437845,
-                "total": -3062726,
+                "total": -3039726,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1036007,9 +1036007,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -53565,
-                "trust": -639961,
+                "trust": -638301,
                 "dealer": -27850,
-                "total": -721376,
+                "total": -719716,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1036124,9 +1036124,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 358006,
-                "trust": -3125390,
+                "trust": -3148390,
                 "dealer": -54287,
-                "total": -2821671,
+                "total": -2844671,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1036202,9 +1036202,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 110097486,
-                "trust": -133146457,
+                "trust": -133073457,
                 "dealer": 1397525,
-                "total": -21651446,
+                "total": -21578446,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1036280,9 +1036280,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 27223038,
-                "trust": -24152794,
+                "trust": -24194794,
                 "dealer": 815277,
-                "total": 3885521,
+                "total": 3843521,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1036358,9 +1036358,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 936378,
-                "trust": -429308,
+                "trust": -623308,
                 "dealer": -37343,
-                "total": 469727,
+                "total": 275727,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1036436,9 +1036436,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 1065494,
-                "trust": -1733940,
+                "trust": -1853940,
                 "dealer": -48182,
-                "total": -716628,
+                "total": -836628,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1036514,9 +1036514,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 5907547,
-                "trust": -1651363,
+                "trust": -3417363,
                 "dealer": 179957,
-                "total": 4436141,
+                "total": 2670141,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1036553,9 +1036553,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 627923,
-                "trust": -507907,
+                "trust": -512907,
                 "dealer": 64135,
-                "total": 184151,
+                "total": 179151,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1036865,9 +1036865,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -2473105,
-                "trust": 3609272,
+                "trust": 3435272,
                 "dealer": -226117,
-                "total": 910050,
+                "total": 736050,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1036943,9 +1036943,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 998378,
-                "trust": 359296,
+                "trust": 771296,
                 "dealer": 33267,
-                "total": 1390941,
+                "total": 1802941,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1036982,9 +1036982,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 7763701,
-                "trust": -7480098,
+                "trust": -7198098,
                 "dealer": 796364,
-                "total": 1079967,
+                "total": 1361967,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1037850,9 +1037850,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 2072465,
-                "trust": -1500972,
+                "trust": -1815972,
                 "dealer": -78350,
-                "total": 493143,
+                "total": 178143,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1037963,7 +1037963,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:25+08:00",
+        "fetchedAt": "2026-12-23T20:31:58+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -1314333,7 +1314333,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-23T19:31:10+08:00",
+          "fetched_at": "2026-12-23T20:30:48+08:00",
           "count": 75,
           "self": {
             "open": 52.6,
@@ -1314374,10 +1314374,10 @@ window.DATA = {
               "volume": 26016548.0,
               "quoteDate": "2026-12-23",
               "inst": {
-                "foreign": -3433843,
+                "foreign": -3410843,
                 "trust": -66728,
                 "dealer": 437845,
-                "total": -3062726,
+                "total": -3039726,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1314414,9 +1314414,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -53565,
-                "trust": -639961,
+                "trust": -638301,
                 "dealer": -27850,
-                "total": -721376,
+                "total": -719716,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1314492,9 +1314492,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 358006,
-                "trust": -3125390,
+                "trust": -3148390,
                 "dealer": -54287,
-                "total": -2821671,
+                "total": -2844671,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1314570,9 +1314570,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 936378,
-                "trust": -429308,
+                "trust": -623308,
                 "dealer": -37343,
-                "total": 469727,
+                "total": 275727,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1314648,9 +1314648,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 5907547,
-                "trust": -1651363,
+                "trust": -3417363,
                 "dealer": 179957,
-                "total": 4436141,
+                "total": 2670141,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1314687,9 +1314687,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 627923,
-                "trust": -507907,
+                "trust": -512907,
                 "dealer": 64135,
-                "total": 184151,
+                "total": 179151,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1314843,9 +1314843,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -2473105,
-                "trust": 3609272,
+                "trust": 3435272,
                 "dealer": -226117,
-                "total": 910050,
+                "total": 736050,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1314921,9 +1314921,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 3090441,
-                "trust": -1306000,
+                "trust": -810000,
                 "dealer": -26710,
-                "total": 1757731,
+                "total": 2253731,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1315165,9 +1315165,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 139578,
-                "trust": -41000,
+                "trust": -108000,
                 "dealer": -64733,
-                "total": 33845,
+                "total": -33155,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1315906,9 +1315906,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 2631363,
-                "trust": -550000,
+                "trust": -2238000,
                 "dealer": 213186,
-                "total": 2294549,
+                "total": 606549,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1315984,9 +1315984,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 2072465,
-                "trust": -1500972,
+                "trust": -1815972,
                 "dealer": -78350,
-                "total": 493143,
+                "total": 178143,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1316618,9 +1316618,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -1311872,
-                "trust": 5120000,
+                "trust": 6605000,
                 "dealer": 51964,
-                "total": 3860092,
+                "total": 5345092,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1316657,9 +1316657,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 112743,
-                "trust": 87000,
+                "trust": -53000,
                 "dealer": -58665,
-                "total": 141078,
+                "total": 1078,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1317253,7 +1317253,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:25+08:00",
+        "fetchedAt": "2026-12-23T20:31:59+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -1510603,7 +1510603,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-23T19:31:10+08:00",
+          "fetched_at": "2026-12-23T20:30:48+08:00",
           "count": 56,
           "self": {
             "open": 45.25,
@@ -1510684,9 +1510684,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 27223038,
-                "trust": -24152794,
+                "trust": -24194794,
                 "dealer": 815277,
-                "total": 3885521,
+                "total": 3843521,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1510918,9 +1510918,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 110097486,
-                "trust": -133146457,
+                "trust": -133073457,
                 "dealer": 1397525,
-                "total": -21651446,
+                "total": -21578446,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1510957,9 +1510957,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -2473105,
-                "trust": 3609272,
+                "trust": 3435272,
                 "dealer": -226117,
-                "total": 910050,
+                "total": 736050,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1510996,9 +1510996,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 3090441,
-                "trust": -1306000,
+                "trust": -810000,
                 "dealer": -26710,
-                "total": 1757731,
+                "total": 2253731,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1511347,9 +1511347,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 7763701,
-                "trust": -7480098,
+                "trust": -7198098,
                 "dealer": 796364,
-                "total": 1079967,
+                "total": 1361967,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1512683,9 +1512683,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -53565,
-                "trust": -639961,
+                "trust": -638301,
                 "dealer": -27850,
-                "total": -721376,
+                "total": -719716,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1512722,9 +1512722,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 358006,
-                "trust": -3125390,
+                "trust": -3148390,
                 "dealer": -54287,
-                "total": -2821671,
+                "total": -2844671,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1512853,7 +1512853,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:26+08:00",
+        "fetchedAt": "2026-12-23T20:32:01+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -1628028,7 +1628028,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-23T19:31:10+08:00",
+          "fetched_at": "2026-12-23T20:30:48+08:00",
           "count": 31,
           "self": {
             "open": 28.0,
@@ -1628109,9 +1628109,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 110097486,
-                "trust": -133146457,
+                "trust": -133073457,
                 "dealer": 1397525,
-                "total": -21651446,
+                "total": -21578446,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1628304,9 +1628304,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -53565,
-                "trust": -639961,
+                "trust": -638301,
                 "dealer": -27850,
-                "total": -721376,
+                "total": -719716,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1628382,9 +1628382,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 3090441,
-                "trust": -1306000,
+                "trust": -810000,
                 "dealer": -26710,
-                "total": 1757731,
+                "total": 2253731,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1628538,9 +1628538,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 358006,
-                "trust": -3125390,
+                "trust": -3148390,
                 "dealer": -54287,
-                "total": -2821671,
+                "total": -2844671,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1629290,7 +1629290,7 @@ window.DATA = {
           "公司治理及ESG"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:26+08:00",
+        "fetchedAt": "2026-12-23T20:32:02+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -1745248,7 +1745248,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-23T19:31:10+08:00",
+          "fetched_at": "2026-12-23T20:30:49+08:00",
           "count": 31,
           "self": {
             "open": 37.84,
@@ -1745289,10 +1745289,10 @@ window.DATA = {
               "volume": 26016548.0,
               "quoteDate": "2026-12-23",
               "inst": {
-                "foreign": -3433843,
+                "foreign": -3410843,
                 "trust": -66728,
                 "dealer": 437845,
-                "total": -3062726,
+                "total": -3039726,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1745329,9 +1745329,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -53565,
-                "trust": -639961,
+                "trust": -638301,
                 "dealer": -27850,
-                "total": -721376,
+                "total": -719716,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1745485,9 +1745485,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 1065494,
-                "trust": -1733940,
+                "trust": -1853940,
                 "dealer": -48182,
-                "total": -716628,
+                "total": -836628,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1745524,9 +1745524,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 936378,
-                "trust": -429308,
+                "trust": -623308,
                 "dealer": -37343,
-                "total": 469727,
+                "total": 275727,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1745563,9 +1745563,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 627923,
-                "trust": -507907,
+                "trust": -512907,
                 "dealer": 64135,
-                "total": 184151,
+                "total": 179151,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1745690,9 +1745690,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 5907547,
-                "trust": -1651363,
+                "trust": -3417363,
                 "dealer": 179957,
-                "total": 4436141,
+                "total": 2670141,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1745729,9 +1745729,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 3090441,
-                "trust": -1306000,
+                "trust": -810000,
                 "dealer": -26710,
-                "total": 1757731,
+                "total": 2253731,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1746371,9 +1746371,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 2631363,
-                "trust": -550000,
+                "trust": -2238000,
                 "dealer": 213186,
-                "total": 2294549,
+                "total": 606549,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1746410,9 +1746410,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 2072465,
-                "trust": -1500972,
+                "trust": -1815972,
                 "dealer": -78350,
-                "total": 493143,
+                "total": 178143,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1746481,7 +1746481,7 @@ window.DATA = {
           "科技主題型"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:27+08:00",
+        "fetchedAt": "2026-12-23T20:32:09+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -1901645,7 +1901645,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-23T19:31:10+08:00",
+          "fetched_at": "2026-12-23T20:30:49+08:00",
           "count": 49,
           "self": {
             "open": 26.15,
@@ -1901921,9 +1901921,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 7763701,
-                "trust": -7480098,
+                "trust": -7198098,
                 "dealer": 796364,
-                "total": 1079967,
+                "total": 1361967,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1902038,9 +1902038,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 110097486,
-                "trust": -133146457,
+                "trust": -133073457,
                 "dealer": 1397525,
-                "total": -21651446,
+                "total": -21578446,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1902351,9 +1902351,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -1311872,
-                "trust": 5120000,
+                "trust": 6605000,
                 "dealer": 51964,
-                "total": 3860092,
+                "total": 5345092,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1902585,9 +1902585,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 3090441,
-                "trust": -1306000,
+                "trust": -810000,
                 "dealer": -26710,
-                "total": 1757731,
+                "total": 2253731,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1903007,9 +1903007,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -776249,
-                "trust": 3931000,
+                "trust": 4118000,
                 "dealer": -109208,
-                "total": 3045543,
+                "total": 3232543,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -1903599,7 +1903599,7 @@ window.DATA = {
           "高股息"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:27+08:00",
+        "fetchedAt": "2026-12-23T20:32:12+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -2092797,7 +2092797,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-23T19:31:11+08:00",
+          "fetched_at": "2026-12-23T20:30:49+08:00",
           "count": 51,
           "self": {
             "open": 32.89,
@@ -2092838,10 +2092838,10 @@ window.DATA = {
               "volume": 26016548.0,
               "quoteDate": "2026-12-23",
               "inst": {
-                "foreign": -3433843,
+                "foreign": -3410843,
                 "trust": -66728,
                 "dealer": 437845,
-                "total": -3062726,
+                "total": -3039726,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2092878,9 +2092878,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -53565,
-                "trust": -639961,
+                "trust": -638301,
                 "dealer": -27850,
-                "total": -721376,
+                "total": -719716,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2092995,9 +2092995,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 358006,
-                "trust": -3125390,
+                "trust": -3148390,
                 "dealer": -54287,
-                "total": -2821671,
+                "total": -2844671,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2093151,9 +2093151,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 936378,
-                "trust": -429308,
+                "trust": -623308,
                 "dealer": -37343,
-                "total": 469727,
+                "total": 275727,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2093190,9 +2093190,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 110097486,
-                "trust": -133146457,
+                "trust": -133073457,
                 "dealer": 1397525,
-                "total": -21651446,
+                "total": -21578446,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2093268,9 +2093268,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -2473105,
-                "trust": 3609272,
+                "trust": 3435272,
                 "dealer": -226117,
-                "total": 910050,
+                "total": 736050,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2093307,9 +2093307,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 627923,
-                "trust": -507907,
+                "trust": -512907,
                 "dealer": 64135,
-                "total": 184151,
+                "total": 179151,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2093346,9 +2093346,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 1065494,
-                "trust": -1733940,
+                "trust": -1853940,
                 "dealer": -48182,
-                "total": -716628,
+                "total": -836628,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2093502,9 +2093502,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 27223038,
-                "trust": -24152794,
+                "trust": -24194794,
                 "dealer": 815277,
-                "total": 3885521,
+                "total": 3843521,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2093580,9 +2093580,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 7763701,
-                "trust": -7480098,
+                "trust": -7198098,
                 "dealer": 796364,
-                "total": 1079967,
+                "total": 1361967,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2093746,9 +2093746,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 3090441,
-                "trust": -1306000,
+                "trust": -810000,
                 "dealer": -26710,
-                "total": 1757731,
+                "total": 2253731,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2093785,9 +2093785,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 5907547,
-                "trust": -1651363,
+                "trust": -3417363,
                 "dealer": 179957,
-                "total": 4436141,
+                "total": 2670141,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2093863,9 +2093863,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 998378,
-                "trust": 359296,
+                "trust": 771296,
                 "dealer": 33267,
-                "total": 1390941,
+                "total": 1802941,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2094097,9 +2094097,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 139578,
-                "trust": -41000,
+                "trust": -108000,
                 "dealer": -64733,
-                "total": 33845,
+                "total": -33155,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2094810,7 +2094810,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:27+08:00",
+        "fetchedAt": "2026-12-23T20:32:18+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -2281078,7 +2281078,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-23T19:31:18+08:00",
+          "fetched_at": "2026-12-23T20:30:56+08:00",
           "count": 51,
           "self": {
             "open": 203.4,
@@ -2281119,10 +2281119,10 @@ window.DATA = {
               "volume": 26016548.0,
               "quoteDate": "2026-12-23",
               "inst": {
-                "foreign": -3433843,
+                "foreign": -3410843,
                 "trust": -66728,
                 "dealer": 437845,
-                "total": -3062726,
+                "total": -3039726,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2281159,9 +2281159,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -53565,
-                "trust": -639961,
+                "trust": -638301,
                 "dealer": -27850,
-                "total": -721376,
+                "total": -719716,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2281276,9 +2281276,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 358006,
-                "trust": -3125390,
+                "trust": -3148390,
                 "dealer": -54287,
-                "total": -2821671,
+                "total": -2844671,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2281354,9 +2281354,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 110097486,
-                "trust": -133146457,
+                "trust": -133073457,
                 "dealer": 1397525,
-                "total": -21651446,
+                "total": -21578446,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2281432,9 +2281432,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 27223038,
-                "trust": -24152794,
+                "trust": -24194794,
                 "dealer": 815277,
-                "total": 3885521,
+                "total": 3843521,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2281510,9 +2281510,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 936378,
-                "trust": -429308,
+                "trust": -623308,
                 "dealer": -37343,
-                "total": 469727,
+                "total": 275727,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2281588,9 +2281588,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 1065494,
-                "trust": -1733940,
+                "trust": -1853940,
                 "dealer": -48182,
-                "total": -716628,
+                "total": -836628,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2281666,9 +2281666,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 5907547,
-                "trust": -1651363,
+                "trust": -3417363,
                 "dealer": 179957,
-                "total": 4436141,
+                "total": 2670141,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2281705,9 +2281705,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 627923,
-                "trust": -507907,
+                "trust": -512907,
                 "dealer": 64135,
-                "total": 184151,
+                "total": 179151,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2282017,9 +2282017,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": -2473105,
-                "trust": 3609272,
+                "trust": 3435272,
                 "dealer": -226117,
-                "total": 910050,
+                "total": 736050,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2282095,9 +2282095,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 998378,
-                "trust": 359296,
+                "trust": 771296,
                 "dealer": 33267,
-                "total": 1390941,
+                "total": 1802941,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2282134,9 +2282134,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 7763701,
-                "trust": -7480098,
+                "trust": -7198098,
                 "dealer": 796364,
-                "total": 1079967,
+                "total": 1361967,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2283002,9 +2283002,9 @@ window.DATA = {
               "quoteDate": "2026-12-23",
               "inst": {
                 "foreign": 2072465,
-                "trust": -1500972,
+                "trust": -1815972,
                 "dealer": -78350,
-                "total": 493143,
+                "total": 178143,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2283105,7 +2283105,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:28+08:00",
+        "fetchedAt": "2026-12-23T20:32:21+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -2291575,7 +2291575,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-23T19:31:18+08:00",
+          "fetched_at": "2026-12-23T20:30:57+08:00",
           "count": 4,
           "self": {
             "open": 23.99,
@@ -2291626,10 +2291626,10 @@ window.DATA = {
               "volume": 26016548.0,
               "quoteDate": "2026-12-23",
               "inst": {
-                "foreign": -3433843,
+                "foreign": -3410843,
                 "trust": -66728,
                 "dealer": 437845,
-                "total": -3062726,
+                "total": -3039726,
                 "date": "2026-12-23"
               },
               "margin": {
@@ -2291682,7 +2291682,7 @@ window.DATA = {
           "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:29+08:00",
+        "fetchedAt": "2026-12-23T20:32:22+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
@@ -2350795,7 +2350795,7 @@ window.DATA = {
         },
         {
           "date": "2026-12-22",
-          "fetched_at": "2026-12-23T19:31:18+08:00",
+          "fetched_at": "2026-12-23T20:30:56+08:00",
           "count": 31,
           "self": {
             "open": 73.55,
@@ -2351436,11 +2351436,11 @@ window.DATA = {
         "fundSizeHundredMillion": 770.43,
         "beneficiaryTenThousands": 20.93,
         "tags": [
-          "大型權值",
-          "科技主題型"
+          "科技主題型",
+          "大型權值"
         ],
         "source": "TWSE ETF e添富",
-        "fetchedAt": "2026-12-23T19:33:28+08:00",
+        "fetchedAt": "2026-12-23T20:32:19+08:00",
         "navHistory": [
           {
             "date": "2026-11-09",
