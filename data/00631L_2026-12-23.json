@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-23",
+  "fetched_at": "2026-12-23T17:31:30+08:00",
+  "count": 4,
+  "self": {
+    "open": 23.99,
+    "high": 24.09,
+    "low": 22.3,
+    "close": 22.3,
+    "prevClose": 24.16,
+    "change": -1.86,
+    "changePct": -7.7,
+    "amplitude": 7.41,
+    "volume": 586902590.0,
+    "quoteDate": "2026-12-23"
+  },
+  "selfInstitutional": {
+    "foreign": -1413411,
+    "trust": 0,
+    "dealer": -71321281,
+    "total": -72734692,
+    "date": "2026-12-23"
+  },
+  "selfMargin": null,
+  "holdings": [
+    {
+      "code": "FITXN01",
+      "name": "臺股期貨 202701",
+      "market": "TF",
+      "assetType": "future",
+      "weight": 149.04,
+      "quantity": 51100.0,
+      "unit": "口",
+      "amount": null
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "market": "TW",
+      "assetType": "stock",
+      "weight": 35.3,
+      "shares": 43800000,
+      "open": 2125.0,
+      "high": 2135.0,
+      "low": 2060.0,
+      "close": 2065.0,
+      "prevClose": 2145.0,
+      "change": -80.0,
+      "changePct": -3.73,
+      "amplitude": 3.5,
+      "volume": 25865548.0,
+      "quoteDate": "2026-12-23",
+      "inst": {
+        "foreign": -3433843,
+        "trust": -66728,
+        "dealer": 437845,
+        "total": -3062726,
+        "date": "2026-12-23"
+      },
+      "margin": {
+        "marginBuy": 781,
+        "marginSell": 188,
+        "marginCashRedemption": 38,
+        "marginPrevBalance": 27413,
+        "marginBalance": 27968,
+        "shortBuy": 2,
+        "shortSell": 0,
+        "shortStockRedemption": 0,
+        "shortPrevBalance": 26,
+        "shortBalance": 24,
+        "offsetting": 0,
+        "date": "2026-12-22"
+      }
+    },
+    {
+      "code": "FICDFN01",
+      "name": "台積電期貨 202701",
+      "market": "TF",
+      "assetType": "future",
+      "weight": 9.14,
+      "quantity": 5650.0,
+      "unit": "口",
+      "amount": null
+    },
+    {
+      "code": "",
+      "name": "台灣50ETF股票期貨 202701",
+      "market": "",
+      "assetType": "future",
+      "weight": 6.81,
+      "quantity": 20000.0,
+      "unit": "口",
+      "amount": null
+    }
+  ]
+}
