@@ -1,1695 +1,1695 @@
 {
   "00400A": {
-    "date": "2026-12-18",
-    "totalHolders": 147121,
-    "totalShares": 2515140000,
+    "date": "2026-12-24",
+    "totalHolders": 146593,
+    "totalShares": 2498640000,
     "buckets": [
       {
         "label": "<1張",
-        "holders": 14480,
-        "shares": 4398415,
-        "peoplePct": 9.84,
+        "holders": 14341,
+        "shares": 4368984,
+        "peoplePct": 9.78,
         "holdingPct": 0.17
       },
       {
         "label": "1-5張",
-        "holders": 69003,
-        "shares": 170390532,
-        "peoplePct": 46.9,
-        "holdingPct": 6.77
+        "holders": 68779,
+        "shares": 169952045,
+        "peoplePct": 46.92,
+        "holdingPct": 6.8
       },
       {
         "label": "5-10張",
-        "holders": 23721,
-        "shares": 200480289,
-        "peoplePct": 16.12,
-        "holdingPct": 7.97
+        "holders": 23745,
+        "shares": 200615323,
+        "peoplePct": 16.2,
+        "holdingPct": 8.03
       },
       {
         "label": "10-15張",
-        "holders": 8927,
-        "shares": 115859738,
+        "holders": 8898,
+        "shares": 115468772,
         "peoplePct": 6.07,
-        "holdingPct": 4.61
+        "holdingPct": 4.62
       },
       {
         "label": "15-20張",
-        "holders": 8051,
-        "shares": 152472398,
+        "holders": 8016,
+        "shares": 151829803,
         "peoplePct": 5.47,
-        "holdingPct": 6.06
+        "holdingPct": 6.08
       },
       {
         "label": "20-30張",
-        "holders": 7389,
-        "shares": 194694896,
-        "peoplePct": 5.02,
-        "holdingPct": 7.74
+        "holders": 7390,
+        "shares": 194640831,
+        "peoplePct": 5.04,
+        "holdingPct": 7.79
       },
       {
         "label": "30-40張",
-        "holders": 3604,
-        "shares": 131019720,
-        "peoplePct": 2.45,
-        "holdingPct": 5.21
+        "holders": 3605,
+        "shares": 131008539,
+        "peoplePct": 2.46,
+        "holdingPct": 5.24
       },
       {
         "label": "40-50張",
-        "holders": 3178,
-        "shares": 151355014,
-        "peoplePct": 2.16,
-        "holdingPct": 6.02
+        "holders": 3155,
+        "shares": 150224929,
+        "peoplePct": 2.15,
+        "holdingPct": 6.01
       },
       {
         "label": "50-100張",
-        "holders": 5436,
-        "shares": 405594802,
-        "peoplePct": 3.69,
-        "holdingPct": 16.13
+        "holders": 5400,
+        "shares": 402501425,
+        "peoplePct": 3.68,
+        "holdingPct": 16.11
       },
       {
         "label": "100-200張",
-        "holders": 2302,
-        "shares": 326894057,
-        "peoplePct": 1.56,
-        "holdingPct": 13.0
+        "holders": 2251,
+        "shares": 319070136,
+        "peoplePct": 1.54,
+        "holdingPct": 12.77
       },
       {
         "label": "200-400張",
-        "holders": 716,
-        "shares": 199129038,
-        "peoplePct": 0.49,
-        "holdingPct": 7.92
+        "holders": 704,
+        "shares": 195427458,
+        "peoplePct": 0.48,
+        "holdingPct": 7.82
       },
       {
         "label": "400-600張",
-        "holders": 160,
-        "shares": 78248505,
+        "holders": 165,
+        "shares": 80479649,
         "peoplePct": 0.11,
-        "holdingPct": 3.11
+        "holdingPct": 3.22
       },
       {
         "label": "600-800張",
-        "holders": 56,
-        "shares": 38833261,
-        "peoplePct": 0.04,
-        "holdingPct": 1.54
+        "holders": 51,
+        "shares": 35453819,
+        "peoplePct": 0.03,
+        "holdingPct": 1.42
       },
       {
         "label": "800-1千張",
-        "holders": 29,
-        "shares": 27205324,
+        "holders": 27,
+        "shares": 25016615,
         "peoplePct": 0.02,
-        "holdingPct": 1.08
+        "holdingPct": 1.0
       },
       {
         "label": "1千張以上",
-        "holders": 69,
-        "shares": 318564011,
+        "holders": 66,
+        "shares": 322581672,
         "peoplePct": 0.05,
-        "holdingPct": 12.67
+        "holdingPct": 12.91
       }
     ],
     "source": "TDCC 集保戶股權分散表"
   },
   "0050": {
-    "date": "2026-12-18",
-    "totalHolders": 4173747,
-    "totalShares": 27059000000,
+    "date": "2026-12-24",
+    "totalHolders": 4172130,
+    "totalShares": 27099000000,
     "buckets": [
       {
         "label": "<1張",
-        "holders": 1653496,
-        "shares": 516057821,
-        "peoplePct": 39.62,
-        "holdingPct": 1.91
+        "holders": 1650023,
+        "shares": 515665388,
+        "peoplePct": 39.55,
+        "holdingPct": 1.9
       },
       {
         "label": "1-5張",
-        "holders": 1628016,
-        "shares": 3749839273,
-        "peoplePct": 39.01,
-        "holdingPct": 13.86
+        "holders": 1627969,
+        "shares": 3750109539,
+        "peoplePct": 39.02,
+        "holdingPct": 13.84
       },
       {
         "label": "5-10張",
-        "holders": 419479,
-        "shares": 3082512580,
-        "peoplePct": 10.05,
+        "holders": 420068,
+        "shares": 3086818218,
+        "peoplePct": 10.07,
         "holdingPct": 11.39
       },
       {
         "label": "10-15張",
-        "holders": 172374,
-        "shares": 2137061380,
-        "peoplePct": 4.13,
-        "holdingPct": 7.9
+        "holders": 172830,
+        "shares": 2142942100,
+        "peoplePct": 4.14,
+        "holdingPct": 7.91
       },
       {
         "label": "15-20張",
-        "holders": 93160,
-        "shares": 1645745794,
+        "holders": 93135,
+        "shares": 1645214019,
         "peoplePct": 2.23,
-        "holdingPct": 6.08
+        "holdingPct": 6.07
       },
       {
         "label": "20-30張",
-        "holders": 88949,
-        "shares": 2190252727,
-        "peoplePct": 2.13,
-        "holdingPct": 8.09
+        "holders": 89302,
+        "shares": 2198396164,
+        "peoplePct": 2.14,
+        "holdingPct": 8.11
       },
       {
         "label": "30-40張",
-        "holders": 41596,
-        "shares": 1451747783,
+        "holders": 41820,
+        "shares": 1459687597,
         "peoplePct": 1.0,
-        "holdingPct": 5.37
+        "holdingPct": 5.39
       },
       {
         "label": "40-50張",
-        "holders": 22922,
-        "shares": 1034622221,
+        "holders": 22969,
+        "shares": 1036766268,
         "peoplePct": 0.55,
-        "holdingPct": 3.82
+        "holdingPct": 3.83
       },
       {
         "label": "50-100張",
-        "holders": 37664,
-        "shares": 2576510685,
-        "peoplePct": 0.9,
-        "holdingPct": 9.52
+        "holders": 37859,
+        "shares": 2589773478,
+        "peoplePct": 0.91,
+        "holdingPct": 9.56
       },
       {
         "label": "100-200張",
-        "holders": 11948,
-        "shares": 1603423001,
+        "holders": 11975,
+        "shares": 1607034038,
         "peoplePct": 0.29,
         "holdingPct": 5.93
       },
       {
         "label": "200-400張",
-        "holders": 3034,
-        "shares": 811870207,
+        "holders": 3069,
+        "shares": 820717598,
         "peoplePct": 0.07,
-        "holdingPct": 3.0
+        "holdingPct": 3.03
       },
       {
         "label": "400-600張",
-        "holders": 567,
-        "shares": 274139928,
+        "holders": 560,
+        "shares": 270946076,
         "peoplePct": 0.01,
-        "holdingPct": 1.01
+        "holdingPct": 1.0
       },
       {
         "label": "600-800張",
-        "holders": 163,
-        "shares": 114001840,
+        "holders": 168,
+        "shares": 117379179,
         "peoplePct": 0.0,
-        "holdingPct": 0.42
+        "holdingPct": 0.43
       },
       {
         "label": "800-1千張",
-        "holders": 75,
-        "shares": 67851264,
+        "holders": 80,
+        "shares": 72562022,
         "peoplePct": 0.0,
-        "holdingPct": 0.25
+        "holdingPct": 0.27
       },
       {
         "label": "1千張以上",
-        "holders": 304,
-        "shares": 5803364496,
+        "holders": 303,
+        "shares": 5784988316,
         "peoplePct": 0.01,
-        "holdingPct": 21.45
+        "holdingPct": 21.35
       }
     ],
     "source": "TDCC 集保戶股權分散表"
   },
   "0052": {
-    "date": "2026-12-18",
-    "totalHolders": 468713,
-    "totalShares": 2677000000,
+    "date": "2026-12-24",
+    "totalHolders": 467344,
+    "totalShares": 2675500000,
     "buckets": [
       {
         "label": "<1張",
-        "holders": 129220,
-        "shares": 39323367,
-        "peoplePct": 27.57,
-        "holdingPct": 1.47
+        "holders": 128528,
+        "shares": 39188772,
+        "peoplePct": 27.5,
+        "holdingPct": 1.46
       },
       {
         "label": "1-5張",
-        "holders": 244375,
-        "shares": 528484433,
-        "peoplePct": 52.14,
-        "holdingPct": 19.74
+        "holders": 243777,
+        "shares": 527388729,
+        "peoplePct": 52.16,
+        "holdingPct": 19.71
       },
       {
         "label": "5-10張",
-        "holders": 50207,
-        "shares": 387450464,
-        "peoplePct": 10.71,
-        "holdingPct": 14.47
+        "holders": 50114,
+        "shares": 386690266,
+        "peoplePct": 10.72,
+        "holdingPct": 14.45
       },
       {
         "label": "10-15張",
-        "holders": 17287,
-        "shares": 220170850,
-        "peoplePct": 3.69,
-        "holdingPct": 8.22
+        "holders": 17293,
+        "shares": 220251458,
+        "peoplePct": 3.7,
+        "holdingPct": 8.23
       },
       {
         "label": "15-20張",
-        "holders": 9342,
-        "shares": 169704112,
-        "peoplePct": 1.99,
+        "holders": 9340,
+        "shares": 169727995,
+        "peoplePct": 2.0,
         "holdingPct": 6.34
       },
       {
         "label": "20-30張",
-        "holders": 8292,
-        "shares": 207764005,
-        "peoplePct": 1.77,
-        "holdingPct": 7.76
+        "holders": 8302,
+        "shares": 207983461,
+        "peoplePct": 1.78,
+        "holdingPct": 7.77
       },
       {
         "label": "30-40張",
-        "holders": 3519,
-        "shares": 124317814,
+        "holders": 3520,
+        "shares": 124386939,
         "peoplePct": 0.75,
-        "holdingPct": 4.64
+        "holdingPct": 4.65
       },
       {
         "label": "40-50張",
-        "holders": 2022,
-        "shares": 93051415,
+        "holders": 2012,
+        "shares": 92534874,
         "peoplePct": 0.43,
-        "holdingPct": 3.48
+        "holdingPct": 3.46
       },
       {
         "label": "50-100張",
-        "holders": 3129,
-        "shares": 218327365,
+        "holders": 3143,
+        "shares": 219615869,
         "peoplePct": 0.67,
-        "holdingPct": 8.16
+        "holdingPct": 8.21
       },
       {
         "label": "100-200張",
-        "holders": 893,
-        "shares": 120467495,
+        "holders": 888,
+        "shares": 120335102,
         "peoplePct": 0.19,
         "holdingPct": 4.5
       },
       {
         "label": "200-400張",
-        "holders": 256,
-        "shares": 70041150,
+        "holders": 254,
+        "shares": 69788431,
         "peoplePct": 0.05,
-        "holdingPct": 2.62
+        "holdingPct": 2.61
       },
       {
         "label": "400-600張",
-        "holders": 55,
-        "shares": 27732915,
+        "holders": 60,
+        "shares": 30123005,
         "peoplePct": 0.01,
-        "holdingPct": 1.04
+        "holdingPct": 1.13
       },
       {
         "label": "600-800張",
-        "holders": 34,
-        "shares": 23530015,
+        "holders": 32,
+        "shares": 22241015,
         "peoplePct": 0.01,
-        "holdingPct": 0.88
+        "holdingPct": 0.83
       },
       {
         "label": "800-1千張",
-        "holders": 14,
-        "shares": 12617535,
+        "holders": 15,
+        "shares": 13536535,
         "peoplePct": 0.0,
-        "holdingPct": 0.47
+        "holdingPct": 0.51
       },
       {
         "label": "1千張以上",
-        "holders": 68,
-        "shares": 434017065,
+        "holders": 66,
+        "shares": 431707549,
         "peoplePct": 0.01,
-        "holdingPct": 16.21
+        "holdingPct": 16.14
       }
     ],
     "source": "TDCC 集保戶股權分散表"
   },
   "0056": {
-    "date": "2026-12-18",
-    "totalHolders": 1861990,
-    "totalShares": 15926534000,
+    "date": "2026-12-24",
+    "totalHolders": 1866804,
+    "totalShares": 15975534000,
     "buckets": [
       {
         "label": "<1張",
-        "holders": 425711,
-        "shares": 124039929,
-        "peoplePct": 22.86,
+        "holders": 426085,
+        "shares": 124391485,
+        "peoplePct": 22.82,
         "holdingPct": 0.78
       },
       {
         "label": "1-5張",
-        "holders": 859102,
-        "shares": 2006201433,
-        "peoplePct": 46.14,
-        "holdingPct": 12.6
+        "holders": 861184,
+        "shares": 2011621332,
+        "peoplePct": 46.13,
+        "holdingPct": 12.59
       },
       {
         "label": "5-10張",
-        "holders": 251714,
-        "shares": 1941041988,
-        "peoplePct": 13.52,
+        "holders": 252516,
+        "shares": 1947105231,
+        "peoplePct": 13.53,
         "holdingPct": 12.19
       },
       {
         "label": "10-15張",
-        "holders": 109006,
-        "shares": 1373379477,
-        "peoplePct": 5.85,
-        "holdingPct": 8.62
+        "holders": 109540,
+        "shares": 1380030826,
+        "peoplePct": 5.87,
+        "holdingPct": 8.64
       },
       {
         "label": "15-20張",
-        "holders": 64146,
-        "shares": 1160472761,
+        "holders": 64396,
+        "shares": 1164905220,
         "peoplePct": 3.45,
         "holdingPct": 7.29
       },
       {
         "label": "20-30張",
-        "holders": 62036,
-        "shares": 1559792305,
-        "peoplePct": 3.33,
-        "holdingPct": 9.79
+        "holders": 62300,
+        "shares": 1566330284,
+        "peoplePct": 3.34,
+        "holdingPct": 9.8
       },
       {
         "label": "30-40張",
-        "holders": 29532,
-        "shares": 1043163808,
+        "holders": 29675,
+        "shares": 1048256605,
         "peoplePct": 1.59,
-        "holdingPct": 6.55
+        "holdingPct": 6.56
       },
       {
         "label": "40-50張",
-        "holders": 18037,
-        "shares": 829273833,
+        "holders": 18156,
+        "shares": 834679664,
         "peoplePct": 0.97,
-        "holdingPct": 5.21
+        "holdingPct": 5.22
       },
       {
         "label": "50-100張",
-        "holders": 29707,
-        "shares": 2083658591,
+        "holders": 29865,
+        "shares": 2094571476,
         "peoplePct": 1.6,
-        "holdingPct": 13.08
+        "holdingPct": 13.11
       },
       {
         "label": "100-200張",
-        "holders": 9735,
-        "shares": 1315976353,
-        "peoplePct": 0.52,
-        "holdingPct": 8.26
+        "holders": 9801,
+        "shares": 1325053598,
+        "peoplePct": 0.53,
+        "holdingPct": 8.29
       },
       {
         "label": "200-400張",
-        "holders": 2438,
-        "shares": 660973461,
+        "holders": 2459,
+        "shares": 666802005,
         "peoplePct": 0.13,
-        "holdingPct": 4.15
+        "holdingPct": 4.17
       },
       {
         "label": "400-600張",
-        "holders": 436,
-        "shares": 213056842,
+        "holders": 439,
+        "shares": 214668298,
         "peoplePct": 0.02,
         "holdingPct": 1.34
       },
       {
         "label": "600-800張",
         "holders": 139,
-        "shares": 96456583,
-        "peoplePct": 0.01,
-        "holdingPct": 0.61
-      },
-      {
-        "label": "800-1千張",
-        "holders": 76,
-        "shares": 69446941,
-        "peoplePct": 0.0,
-        "holdingPct": 0.44
-      },
-      {
-        "label": "1千張以上",
-        "holders": 175,
-        "shares": 1449599695,
-        "peoplePct": 0.01,
-        "holdingPct": 9.1
-      }
-    ],
-    "source": "TDCC 集保戶股權分散表"
-  },
-  "00878": {
-    "date": "2026-12-18",
-    "totalHolders": 1856748,
-    "totalShares": 20689790000,
-    "buckets": [
-      {
-        "label": "<1張",
-        "holders": 334954,
-        "shares": 101077109,
-        "peoplePct": 18.04,
-        "holdingPct": 0.49
-      },
-      {
-        "label": "1-5張",
-        "holders": 821450,
-        "shares": 1979109716,
-        "peoplePct": 44.24,
-        "holdingPct": 9.57
-      },
-      {
-        "label": "5-10張",
-        "holders": 274310,
-        "shares": 2139452720,
-        "peoplePct": 14.77,
-        "holdingPct": 10.34
-      },
-      {
-        "label": "10-15張",
-        "holders": 123984,
-        "shares": 1567814868,
-        "peoplePct": 6.68,
-        "holdingPct": 7.58
-      },
-      {
-        "label": "15-20張",
-        "holders": 80309,
-        "shares": 1458378279,
-        "peoplePct": 4.33,
-        "holdingPct": 7.05
-      },
-      {
-        "label": "20-30張",
-        "holders": 84594,
-        "shares": 2138603209,
-        "peoplePct": 4.56,
-        "holdingPct": 10.34
-      },
-      {
-        "label": "30-40張",
-        "holders": 42641,
-        "shares": 1508378765,
-        "peoplePct": 2.3,
-        "holdingPct": 7.29
-      },
-      {
-        "label": "40-50張",
-        "holders": 28023,
-        "shares": 1292973717,
-        "peoplePct": 1.51,
-        "holdingPct": 6.25
-      },
-      {
-        "label": "50-100張",
-        "holders": 47480,
-        "shares": 3350758174,
-        "peoplePct": 2.56,
-        "holdingPct": 16.2
-      },
-      {
-        "label": "100-200張",
-        "holders": 14700,
-        "shares": 1966664012,
-        "peoplePct": 0.79,
-        "holdingPct": 9.51
-      },
-      {
-        "label": "200-400張",
-        "holders": 3340,
-        "shares": 895235979,
-        "peoplePct": 0.18,
-        "holdingPct": 4.33
-      },
-      {
-        "label": "400-600張",
-        "holders": 581,
-        "shares": 281695872,
-        "peoplePct": 0.03,
-        "holdingPct": 1.36
-      },
-      {
-        "label": "600-800張",
-        "holders": 142,
-        "shares": 100388882,
-        "peoplePct": 0.01,
-        "holdingPct": 0.49
-      },
-      {
-        "label": "800-1千張",
-        "holders": 65,
-        "shares": 59829944,
-        "peoplePct": 0.0,
-        "holdingPct": 0.29
-      },
-      {
-        "label": "1千張以上",
-        "holders": 175,
-        "shares": 1850467754,
-        "peoplePct": 0.01,
-        "holdingPct": 8.94
-      }
-    ],
-    "source": "TDCC 集保戶股權分散表"
-  },
-  "00881": {
-    "date": "2026-12-18",
-    "totalHolders": 419276,
-    "totalShares": 3129903000,
-    "buckets": [
-      {
-        "label": "<1張",
-        "holders": 79969,
-        "shares": 22993883,
-        "peoplePct": 19.07,
-        "holdingPct": 0.73
-      },
-      {
-        "label": "1-5張",
-        "holders": 224803,
-        "shares": 518278614,
-        "peoplePct": 53.62,
-        "holdingPct": 16.56
-      },
-      {
-        "label": "5-10張",
-        "holders": 55062,
-        "shares": 431661519,
-        "peoplePct": 13.13,
-        "holdingPct": 13.79
-      },
-      {
-        "label": "10-15張",
-        "holders": 20650,
-        "shares": 261992632,
-        "peoplePct": 4.93,
-        "holdingPct": 8.37
-      },
-      {
-        "label": "15-20張",
-        "holders": 12588,
-        "shares": 230101726,
-        "peoplePct": 3.0,
-        "holdingPct": 7.35
-      },
-      {
-        "label": "20-30張",
-        "holders": 11333,
-        "shares": 286646869,
-        "peoplePct": 2.7,
-        "holdingPct": 9.16
-      },
-      {
-        "label": "30-40張",
-        "holders": 5213,
-        "shares": 184489858,
-        "peoplePct": 1.24,
-        "holdingPct": 5.89
-      },
-      {
-        "label": "40-50張",
-        "holders": 3091,
-        "shares": 142826477,
-        "peoplePct": 0.74,
-        "holdingPct": 4.56
-      },
-      {
-        "label": "50-100張",
-        "holders": 4700,
-        "shares": 331533742,
-        "peoplePct": 1.12,
-        "holdingPct": 10.59
-      },
-      {
-        "label": "100-200張",
-        "holders": 1365,
-        "shares": 184632612,
-        "peoplePct": 0.33,
-        "holdingPct": 5.9
-      },
-      {
-        "label": "200-400張",
-        "holders": 367,
-        "shares": 100271868,
-        "peoplePct": 0.09,
-        "holdingPct": 3.2
-      },
-      {
-        "label": "400-600張",
-        "holders": 57,
-        "shares": 28014486,
-        "peoplePct": 0.01,
-        "holdingPct": 0.9
-      },
-      {
-        "label": "600-800張",
-        "holders": 23,
-        "shares": 16356426,
-        "peoplePct": 0.01,
-        "holdingPct": 0.52
-      },
-      {
-        "label": "800-1千張",
-        "holders": 7,
-        "shares": 6323000,
-        "peoplePct": 0.0,
-        "holdingPct": 0.2
-      },
-      {
-        "label": "1千張以上",
-        "holders": 48,
-        "shares": 383779288,
-        "peoplePct": 0.01,
-        "holdingPct": 12.26
-      }
-    ],
-    "source": "TDCC 集保戶股權分散表"
-  },
-  "00919": {
-    "date": "2026-12-18",
-    "totalHolders": 1672096,
-    "totalShares": 21679135000,
-    "buckets": [
-      {
-        "label": "<1張",
-        "holders": 238007,
-        "shares": 73770648,
-        "peoplePct": 14.23,
-        "holdingPct": 0.34
-      },
-      {
-        "label": "1-5張",
-        "holders": 735748,
-        "shares": 1794813410,
-        "peoplePct": 44.0,
-        "holdingPct": 8.28
-      },
-      {
-        "label": "5-10張",
-        "holders": 257041,
-        "shares": 2057470732,
-        "peoplePct": 15.37,
-        "holdingPct": 9.49
-      },
-      {
-        "label": "10-15張",
-        "holders": 120270,
-        "shares": 1541713745,
-        "peoplePct": 7.19,
-        "holdingPct": 7.11
-      },
-      {
-        "label": "15-20張",
-        "holders": 85384,
-        "shares": 1568802851,
-        "peoplePct": 5.11,
-        "holdingPct": 7.24
-      },
-      {
-        "label": "20-30張",
-        "holders": 87214,
-        "shares": 2226886507,
-        "peoplePct": 5.22,
-        "holdingPct": 10.27
-      },
-      {
-        "label": "30-40張",
-        "holders": 45866,
-        "shares": 1635967374,
-        "peoplePct": 2.74,
-        "holdingPct": 7.55
-      },
-      {
-        "label": "40-50張",
-        "holders": 29778,
-        "shares": 1380171664,
-        "peoplePct": 1.78,
-        "holdingPct": 6.37
-      },
-      {
-        "label": "50-100張",
-        "holders": 50346,
-        "shares": 3601397148,
-        "peoplePct": 3.01,
-        "holdingPct": 16.61
-      },
-      {
-        "label": "100-200張",
-        "holders": 16907,
-        "shares": 2303337101,
-        "peoplePct": 1.01,
-        "holdingPct": 10.62
-      },
-      {
-        "label": "200-400張",
-        "holders": 4325,
-        "shares": 1162661609,
-        "peoplePct": 0.26,
-        "holdingPct": 5.36
-      },
-      {
-        "label": "400-600張",
-        "holders": 719,
-        "shares": 350108708,
-        "peoplePct": 0.04,
-        "holdingPct": 1.61
-      },
-      {
-        "label": "600-800張",
-        "holders": 187,
-        "shares": 129160390,
+        "shares": 96610871,
         "peoplePct": 0.01,
         "holdingPct": 0.6
       },
       {
         "label": "800-1千張",
-        "holders": 119,
-        "shares": 109143552,
+        "holders": 73,
+        "shares": 66603791,
+        "peoplePct": 0.0,
+        "holdingPct": 0.42
+      },
+      {
+        "label": "1千張以上",
+        "holders": 176,
+        "shares": 1433903314,
         "peoplePct": 0.01,
-        "holdingPct": 0.5
+        "holdingPct": 8.98
+      }
+    ],
+    "source": "TDCC 集保戶股權分散表"
+  },
+  "00878": {
+    "date": "2026-12-24",
+    "totalHolders": 1862103,
+    "totalShares": 20759790000,
+    "buckets": [
+      {
+        "label": "<1張",
+        "holders": 335746,
+        "shares": 101392266,
+        "peoplePct": 18.03,
+        "holdingPct": 0.49
+      },
+      {
+        "label": "1-5張",
+        "holders": 823542,
+        "shares": 1984301685,
+        "peoplePct": 44.23,
+        "holdingPct": 9.56
+      },
+      {
+        "label": "5-10張",
+        "holders": 275178,
+        "shares": 2146388288,
+        "peoplePct": 14.78,
+        "holdingPct": 10.34
+      },
+      {
+        "label": "10-15張",
+        "holders": 124496,
+        "shares": 1574168473,
+        "peoplePct": 6.69,
+        "holdingPct": 7.58
+      },
+      {
+        "label": "15-20張",
+        "holders": 80616,
+        "shares": 1464121650,
+        "peoplePct": 4.33,
+        "holdingPct": 7.05
+      },
+      {
+        "label": "20-30張",
+        "holders": 84847,
+        "shares": 2145011746,
+        "peoplePct": 4.56,
+        "holdingPct": 10.33
+      },
+      {
+        "label": "30-40張",
+        "holders": 42847,
+        "shares": 1515801002,
+        "peoplePct": 2.3,
+        "holdingPct": 7.3
+      },
+      {
+        "label": "40-50張",
+        "holders": 28128,
+        "shares": 1297734289,
+        "peoplePct": 1.51,
+        "holdingPct": 6.25
+      },
+      {
+        "label": "50-100張",
+        "holders": 47632,
+        "shares": 3361447006,
+        "peoplePct": 2.56,
+        "holdingPct": 16.19
+      },
+      {
+        "label": "100-200張",
+        "holders": 14747,
+        "shares": 1972710509,
+        "peoplePct": 0.79,
+        "holdingPct": 9.5
+      },
+      {
+        "label": "200-400張",
+        "holders": 3354,
+        "shares": 899257885,
+        "peoplePct": 0.18,
+        "holdingPct": 4.33
+      },
+      {
+        "label": "400-600張",
+        "holders": 586,
+        "shares": 284666764,
+        "peoplePct": 0.03,
+        "holdingPct": 1.37
+      },
+      {
+        "label": "600-800張",
+        "holders": 141,
+        "shares": 99411408,
+        "peoplePct": 0.01,
+        "holdingPct": 0.48
+      },
+      {
+        "label": "800-1千張",
+        "holders": 65,
+        "shares": 59465322,
+        "peoplePct": 0.0,
+        "holdingPct": 0.29
+      },
+      {
+        "label": "1千張以上",
+        "holders": 178,
+        "shares": 1865411707,
+        "peoplePct": 0.01,
+        "holdingPct": 8.99
+      }
+    ],
+    "source": "TDCC 集保戶股權分散表"
+  },
+  "00881": {
+    "date": "2026-12-24",
+    "totalHolders": 419290,
+    "totalShares": 3132403000,
+    "buckets": [
+      {
+        "label": "<1張",
+        "holders": 79833,
+        "shares": 22962045,
+        "peoplePct": 19.04,
+        "holdingPct": 0.73
+      },
+      {
+        "label": "1-5張",
+        "holders": 224767,
+        "shares": 518560085,
+        "peoplePct": 53.61,
+        "holdingPct": 16.55
+      },
+      {
+        "label": "5-10張",
+        "holders": 55101,
+        "shares": 432017422,
+        "peoplePct": 13.14,
+        "holdingPct": 13.79
+      },
+      {
+        "label": "10-15張",
+        "holders": 20692,
+        "shares": 262456932,
+        "peoplePct": 4.94,
+        "holdingPct": 8.38
+      },
+      {
+        "label": "15-20張",
+        "holders": 12605,
+        "shares": 230301294,
+        "peoplePct": 3.01,
+        "holdingPct": 7.35
+      },
+      {
+        "label": "20-30張",
+        "holders": 11389,
+        "shares": 288065796,
+        "peoplePct": 2.72,
+        "holdingPct": 9.2
+      },
+      {
+        "label": "30-40張",
+        "holders": 5225,
+        "shares": 184958846,
+        "peoplePct": 1.25,
+        "holdingPct": 5.9
+      },
+      {
+        "label": "40-50張",
+        "holders": 3087,
+        "shares": 142606765,
+        "peoplePct": 0.74,
+        "holdingPct": 4.55
+      },
+      {
+        "label": "50-100張",
+        "holders": 4718,
+        "shares": 332669060,
+        "peoplePct": 1.13,
+        "holdingPct": 10.62
+      },
+      {
+        "label": "100-200張",
+        "holders": 1372,
+        "shares": 186130560,
+        "peoplePct": 0.33,
+        "holdingPct": 5.94
+      },
+      {
+        "label": "200-400張",
+        "holders": 363,
+        "shares": 98927908,
+        "peoplePct": 0.09,
+        "holdingPct": 3.16
+      },
+      {
+        "label": "400-600張",
+        "holders": 58,
+        "shares": 28284966,
+        "peoplePct": 0.01,
+        "holdingPct": 0.9
+      },
+      {
+        "label": "600-800張",
+        "holders": 26,
+        "shares": 18063698,
+        "peoplePct": 0.01,
+        "holdingPct": 0.58
+      },
+      {
+        "label": "800-1千張",
+        "holders": 7,
+        "shares": 6405958,
+        "peoplePct": 0.0,
+        "holdingPct": 0.2
+      },
+      {
+        "label": "1千張以上",
+        "holders": 47,
+        "shares": 379991665,
+        "peoplePct": 0.01,
+        "holdingPct": 12.13
+      }
+    ],
+    "source": "TDCC 集保戶股權分散表"
+  },
+  "00919": {
+    "date": "2026-12-24",
+    "totalHolders": 1672032,
+    "totalShares": 21689135000,
+    "buckets": [
+      {
+        "label": "<1張",
+        "holders": 238576,
+        "shares": 73911935,
+        "peoplePct": 14.27,
+        "holdingPct": 0.34
+      },
+      {
+        "label": "1-5張",
+        "holders": 734921,
+        "shares": 1792599049,
+        "peoplePct": 43.95,
+        "holdingPct": 8.26
+      },
+      {
+        "label": "5-10張",
+        "holders": 256795,
+        "shares": 2054508060,
+        "peoplePct": 15.36,
+        "holdingPct": 9.47
+      },
+      {
+        "label": "10-15張",
+        "holders": 120318,
+        "shares": 1541650770,
+        "peoplePct": 7.2,
+        "holdingPct": 7.11
+      },
+      {
+        "label": "15-20張",
+        "holders": 85481,
+        "shares": 1570410196,
+        "peoplePct": 5.11,
+        "holdingPct": 7.24
+      },
+      {
+        "label": "20-30張",
+        "holders": 87281,
+        "shares": 2228439116,
+        "peoplePct": 5.22,
+        "holdingPct": 10.27
+      },
+      {
+        "label": "30-40張",
+        "holders": 45913,
+        "shares": 1637480022,
+        "peoplePct": 2.75,
+        "holdingPct": 7.55
+      },
+      {
+        "label": "40-50張",
+        "holders": 29805,
+        "shares": 1381201432,
+        "peoplePct": 1.78,
+        "holdingPct": 6.37
+      },
+      {
+        "label": "50-100張",
+        "holders": 50465,
+        "shares": 3609159060,
+        "peoplePct": 3.02,
+        "holdingPct": 16.64
+      },
+      {
+        "label": "100-200張",
+        "holders": 16932,
+        "shares": 2306228327,
+        "peoplePct": 1.01,
+        "holdingPct": 10.63
+      },
+      {
+        "label": "200-400張",
+        "holders": 4338,
+        "shares": 1166025120,
+        "peoplePct": 0.26,
+        "holdingPct": 5.38
+      },
+      {
+        "label": "400-600張",
+        "holders": 720,
+        "shares": 350775938,
+        "peoplePct": 0.04,
+        "holdingPct": 1.62
+      },
+      {
+        "label": "600-800張",
+        "holders": 186,
+        "shares": 128646673,
+        "peoplePct": 0.01,
+        "holdingPct": 0.59
+      },
+      {
+        "label": "800-1千張",
+        "holders": 116,
+        "shares": 106550592,
+        "peoplePct": 0.01,
+        "holdingPct": 0.49
       },
       {
         "label": "1千張以上",
         "holders": 185,
-        "shares": 1743729561,
+        "shares": 1741548710,
         "peoplePct": 0.01,
-        "holdingPct": 8.04
+        "holdingPct": 8.03
       }
     ],
     "source": "TDCC 集保戶股權分散表"
   },
   "00922": {
-    "date": "2026-12-18",
-    "totalHolders": 202840,
-    "totalShares": 2180186000,
+    "date": "2026-12-24",
+    "totalHolders": 202756,
+    "totalShares": 2181686000,
     "buckets": [
       {
         "label": "<1張",
-        "holders": 31813,
-        "shares": 10147007,
-        "peoplePct": 15.68,
-        "holdingPct": 0.47
+        "holders": 31677,
+        "shares": 10103152,
+        "peoplePct": 15.62,
+        "holdingPct": 0.46
       },
       {
         "label": "1-5張",
-        "holders": 102656,
-        "shares": 242703322,
+        "holders": 102619,
+        "shares": 242539659,
         "peoplePct": 50.61,
-        "holdingPct": 11.13
+        "holdingPct": 11.12
       },
       {
         "label": "5-10張",
-        "holders": 29893,
-        "shares": 234864408,
-        "peoplePct": 14.74,
-        "holdingPct": 10.77
+        "holders": 29944,
+        "shares": 235199643,
+        "peoplePct": 14.77,
+        "holdingPct": 10.78
       },
       {
         "label": "10-15張",
-        "holders": 12429,
-        "shares": 157459649,
-        "peoplePct": 6.13,
-        "holdingPct": 7.22
+        "holders": 12451,
+        "shares": 157746180,
+        "peoplePct": 6.14,
+        "holdingPct": 7.23
       },
       {
         "label": "15-20張",
-        "holders": 7676,
-        "shares": 139879837,
+        "holders": 7655,
+        "shares": 139493759,
         "peoplePct": 3.78,
-        "holdingPct": 6.42
+        "holdingPct": 6.39
       },
       {
         "label": "20-30張",
-        "holders": 7464,
-        "shares": 188458208,
-        "peoplePct": 3.68,
-        "holdingPct": 8.64
+        "holders": 7488,
+        "shares": 189018745,
+        "peoplePct": 3.69,
+        "holdingPct": 8.66
       },
       {
         "label": "30-40張",
-        "holders": 3500,
-        "shares": 123788212,
+        "holders": 3517,
+        "shares": 124392338,
         "peoplePct": 1.73,
-        "holdingPct": 5.68
+        "holdingPct": 5.7
       },
       {
         "label": "40-50張",
-        "holders": 2228,
-        "shares": 102956197,
+        "holders": 2226,
+        "shares": 102874324,
         "peoplePct": 1.1,
         "holdingPct": 4.72
       },
       {
         "label": "50-100張",
         "holders": 3710,
-        "shares": 261387166,
+        "shares": 261387734,
         "peoplePct": 1.83,
-        "holdingPct": 11.99
+        "holdingPct": 11.98
       },
       {
         "label": "100-200張",
-        "holders": 1087,
-        "shares": 147734634,
-        "peoplePct": 0.54,
-        "holdingPct": 6.78
+        "holders": 1080,
+        "shares": 146959662,
+        "peoplePct": 0.53,
+        "holdingPct": 6.74
       },
       {
         "label": "200-400張",
-        "holders": 255,
-        "shares": 68640445,
+        "holders": 258,
+        "shares": 69418938,
         "peoplePct": 0.13,
-        "holdingPct": 3.15
+        "holdingPct": 3.18
       },
       {
         "label": "400-600張",
-        "holders": 57,
-        "shares": 27796103,
+        "holders": 58,
+        "shares": 28426222,
         "peoplePct": 0.03,
-        "holdingPct": 1.27
+        "holdingPct": 1.3
       },
       {
         "label": "600-800張",
         "holders": 24,
-        "shares": 16395246,
+        "shares": 16374250,
         "peoplePct": 0.01,
         "holdingPct": 0.75
       },
       {
         "label": "800-1千張",
-        "holders": 10,
-        "shares": 8849735,
-        "peoplePct": 0.0,
-        "holdingPct": 0.41
+        "holders": 11,
+        "shares": 9898735,
+        "peoplePct": 0.01,
+        "holdingPct": 0.45
       },
       {
         "label": "1千張以上",
         "holders": 38,
-        "shares": 449125831,
+        "shares": 447852659,
         "peoplePct": 0.02,
-        "holdingPct": 20.6
+        "holdingPct": 20.53
       }
     ],
     "source": "TDCC 集保戶股權分散表"
   },
   "00981A": {
-    "date": "2026-12-18",
-    "totalHolders": 1034696,
-    "totalShares": 12094209000,
+    "date": "2026-12-24",
+    "totalHolders": 1037371,
+    "totalShares": 12091209000,
     "buckets": [
       {
         "label": "<1張",
-        "holders": 178101,
-        "shares": 58311044,
-        "peoplePct": 17.21,
+        "holders": 176636,
+        "shares": 57896268,
+        "peoplePct": 17.03,
         "holdingPct": 0.48
       },
       {
         "label": "1-5張",
-        "holders": 509994,
-        "shares": 1208964108,
-        "peoplePct": 49.29,
-        "holdingPct": 10.0
+        "holders": 510599,
+        "shares": 1212154465,
+        "peoplePct": 49.22,
+        "holdingPct": 10.03
       },
       {
         "label": "5-10張",
-        "holders": 144689,
-        "shares": 1144243937,
-        "peoplePct": 13.98,
-        "holdingPct": 9.46
+        "holders": 145641,
+        "shares": 1151159092,
+        "peoplePct": 14.04,
+        "holdingPct": 9.52
       },
       {
         "label": "10-15張",
-        "holders": 59049,
-        "shares": 755658006,
-        "peoplePct": 5.71,
-        "holdingPct": 6.25
+        "holders": 59748,
+        "shares": 764388444,
+        "peoplePct": 5.76,
+        "holdingPct": 6.32
       },
       {
         "label": "15-20張",
-        "holders": 39317,
-        "shares": 722076161,
-        "peoplePct": 3.8,
-        "holdingPct": 5.97
+        "holders": 39748,
+        "shares": 729656130,
+        "peoplePct": 3.83,
+        "holdingPct": 6.03
       },
       {
         "label": "20-30張",
-        "holders": 38238,
-        "shares": 976702766,
-        "peoplePct": 3.7,
-        "holdingPct": 8.08
+        "holders": 38735,
+        "shares": 988972904,
+        "peoplePct": 3.73,
+        "holdingPct": 8.18
       },
       {
         "label": "30-40張",
-        "holders": 19560,
-        "shares": 698264965,
-        "peoplePct": 1.89,
-        "holdingPct": 5.77
+        "holders": 19780,
+        "shares": 706014716,
+        "peoplePct": 1.91,
+        "holdingPct": 5.84
       },
       {
         "label": "40-50張",
-        "holders": 12406,
-        "shares": 576341208,
-        "peoplePct": 1.2,
-        "holdingPct": 4.77
+        "holders": 12568,
+        "shares": 583483760,
+        "peoplePct": 1.21,
+        "holdingPct": 4.83
       },
       {
         "label": "50-100張",
-        "holders": 21217,
-        "shares": 1521219780,
-        "peoplePct": 2.05,
-        "holdingPct": 12.58
+        "holders": 21625,
+        "shares": 1548349997,
+        "peoplePct": 2.08,
+        "holdingPct": 12.81
       },
       {
         "label": "100-200張",
-        "holders": 8134,
-        "shares": 1131194372,
-        "peoplePct": 0.79,
-        "holdingPct": 9.35
+        "holders": 8277,
+        "shares": 1151908686,
+        "peoplePct": 0.8,
+        "holdingPct": 9.53
       },
       {
         "label": "200-400張",
-        "holders": 2683,
-        "shares": 737982505,
+        "holders": 2689,
+        "shares": 738803381,
         "peoplePct": 0.26,
-        "holdingPct": 6.1
+        "holdingPct": 6.11
       },
       {
         "label": "400-600張",
-        "holders": 652,
-        "shares": 322162266,
+        "holders": 664,
+        "shares": 327013909,
         "peoplePct": 0.06,
-        "holdingPct": 2.66
+        "holdingPct": 2.7
       },
       {
         "label": "600-800張",
-        "holders": 198,
-        "shares": 138646879,
+        "holders": 215,
+        "shares": 150879580,
         "peoplePct": 0.02,
-        "holdingPct": 1.15
+        "holdingPct": 1.25
       },
       {
         "label": "800-1千張",
-        "holders": 155,
-        "shares": 142445710,
+        "holders": 148,
+        "shares": 136146059,
         "peoplePct": 0.01,
-        "holdingPct": 1.18
+        "holdingPct": 1.13
       },
       {
         "label": "1千張以上",
-        "holders": 303,
-        "shares": 1960029293,
+        "holders": 298,
+        "shares": 1844441609,
         "peoplePct": 0.03,
-        "holdingPct": 16.21
+        "holdingPct": 15.25
       }
     ],
     "source": "TDCC 集保戶股權分散表"
   },
   "00982A": {
-    "date": "2026-12-18",
-    "totalHolders": 182025,
-    "totalShares": 2449436000,
+    "date": "2026-12-24",
+    "totalHolders": 182046,
+    "totalShares": 2462436000,
     "buckets": [
       {
         "label": "<1張",
-        "holders": 16482,
-        "shares": 5534167,
-        "peoplePct": 9.05,
-        "holdingPct": 0.23
+        "holders": 16332,
+        "shares": 5490884,
+        "peoplePct": 8.97,
+        "holdingPct": 0.22
       },
       {
         "label": "1-5張",
-        "holders": 87315,
-        "shares": 218623461,
-        "peoplePct": 47.97,
-        "holdingPct": 8.93
+        "holders": 87196,
+        "shares": 218456396,
+        "peoplePct": 47.9,
+        "holdingPct": 8.87
       },
       {
         "label": "5-10張",
-        "holders": 30994,
-        "shares": 254507999,
-        "peoplePct": 17.03,
-        "holdingPct": 10.39
+        "holders": 31084,
+        "shares": 255228382,
+        "peoplePct": 17.07,
+        "holdingPct": 10.36
       },
       {
         "label": "10-15張",
-        "holders": 12665,
-        "shares": 164035369,
-        "peoplePct": 6.96,
-        "holdingPct": 6.7
+        "holders": 12725,
+        "shares": 164817755,
+        "peoplePct": 6.99,
+        "holdingPct": 6.69
       },
       {
         "label": "15-20張",
-        "holders": 9978,
-        "shares": 186386476,
-        "peoplePct": 5.48,
-        "holdingPct": 7.61
+        "holders": 10007,
+        "shares": 186894177,
+        "peoplePct": 5.5,
+        "holdingPct": 7.59
       },
       {
         "label": "20-30張",
-        "holders": 9394,
-        "shares": 243687651,
-        "peoplePct": 5.16,
-        "holdingPct": 9.95
+        "holders": 9379,
+        "shares": 243307381,
+        "peoplePct": 5.15,
+        "holdingPct": 9.88
       },
       {
         "label": "30-40張",
-        "holders": 4397,
-        "shares": 158420872,
-        "peoplePct": 2.42,
-        "holdingPct": 6.47
+        "holders": 4443,
+        "shares": 160116915,
+        "peoplePct": 2.44,
+        "holdingPct": 6.5
       },
       {
         "label": "40-50張",
-        "holders": 3363,
-        "shares": 158590931,
-        "peoplePct": 1.85,
-        "holdingPct": 6.47
+        "holders": 3387,
+        "shares": 159751506,
+        "peoplePct": 1.86,
+        "holdingPct": 6.49
       },
       {
         "label": "50-100張",
-        "holders": 5186,
-        "shares": 378774000,
-        "peoplePct": 2.85,
-        "holdingPct": 15.46
+        "holders": 5216,
+        "shares": 380554092,
+        "peoplePct": 2.87,
+        "holdingPct": 15.45
       },
       {
         "label": "100-200張",
-        "holders": 1664,
-        "shares": 230923199,
-        "peoplePct": 0.91,
-        "holdingPct": 9.43
+        "holders": 1681,
+        "shares": 233324520,
+        "peoplePct": 0.92,
+        "holdingPct": 9.48
       },
       {
         "label": "200-400張",
-        "holders": 407,
-        "shares": 112388552,
+        "holders": 409,
+        "shares": 113059324,
         "peoplePct": 0.22,
         "holdingPct": 4.59
       },
       {
         "label": "400-600張",
-        "holders": 85,
-        "shares": 41600307,
+        "holders": 89,
+        "shares": 43454307,
         "peoplePct": 0.05,
-        "holdingPct": 1.7
+        "holdingPct": 1.76
       },
       {
         "label": "600-800張",
         "holders": 33,
-        "shares": 23511000,
+        "shares": 23402000,
         "peoplePct": 0.02,
-        "holdingPct": 0.96
+        "holdingPct": 0.95
       },
       {
         "label": "800-1千張",
-        "holders": 19,
-        "shares": 17253025,
+        "holders": 20,
+        "shares": 18355025,
         "peoplePct": 0.01,
-        "holdingPct": 0.7
+        "holdingPct": 0.75
       },
       {
         "label": "1千張以上",
-        "holders": 43,
-        "shares": 255198991,
+        "holders": 45,
+        "shares": 256223336,
         "peoplePct": 0.02,
-        "holdingPct": 10.42
+        "holdingPct": 10.41
       }
     ],
     "source": "TDCC 集保戶股權分散表"
   },
   "00990A": {
-    "date": "2026-12-18",
-    "totalHolders": 109737,
-    "totalShares": 2001522000,
+    "date": "2026-12-24",
+    "totalHolders": 109037,
+    "totalShares": 1977522000,
     "buckets": [
       {
         "label": "<1張",
-        "holders": 10423,
-        "shares": 3579176,
-        "peoplePct": 9.5,
+        "holders": 10326,
+        "shares": 3533189,
+        "peoplePct": 9.47,
         "holdingPct": 0.18
       },
       {
         "label": "1-5張",
-        "holders": 54028,
-        "shares": 135373670,
-        "peoplePct": 49.23,
-        "holdingPct": 6.76
+        "holders": 53743,
+        "shares": 134685423,
+        "peoplePct": 49.29,
+        "holdingPct": 6.81
       },
       {
         "label": "5-10張",
-        "holders": 18207,
-        "shares": 151329407,
-        "peoplePct": 16.59,
-        "holdingPct": 7.56
+        "holders": 18083,
+        "shares": 150362987,
+        "peoplePct": 16.58,
+        "holdingPct": 7.6
       },
       {
         "label": "10-15張",
-        "holders": 6482,
-        "shares": 84262802,
+        "holders": 6442,
+        "shares": 83748196,
         "peoplePct": 5.91,
-        "holdingPct": 4.21
+        "holdingPct": 4.24
       },
       {
         "label": "15-20張",
-        "holders": 5526,
-        "shares": 104198324,
-        "peoplePct": 5.04,
-        "holdingPct": 5.21
+        "holders": 5482,
+        "shares": 103378655,
+        "peoplePct": 5.03,
+        "holdingPct": 5.23
       },
       {
         "label": "20-30張",
-        "holders": 4857,
-        "shares": 128057624,
+        "holders": 4831,
+        "shares": 127366987,
         "peoplePct": 4.43,
-        "holdingPct": 6.4
+        "holdingPct": 6.44
       },
       {
         "label": "30-40張",
-        "holders": 2214,
-        "shares": 80601659,
+        "holders": 2200,
+        "shares": 80095567,
         "peoplePct": 2.02,
-        "holdingPct": 4.03
+        "holdingPct": 4.05
       },
       {
         "label": "40-50張",
-        "holders": 2296,
-        "shares": 110216106,
+        "holders": 2280,
+        "shares": 109446708,
         "peoplePct": 2.09,
-        "holdingPct": 5.51
+        "holdingPct": 5.53
       },
       {
         "label": "50-100張",
-        "holders": 3453,
-        "shares": 268951575,
-        "peoplePct": 3.15,
-        "holdingPct": 13.44
+        "holders": 3417,
+        "shares": 266097514,
+        "peoplePct": 3.13,
+        "holdingPct": 13.46
       },
       {
         "label": "100-200張",
-        "holders": 1407,
-        "shares": 209172359,
+        "holders": 1398,
+        "shares": 207639433,
         "peoplePct": 1.28,
-        "holdingPct": 10.45
+        "holdingPct": 10.5
       },
       {
         "label": "200-400張",
-        "holders": 507,
-        "shares": 145692841,
+        "holders": 506,
+        "shares": 145118278,
         "peoplePct": 0.46,
-        "holdingPct": 7.28
+        "holdingPct": 7.34
       },
       {
         "label": "400-600張",
-        "holders": 159,
-        "shares": 79772247,
+        "holders": 154,
+        "shares": 77419274,
         "peoplePct": 0.14,
-        "holdingPct": 3.99
+        "holdingPct": 3.91
       },
       {
         "label": "600-800張",
-        "holders": 40,
-        "shares": 27641431,
+        "holders": 39,
+        "shares": 27084455,
         "peoplePct": 0.04,
-        "holdingPct": 1.38
+        "holdingPct": 1.37
       },
       {
         "label": "800-1千張",
-        "holders": 56,
-        "shares": 53646976,
+        "holders": 55,
+        "shares": 52677666,
         "peoplePct": 0.05,
-        "holdingPct": 2.68
+        "holdingPct": 2.66
       },
       {
         "label": "1千張以上",
-        "holders": 82,
-        "shares": 419025803,
+        "holders": 81,
+        "shares": 408867668,
         "peoplePct": 0.07,
-        "holdingPct": 20.94
+        "holdingPct": 20.68
       }
     ],
     "source": "TDCC 集保戶股權分散表"
   },
   "00992A": {
-    "date": "2026-12-18",
-    "totalHolders": 207356,
-    "totalShares": 3196955000,
+    "date": "2026-12-24",
+    "totalHolders": 207814,
+    "totalShares": 3237955000,
     "buckets": [
       {
         "label": "<1張",
-        "holders": 15581,
-        "shares": 5280113,
-        "peoplePct": 7.51,
-        "holdingPct": 0.17
+        "holders": 15416,
+        "shares": 5226141,
+        "peoplePct": 7.42,
+        "holdingPct": 0.16
       },
       {
         "label": "1-5張",
-        "holders": 98024,
-        "shares": 248451763,
-        "peoplePct": 47.27,
-        "holdingPct": 7.77
+        "holders": 97847,
+        "shares": 248115129,
+        "peoplePct": 47.08,
+        "holdingPct": 7.66
       },
       {
         "label": "5-10張",
-        "holders": 36296,
-        "shares": 302923872,
-        "peoplePct": 17.5,
-        "holdingPct": 9.48
+        "holders": 36449,
+        "shares": 304109120,
+        "peoplePct": 17.54,
+        "holdingPct": 9.39
       },
       {
         "label": "10-15張",
-        "holders": 14518,
-        "shares": 189188616,
-        "peoplePct": 7.0,
-        "holdingPct": 5.92
+        "holders": 14639,
+        "shares": 190727588,
+        "peoplePct": 7.04,
+        "holdingPct": 5.89
       },
       {
         "label": "15-20張",
-        "holders": 11902,
-        "shares": 224131987,
-        "peoplePct": 5.74,
-        "holdingPct": 7.01
+        "holders": 12039,
+        "shares": 226585319,
+        "peoplePct": 5.79,
+        "holdingPct": 7.0
       },
       {
         "label": "20-30張",
-        "holders": 11336,
-        "shares": 297012558,
-        "peoplePct": 5.47,
-        "holdingPct": 9.29
+        "holders": 11436,
+        "shares": 299594152,
+        "peoplePct": 5.5,
+        "holdingPct": 9.25
       },
       {
         "label": "30-40張",
-        "holders": 5304,
-        "shares": 192268280,
-        "peoplePct": 2.56,
-        "holdingPct": 6.01
+        "holders": 5407,
+        "shares": 195999540,
+        "peoplePct": 2.6,
+        "holdingPct": 6.05
       },
       {
         "label": "40-50張",
-        "holders": 4269,
-        "shares": 202766606,
-        "peoplePct": 2.06,
-        "holdingPct": 6.34
+        "holders": 4320,
+        "shares": 204999923,
+        "peoplePct": 2.08,
+        "holdingPct": 6.33
       },
       {
         "label": "50-100張",
-        "holders": 6605,
-        "shares": 490716801,
-        "peoplePct": 3.19,
-        "holdingPct": 15.35
+        "holders": 6704,
+        "shares": 497885836,
+        "peoplePct": 3.23,
+        "holdingPct": 15.38
       },
       {
         "label": "100-200張",
-        "holders": 2401,
-        "shares": 341721207,
+        "holders": 2420,
+        "shares": 343799418,
         "peoplePct": 1.16,
-        "holdingPct": 10.69
+        "holdingPct": 10.62
       },
       {
         "label": "200-400張",
-        "holders": 761,
-        "shares": 212073658,
-        "peoplePct": 0.37,
-        "holdingPct": 6.63
+        "holders": 780,
+        "shares": 216347355,
+        "peoplePct": 0.38,
+        "holdingPct": 6.68
       },
       {
         "label": "400-600張",
-        "holders": 181,
-        "shares": 89954028,
+        "holders": 179,
+        "shares": 88391549,
         "peoplePct": 0.09,
-        "holdingPct": 2.81
+        "holdingPct": 2.73
       },
       {
         "label": "600-800張",
-        "holders": 48,
-        "shares": 34118004,
+        "holders": 49,
+        "shares": 34926014,
         "peoplePct": 0.02,
-        "holdingPct": 1.07
+        "holdingPct": 1.08
       },
       {
         "label": "800-1千張",
-        "holders": 45,
-        "shares": 42020204,
+        "holders": 44,
+        "shares": 41263995,
         "peoplePct": 0.02,
-        "holdingPct": 1.31
+        "holdingPct": 1.27
       },
       {
         "label": "1千張以上",
         "holders": 85,
-        "shares": 324349303,
+        "shares": 339983921,
         "peoplePct": 0.04,
-        "holdingPct": 10.15
+        "holdingPct": 10.5
       }
     ],
     "source": "TDCC 集保戶股權分散表"
   },
   "00830": {
-    "date": "2026-12-18",
-    "totalHolders": 209309,
-    "totalShares": 1052465000,
+    "date": "2026-12-24",
+    "totalHolders": 207711,
+    "totalShares": 1037465000,
     "buckets": [
       {
         "label": "<1張",
-        "holders": 77224,
-        "shares": 22410982,
-        "peoplePct": 36.89,
+        "holders": 76397,
+        "shares": 22115839,
+        "peoplePct": 36.78,
         "holdingPct": 2.13
       },
       {
         "label": "1-5張",
-        "holders": 97969,
-        "shares": 208539297,
-        "peoplePct": 46.81,
-        "holdingPct": 19.81
+        "holders": 97173,
+        "shares": 207060513,
+        "peoplePct": 46.78,
+        "holdingPct": 19.96
       },
       {
         "label": "5-10張",
-        "holders": 17786,
-        "shares": 133520253,
-        "peoplePct": 8.5,
-        "holdingPct": 12.69
+        "holders": 17764,
+        "shares": 133338909,
+        "peoplePct": 8.55,
+        "holdingPct": 12.85
       },
       {
         "label": "10-15張",
-        "holders": 6245,
-        "shares": 78433859,
-        "peoplePct": 2.98,
-        "holdingPct": 7.45
+        "holders": 6237,
+        "shares": 78311862,
+        "peoplePct": 3.0,
+        "holdingPct": 7.55
       },
       {
         "label": "15-20張",
-        "holders": 3270,
-        "shares": 58597637,
+        "holders": 3248,
+        "shares": 58194583,
         "peoplePct": 1.56,
-        "holdingPct": 5.57
+        "holdingPct": 5.61
       },
       {
         "label": "20-30張",
-        "holders": 2997,
-        "shares": 74783515,
-        "peoplePct": 1.43,
-        "holdingPct": 7.11
+        "holders": 3032,
+        "shares": 75642755,
+        "peoplePct": 1.46,
+        "holdingPct": 7.29
       },
       {
         "label": "30-40張",
-        "holders": 1291,
-        "shares": 45481940,
-        "peoplePct": 0.62,
-        "holdingPct": 4.32
+        "holders": 1318,
+        "shares": 46379890,
+        "peoplePct": 0.63,
+        "holdingPct": 4.47
       },
       {
         "label": "40-50張",
-        "holders": 767,
-        "shares": 35154451,
-        "peoplePct": 0.37,
-        "holdingPct": 3.34
+        "holders": 753,
+        "shares": 34447904,
+        "peoplePct": 0.36,
+        "holdingPct": 3.32
       },
       {
         "label": "50-100張",
-        "holders": 1216,
-        "shares": 84479245,
-        "peoplePct": 0.58,
-        "holdingPct": 8.03
+        "holders": 1239,
+        "shares": 85935885,
+        "peoplePct": 0.6,
+        "holdingPct": 8.28
       },
       {
         "label": "100-200張",
         "holders": 363,
-        "shares": 49762625,
+        "shares": 49767688,
         "peoplePct": 0.17,
-        "holdingPct": 4.73
+        "holdingPct": 4.8
       },
       {
         "label": "200-400張",
-        "holders": 110,
-        "shares": 31587620,
+        "holders": 114,
+        "shares": 32506299,
         "peoplePct": 0.05,
-        "holdingPct": 3.0
+        "holdingPct": 3.13
       },
       {
         "label": "400-600張",
         "holders": 24,
-        "shares": 12283488,
+        "shares": 11982255,
         "peoplePct": 0.01,
-        "holdingPct": 1.17
+        "holdingPct": 1.15
       },
       {
         "label": "600-800張",
-        "holders": 11,
-        "shares": 7394298,
+        "holders": 13,
+        "shares": 8625307,
         "peoplePct": 0.01,
-        "holdingPct": 0.7
+        "holdingPct": 0.83
       },
       {
         "label": "800-1千張",
-        "holders": 9,
-        "shares": 7869000,
-        "peoplePct": 0.0,
-        "holdingPct": 0.75
+        "holders": 11,
+        "shares": 9612000,
+        "peoplePct": 0.01,
+        "holdingPct": 0.93
       },
       {
         "label": "1千張以上",
-        "holders": 27,
-        "shares": 202186790,
+        "holders": 25,
+        "shares": 183557311,
         "peoplePct": 0.01,
-        "holdingPct": 19.21
+        "holdingPct": 17.69
       }
     ],
     "source": "TDCC 集保戶股權分散表"
   },
   "006208": {
-    "date": "2026-12-18",
-    "totalHolders": 768595,
-    "totalShares": 1980540000,
+    "date": "2026-12-24",
+    "totalHolders": 770232,
+    "totalShares": 1982540000,
     "buckets": [
       {
         "label": "<1張",
-        "holders": 410925,
-        "shares": 114913802,
-        "peoplePct": 53.46,
+        "holders": 411446,
+        "shares": 115043753,
+        "peoplePct": 53.42,
         "holdingPct": 5.8
       },
       {
         "label": "1-5張",
-        "holders": 277724,
-        "shares": 588504225,
-        "peoplePct": 36.13,
-        "holdingPct": 29.71
+        "holders": 278528,
+        "shares": 590013600,
+        "peoplePct": 36.16,
+        "holdingPct": 29.76
       },
       {
         "label": "5-10張",
-        "holders": 46616,
-        "shares": 333164399,
-        "peoplePct": 6.07,
-        "holdingPct": 16.82
+        "holders": 46796,
+        "shares": 334502587,
+        "peoplePct": 6.08,
+        "holdingPct": 16.87
       },
       {
         "label": "10-15張",
-        "holders": 15273,
-        "shares": 187688996,
+        "holders": 15320,
+        "shares": 188277255,
         "peoplePct": 1.99,
-        "holdingPct": 9.48
+        "holdingPct": 9.5
       },
       {
         "label": "15-20張",
-        "holders": 7067,
-        "shares": 124210650,
+        "holders": 7096,
+        "shares": 124752819,
         "peoplePct": 0.92,
-        "holdingPct": 6.27
+        "holdingPct": 6.29
       },
       {
         "label": "20-30張",
-        "holders": 5817,
-        "shares": 142050071,
+        "holders": 5844,
+        "shares": 142716992,
         "peoplePct": 0.76,
-        "holdingPct": 7.17
+        "holdingPct": 7.2
       },
       {
         "label": "30-40張",
-        "holders": 2180,
-        "shares": 75731899,
-        "peoplePct": 0.28,
-        "holdingPct": 3.82
+        "holders": 2200,
+        "shares": 76430593,
+        "peoplePct": 0.29,
+        "holdingPct": 3.86
       },
       {
         "label": "40-50張",
-        "holders": 1073,
-        "shares": 48395616,
+        "holders": 1071,
+        "shares": 48299710,
         "peoplePct": 0.14,
         "holdingPct": 2.44
       },
       {
         "label": "50-100張",
-        "holders": 1450,
-        "shares": 97042219,
+        "holders": 1461,
+        "shares": 97623077,
         "peoplePct": 0.19,
-        "holdingPct": 4.9
+        "holdingPct": 4.92
       },
       {
         "label": "100-200張",
-        "holders": 341,
-        "shares": 44644737,
+        "holders": 346,
+        "shares": 45382879,
         "peoplePct": 0.04,
-        "holdingPct": 2.25
+        "holdingPct": 2.29
       },
       {
         "label": "200-400張",
         "holders": 63,
-        "shares": 17051342,
+        "shares": 17001638,
         "peoplePct": 0.01,
         "holdingPct": 0.86
       },
       {
         "label": "400-600張",
-        "holders": 17,
-        "shares": 8024708,
+        "holders": 14,
+        "shares": 6712834,
         "peoplePct": 0.0,
-        "holdingPct": 0.41
+        "holdingPct": 0.34
       },
       {
         "label": "600-800張",
         "holders": 4,
-        "shares": 2636200,
+        "shares": 2617200,
         "peoplePct": 0.0,
         "holdingPct": 0.13
       },
       {
         "label": "800-1千張",
-        "holders": 4,
-        "shares": 3605061,
+        "holders": 3,
+        "shares": 2883062,
         "peoplePct": 0.0,
-        "holdingPct": 0.18
+        "holdingPct": 0.15
       },
       {
         "label": "1千張以上",
-        "holders": 41,
-        "shares": 192876075,
+        "holders": 40,
+        "shares": 190282001,
         "peoplePct": 0.01,
-        "holdingPct": 9.74
+        "holdingPct": 9.6
       }
     ],
     "source": "TDCC 集保戶股權分散表"
   },
   "00631L": {
-    "date": "2026-12-18",
-    "totalHolders": 434948,
-    "totalShares": 11606348000,
+    "date": "2026-12-24",
+    "totalHolders": 429895,
+    "totalShares": 11411348000,
     "buckets": [
       {
         "label": "<1張",
-        "holders": 40413,
-        "shares": 13862604,
-        "peoplePct": 9.29,
+        "holders": 40195,
+        "shares": 13673351,
+        "peoplePct": 9.35,
         "holdingPct": 0.12
       },
       {
         "label": "1-5張",
-        "holders": 172072,
-        "shares": 442709510,
-        "peoplePct": 39.56,
-        "holdingPct": 3.81
+        "holders": 169959,
+        "shares": 436449923,
+        "peoplePct": 39.54,
+        "holdingPct": 3.82
       },
       {
         "label": "5-10張",
-        "holders": 68470,
-        "shares": 534614197,
-        "peoplePct": 15.74,
-        "holdingPct": 4.61
+        "holders": 67592,
+        "shares": 527416545,
+        "peoplePct": 15.72,
+        "holdingPct": 4.62
       },
       {
         "label": "10-15張",
-        "holders": 34414,
-        "shares": 440717960,
-        "peoplePct": 7.91,
+        "holders": 33844,
+        "shares": 433197848,
+        "peoplePct": 7.87,
         "holdingPct": 3.8
       },
       {
         "label": "15-20張",
-        "holders": 23552,
-        "shares": 427678667,
-        "peoplePct": 5.41,
-        "holdingPct": 3.68
+        "holders": 23335,
+        "shares": 423422685,
+        "peoplePct": 5.43,
+        "holdingPct": 3.71
       },
       {
         "label": "20-30張",
-        "holders": 27775,
-        "shares": 703394756,
+        "holders": 27458,
+        "shares": 694986866,
         "peoplePct": 6.39,
-        "holdingPct": 6.06
+        "holdingPct": 6.09
       },
       {
         "label": "30-40張",
-        "holders": 15766,
-        "shares": 560294930,
-        "peoplePct": 3.62,
-        "holdingPct": 4.83
+        "holders": 15584,
+        "shares": 553681555,
+        "peoplePct": 3.63,
+        "holdingPct": 4.85
       },
       {
         "label": "40-50張",
-        "holders": 10720,
-        "shares": 492334351,
-        "peoplePct": 2.46,
-        "holdingPct": 4.24
+        "holders": 10529,
+        "shares": 483173670,
+        "peoplePct": 2.45,
+        "holdingPct": 4.23
       },
       {
         "label": "50-100張",
-        "holders": 22785,
-        "shares": 1630884934,
+        "holders": 22533,
+        "shares": 1609645885,
         "peoplePct": 5.24,
-        "holdingPct": 14.05
+        "holdingPct": 14.11
       },
       {
         "label": "100-200張",
-        "holders": 11692,
-        "shares": 1635958649,
-        "peoplePct": 2.69,
-        "holdingPct": 14.1
+        "holders": 11619,
+        "shares": 1625682223,
+        "peoplePct": 2.7,
+        "holdingPct": 14.25
       },
       {
         "label": "200-400張",
-        "holders": 5000,
-        "shares": 1367978765,
-        "peoplePct": 1.15,
-        "holdingPct": 11.79
+        "holders": 4974,
+        "shares": 1364920529,
+        "peoplePct": 1.16,
+        "holdingPct": 11.96
       },
       {
         "label": "400-600張",
-        "holders": 1134,
-        "shares": 557258757,
+        "holders": 1128,
+        "shares": 552243303,
         "peoplePct": 0.26,
-        "holdingPct": 4.8
+        "holdingPct": 4.84
       },
       {
         "label": "600-800張",
-        "holders": 456,
-        "shares": 314124136,
+        "holders": 450,
+        "shares": 309972558,
         "peoplePct": 0.1,
-        "holdingPct": 2.71
+        "holdingPct": 2.72
       },
       {
         "label": "800-1千張",
-        "holders": 256,
-        "shares": 231483512,
+        "holders": 254,
+        "shares": 229542773,
         "peoplePct": 0.06,
-        "holdingPct": 1.99
+        "holdingPct": 2.01
       },
       {
         "label": "1千張以上",
-        "holders": 443,
-        "shares": 2253287272,
+        "holders": 441,
+        "shares": 2154191286,
         "peoplePct": 0.1,
-        "holdingPct": 19.41
+        "holdingPct": 18.88
       }
     ],
     "source": "TDCC 集保戶股權分散表"
