@@ -5,12 +5,12 @@
     "issuer": "統一證券投資信託股份有限公司",
     "index": "臺灣證券交易所發行量加權股價報酬指數",
     "fundSizeHundredMillion": 2355.27,
-    "beneficiaryTenThousands": 103.47,
+    "beneficiaryTenThousands": 103.74,
     "tags": [
       "大型權值"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:19+08:00",
+    "fetchedAt": "2026-12-25T17:33:49+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
@@ -187,11 +187,11 @@
     "fundSizeHundredMillion": 379.11,
     "beneficiaryTenThousands": 18.2,
     "tags": [
-      "大型權值",
-      "中小型權值"
+      "中小型權值",
+      "大型權值"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:20+08:00",
+    "fetchedAt": "2026-12-25T17:33:49+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
@@ -366,12 +366,12 @@
     "issuer": "元大證券投資信託股份有限公司",
     "index": "無",
     "fundSizeHundredMillion": 268.22,
-    "beneficiaryTenThousands": 10.97,
+    "beneficiaryTenThousands": 10.9,
     "tags": [
       "科技主題型"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:20+08:00",
+    "fetchedAt": "2026-12-25T17:33:50+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
@@ -541,12 +541,12 @@
     "issuer": "群益證券投資信託股份有限公司",
     "index": "無",
     "fundSizeHundredMillion": 359.53,
-    "beneficiaryTenThousands": 20.74,
+    "beneficiaryTenThousands": 20.78,
     "tags": [
       "科技主題型"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:21+08:00",
+    "fetchedAt": "2026-12-25T17:33:50+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
@@ -721,12 +721,12 @@
     "issuer": "國泰證券投資信託股份有限公司",
     "index": "無",
     "fundSizeHundredMillion": 257.14,
-    "beneficiaryTenThousands": 14.71,
+    "beneficiaryTenThousands": 14.66,
     "tags": [
       "高股息"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:21+08:00",
+    "fetchedAt": "2026-12-25T17:33:50+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
@@ -901,12 +901,12 @@
     "issuer": "元大證券投資信託股份有限公司",
     "index": "富時臺灣證券交易所臺灣50指數",
     "fundSizeHundredMillion": 24191.18,
-    "beneficiaryTenThousands": 417.37,
+    "beneficiaryTenThousands": 417.21,
     "tags": [
       "大型權值"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:21+08:00",
+    "fetchedAt": "2026-12-25T17:33:51+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
@@ -1081,12 +1081,12 @@
     "issuer": "富邦證券投資信託股份有限公司",
     "index": "臺灣證券交易所臺灣資訊科技指數",
     "fundSizeHundredMillion": 1394.3,
-    "beneficiaryTenThousands": 46.87,
+    "beneficiaryTenThousands": 46.73,
     "tags": [
       "科技主題型"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:22+08:00",
+    "fetchedAt": "2026-12-25T17:33:51+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
@@ -1261,12 +1261,12 @@
     "issuer": "元大證券投資信託股份有限公司",
     "index": "臺灣高股息指數",
     "fundSizeHundredMillion": 7176.91,
-    "beneficiaryTenThousands": 186.2,
+    "beneficiaryTenThousands": 186.68,
     "tags": [
       "高股息"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:23+08:00",
+    "fetchedAt": "2026-12-25T17:33:51+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
@@ -1441,13 +1441,13 @@
     "issuer": "國泰證券投資信託股份有限公司",
     "index": "MSCI臺灣ESG永續高股息精選30指數",
     "fundSizeHundredMillion": 5767.69,
-    "beneficiaryTenThousands": 185.67,
+    "beneficiaryTenThousands": 186.21,
     "tags": [
-      "公司治理及ESG",
-      "高股息"
+      "高股息",
+      "公司治理及ESG"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:23+08:00",
+    "fetchedAt": "2026-12-25T17:33:52+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
@@ -1627,7 +1627,7 @@
       "科技主題型"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:23+08:00",
+    "fetchedAt": "2026-12-25T17:33:52+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
@@ -1802,12 +1802,12 @@
     "issuer": "群益證券投資信託股份有限公司",
     "index": "臺灣指數公司特選臺灣上市上櫃精選高息指數",
     "fundSizeHundredMillion": 5697.98,
-    "beneficiaryTenThousands": 167.21,
+    "beneficiaryTenThousands": 167.2,
     "tags": [
       "高股息"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:24+08:00",
+    "fetchedAt": "2026-12-25T17:33:52+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
@@ -1987,7 +1987,7 @@
       "大型權值"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:24+08:00",
+    "fetchedAt": "2026-12-25T17:33:53+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
@@ -2162,13 +2162,13 @@
     "issuer": "國泰證券投資信託股份有限公司",
     "index": "美國費城半導體指數",
     "fundSizeHundredMillion": 745.26,
-    "beneficiaryTenThousands": 20.93,
+    "beneficiaryTenThousands": 20.77,
     "tags": [
-      "大型權值",
-      "科技主題型"
+      "科技主題型",
+      "大型權值"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:24+08:00",
+    "fetchedAt": "2026-12-25T17:33:53+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
@@ -2338,12 +2338,12 @@
     "issuer": "富邦證券投資信託股份有限公司",
     "index": "富時臺灣證券交易所臺灣50指數",
     "fundSizeHundredMillion": 3975.11,
-    "beneficiaryTenThousands": 76.86,
+    "beneficiaryTenThousands": 77.02,
     "tags": [
       "大型權值"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:25+08:00",
+    "fetchedAt": "2026-12-25T17:33:53+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
@@ -2518,12 +2518,12 @@
     "issuer": "元大證券投資信託股份有限公司",
     "index": "臺灣50指數",
     "fundSizeHundredMillion": 2679.49,
-    "beneficiaryTenThousands": 43.49,
+    "beneficiaryTenThousands": 42.99,
     "tags": [
       "大型權值"
     ],
     "source": "TWSE ETF e添富",
-    "fetchedAt": "2026-12-25T07:22:25+08:00",
+    "fetchedAt": "2026-12-25T17:33:54+08:00",
     "navHistory": [
       {
         "date": "2026-11-10",
