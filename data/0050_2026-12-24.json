@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "fetched_at": "2026-12-26T20:30:52+08:00",
+  "fetched_at": "2026-12-26T21:30:52+08:00",
   "count": 52,
   "self": {
     "open": 88.7,
@@ -1802,45 +1802,6 @@
       }
     },
     {
-      "code": "3045",
-      "name": "台灣大",
-      "market": "TW",
-      "assetType": "stock",
-      "weight": 0.21,
-      "shares": 40252335,
-      "open": 125.5,
-      "high": 126.5,
-      "low": 125.0,
-      "close": 125.5,
-      "prevClose": 125.5,
-      "change": 0.0,
-      "changePct": 0.0,
-      "amplitude": 1.2,
-      "volume": 7333295.0,
-      "quoteDate": "2026-12-24",
-      "inst": {
-        "foreign": 5099763,
-        "trust": -2994333,
-        "dealer": 212010,
-        "total": 2317440,
-        "date": "2026-12-24"
-      },
-      "margin": {
-        "marginBuy": 58,
-        "marginSell": 15,
-        "marginCashRedemption": 0,
-        "marginPrevBalance": 388,
-        "marginBalance": 431,
-        "shortBuy": 0,
-        "shortSell": 0,
-        "shortStockRedemption": 0,
-        "shortPrevBalance": 57,
-        "shortBalance": 57,
-        "offsetting": 0,
-        "date": "2026-12-24"
-      }
-    },
-    {
       "code": "4904",
       "name": "遠傳",
       "market": "TW",
@@ -1875,6 +1836,45 @@
         "shortStockRedemption": 0,
         "shortPrevBalance": 38,
         "shortBalance": 27,
+        "offsetting": 0,
+        "date": "2026-12-24"
+      }
+    },
+    {
+      "code": "3045",
+      "name": "台灣大",
+      "market": "TW",
+      "assetType": "stock",
+      "weight": 0.21,
+      "shares": 40252335,
+      "open": 125.5,
+      "high": 126.5,
+      "low": 125.0,
+      "close": 125.5,
+      "prevClose": 125.5,
+      "change": 0.0,
+      "changePct": 0.0,
+      "amplitude": 1.2,
+      "volume": 7333295.0,
+      "quoteDate": "2026-12-24",
+      "inst": {
+        "foreign": 5099763,
+        "trust": -2994333,
+        "dealer": 212010,
+        "total": 2317440,
+        "date": "2026-12-24"
+      },
+      "margin": {
+        "marginBuy": 58,
+        "marginSell": 15,
+        "marginCashRedemption": 0,
+        "marginPrevBalance": 388,
+        "marginBalance": 431,
+        "shortBuy": 0,
+        "shortSell": 0,
+        "shortStockRedemption": 0,
+        "shortPrevBalance": 57,
+        "shortBalance": 57,
         "offsetting": 0,
         "date": "2026-12-24"
       }
