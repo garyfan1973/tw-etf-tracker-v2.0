@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "fetched_at": "2026-12-26T21:30:52+08:00",
+  "fetched_at": "2026-12-26T23:30:52+08:00",
   "count": 52,
   "self": {
     "open": 88.7,
@@ -1802,45 +1802,6 @@
       }
     },
     {
-      "code": "4904",
-      "name": "遠傳",
-      "market": "TW",
-      "assetType": "stock",
-      "weight": 0.21,
-      "shares": 49945507,
-      "open": 102.0,
-      "high": 102.5,
-      "low": 101.0,
-      "close": 101.0,
-      "prevClose": 102.0,
-      "change": -1.0,
-      "changePct": -0.98,
-      "amplitude": 1.47,
-      "volume": 5918116.0,
-      "quoteDate": "2026-12-24",
-      "inst": {
-        "foreign": 374963,
-        "trust": -2473691,
-        "dealer": 127160,
-        "total": -1971568,
-        "date": "2026-12-24"
-      },
-      "margin": {
-        "marginBuy": 50,
-        "marginSell": 2,
-        "marginCashRedemption": 0,
-        "marginPrevBalance": 1639,
-        "marginBalance": 1687,
-        "shortBuy": 11,
-        "shortSell": 0,
-        "shortStockRedemption": 0,
-        "shortPrevBalance": 38,
-        "shortBalance": 27,
-        "offsetting": 0,
-        "date": "2026-12-24"
-      }
-    },
-    {
       "code": "3045",
       "name": "台灣大",
       "market": "TW",
@@ -1875,6 +1836,45 @@
         "shortStockRedemption": 0,
         "shortPrevBalance": 57,
         "shortBalance": 57,
+        "offsetting": 0,
+        "date": "2026-12-24"
+      }
+    },
+    {
+      "code": "4904",
+      "name": "遠傳",
+      "market": "TW",
+      "assetType": "stock",
+      "weight": 0.21,
+      "shares": 49945507,
+      "open": 102.0,
+      "high": 102.5,
+      "low": 101.0,
+      "close": 101.0,
+      "prevClose": 102.0,
+      "change": -1.0,
+      "changePct": -0.98,
+      "amplitude": 1.47,
+      "volume": 5918116.0,
+      "quoteDate": "2026-12-24",
+      "inst": {
+        "foreign": 374963,
+        "trust": -2473691,
+        "dealer": 127160,
+        "total": -1971568,
+        "date": "2026-12-24"
+      },
+      "margin": {
+        "marginBuy": 50,
+        "marginSell": 2,
+        "marginCashRedemption": 0,
+        "marginPrevBalance": 1639,
+        "marginBalance": 1687,
+        "shortBuy": 11,
+        "shortSell": 0,
+        "shortStockRedemption": 0,
+        "shortPrevBalance": 38,
+        "shortBalance": 27,
         "offsetting": 0,
         "date": "2026-12-24"
       }
