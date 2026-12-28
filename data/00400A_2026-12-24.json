@@ -407,7 +407,17 @@
         "shortBalance": 43,
         "offsetting": 0,
         "date": "2026-12-24"
-      }
+      },
+      "open": 3870.0,
+      "high": 3870.0,
+      "low": 3580.0,
+      "close": 3670.0,
+      "prevClose": 3785.0,
+      "change": -115.0,
+      "changePct": -3.04,
+      "amplitude": 7.66,
+      "volume": 2061000.0,
+      "quoteDate": "2026-12-24"
     },
     {
       "code": "5274",
@@ -429,7 +439,17 @@
         "shortBalance": 0,
         "offsetting": 0,
         "date": "2026-12-24"
-      }
+      },
+      "open": 10620.0,
+      "high": 10745.0,
+      "low": 9560.0,
+      "close": 9650.0,
+      "prevClose": 10620.0,
+      "change": -970.0,
+      "changePct": -9.13,
+      "amplitude": 11.16,
+      "volume": 779000.0,
+      "quoteDate": "2026-12-24"
     },
     {
       "code": "3665",
@@ -646,7 +666,17 @@
         "shortBalance": 1,
         "offsetting": 0,
         "date": "2026-12-24"
-      }
+      },
+      "open": 3010.0,
+      "high": 3010.0,
+      "low": 2840.0,
+      "close": 2955.0,
+      "prevClose": 2970.0,
+      "change": -15.0,
+      "changePct": -0.51,
+      "amplitude": 5.72,
+      "volume": 1260000.0,
+      "quoteDate": "2026-12-24"
     },
     {
       "code": "3711",
@@ -785,7 +815,17 @@
         "shortBalance": 124,
         "offsetting": 15,
         "date": "2026-12-24"
-      }
+      },
+      "open": 134.0,
+      "high": 134.0,
+      "low": 127.5,
+      "close": 132.0,
+      "prevClose": 128.5,
+      "change": 3.5,
+      "changePct": 2.72,
+      "amplitude": 5.06,
+      "volume": 12021000.0,
+      "quoteDate": "2026-12-24"
     },
     {
       "code": "6669",
@@ -1041,7 +1081,17 @@
         "shortBalance": 7,
         "offsetting": 0,
         "date": "2026-12-24"
-      }
+      },
+      "open": 619.0,
+      "high": 619.0,
+      "low": 588.0,
+      "close": 610.0,
+      "prevClose": 613.0,
+      "change": -3.0,
+      "changePct": -0.49,
+      "amplitude": 5.06,
+      "volume": 2197000.0,
+      "quoteDate": "2026-12-24"
     },
     {
       "code": "3008",
@@ -1102,7 +1152,17 @@
         "shortBalance": 27,
         "offsetting": 1,
         "date": "2026-12-24"
-      }
+      },
+      "open": 115.0,
+      "high": 115.5,
+      "low": 112.0,
+      "close": 113.0,
+      "prevClose": 113.0,
+      "change": 0.0,
+      "changePct": 0.0,
+      "amplitude": 3.1,
+      "volume": 3461000.0,
+      "quoteDate": "2026-12-24"
     },
     {
       "code": "3231",
@@ -1554,7 +1614,17 @@
         "shortBalance": 1,
         "offsetting": 1,
         "date": "2026-12-24"
-      }
+      },
+      "open": 296.0,
+      "high": 296.0,
+      "low": 286.5,
+      "close": 295.0,
+      "prevClose": 295.0,
+      "change": 0.0,
+      "changePct": 0.0,
+      "amplitude": 3.22,
+      "volume": 585000.0,
+      "quoteDate": "2026-12-24"
     },
     {
       "code": "3293",
@@ -1576,7 +1646,17 @@
         "shortBalance": 3,
         "offsetting": 0,
         "date": "2026-12-24"
-      }
+      },
+      "open": 812.0,
+      "high": 816.0,
+      "low": 798.0,
+      "close": 803.0,
+      "prevClose": 812.0,
+      "change": -9.0,
+      "changePct": -1.11,
+      "amplitude": 2.22,
+      "volume": 2335000.0,
+      "quoteDate": "2026-12-24"
     },
     {
       "code": "3189",
@@ -1715,7 +1795,17 @@
         "shortBalance": 7,
         "offsetting": 0,
         "date": "2026-12-24"
-      }
+      },
+      "open": 705.0,
+      "high": 714.0,
+      "low": 701.0,
+      "close": 709.0,
+      "prevClose": 690.0,
+      "change": 19.0,
+      "changePct": 2.75,
+      "amplitude": 1.88,
+      "volume": 302000.0,
+      "quoteDate": "2026-12-24"
     },
     {
       "code": "6271",
@@ -1854,7 +1944,17 @@
         "shortBalance": 79,
         "offsetting": 2,
         "date": "2026-12-24"
-      }
+      },
+      "open": 144.0,
+      "high": 146.0,
+      "low": 138.5,
+      "close": 145.0,
+      "prevClose": 140.0,
+      "change": 5.0,
+      "changePct": 3.57,
+      "amplitude": 5.36,
+      "volume": 5509000.0,
+      "quoteDate": "2026-12-24"
     },
     {
       "code": "2637",
