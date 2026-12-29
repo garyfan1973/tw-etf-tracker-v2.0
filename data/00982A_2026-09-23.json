@@ -134,17 +134,7 @@
         "shortBalance": 1025,
         "offsetting": 21,
         "date": "2026-09-23"
-      },
-      "open": 507.0,
-      "high": 518.0,
-      "low": 486.5,
-      "close": 497.0,
-      "prevClose": 501.0,
-      "change": -4.0,
-      "changePct": -0.8,
-      "amplitude": 6.29,
-      "volume": 26998000.0,
-      "quoteDate": "2026-09-23"
+      }
     },
     {
       "code": "6139",
@@ -361,17 +351,7 @@
         "shortBalance": 37,
         "offsetting": 0,
         "date": "2026-09-23"
-      },
-      "open": 1490.0,
-      "high": 1575.0,
-      "low": 1490.0,
-      "close": 1565.0,
-      "prevClose": 1480.0,
-      "change": 85.0,
-      "changePct": 5.74,
-      "amplitude": 5.74,
-      "volume": 1805000.0,
-      "quoteDate": "2026-09-23"
+      }
     },
     {
       "code": "6223",
@@ -393,17 +373,7 @@
         "shortBalance": 7,
         "offsetting": 0,
         "date": "2026-09-23"
-      },
-      "open": 5445.0,
-      "high": 5625.0,
-      "low": 5335.0,
-      "close": 5620.0,
-      "prevClose": 5345.0,
-      "change": 275.0,
-      "changePct": 5.14,
-      "amplitude": 5.43,
-      "volume": 949000.0,
-      "quoteDate": "2026-09-23"
+      }
     },
     {
       "code": "3008",
@@ -620,17 +590,7 @@
         "shortBalance": 382,
         "offsetting": 4,
         "date": "2026-09-23"
-      },
-      "open": 929.0,
-      "high": 1005.0,
-      "low": 922.0,
-      "close": 950.0,
-      "prevClose": 971.0,
-      "change": -21.0,
-      "changePct": -2.16,
-      "amplitude": 8.55,
-      "volume": 28081000.0,
-      "quoteDate": "2026-09-23"
+      }
     },
     {
       "code": "2301",
@@ -808,17 +768,7 @@
         "shortBalance": 0,
         "offsetting": 0,
         "date": "2026-09-23"
-      },
-      "open": 20385.0,
-      "high": 20620.0,
-      "low": 19780.0,
-      "close": 20280.0,
-      "prevClose": 20905.0,
-      "change": -625.0,
-      "changePct": -2.99,
-      "amplitude": 4.02,
-      "volume": 234000.0,
-      "quoteDate": "2026-09-23"
+      }
     },
     {
       "code": "3231",
@@ -957,17 +907,7 @@
         "shortBalance": 395,
         "offsetting": 6,
         "date": "2026-09-23"
-      },
-      "open": 195.0,
-      "high": 195.0,
-      "low": 183.0,
-      "close": 184.5,
-      "prevClose": 195.0,
-      "change": -10.5,
-      "changePct": -5.38,
-      "amplitude": 6.15,
-      "volume": 41028000.0,
-      "quoteDate": "2026-09-23"
+      }
     },
     {
       "code": "3711",
@@ -1028,17 +968,7 @@
         "shortBalance": 316,
         "offsetting": 3,
         "date": "2026-09-23"
-      },
-      "open": 95.4,
-      "high": 97.0,
-      "low": 93.9,
-      "close": 95.7,
-      "prevClose": 93.5,
-      "change": 2.2,
-      "changePct": 2.35,
-      "amplitude": 3.32,
-      "volume": 21118000.0,
-      "quoteDate": "2026-09-23"
+      }
     },
     {
       "code": "6274",
@@ -1060,17 +990,7 @@
         "shortBalance": 81,
         "offsetting": 1,
         "date": "2026-09-23"
-      },
-      "open": 1440.0,
-      "high": 1485.0,
-      "low": 1420.0,
-      "close": 1460.0,
-      "prevClose": 1440.0,
-      "change": 20.0,
-      "changePct": 1.39,
-      "amplitude": 4.51,
-      "volume": 6542000.0,
-      "quoteDate": "2026-09-23"
+      }
     },
     {
       "code": "3265",
@@ -1092,17 +1012,7 @@
         "shortBalance": 66,
         "offsetting": 0,
         "date": "2026-09-23"
-      },
-      "open": 189.0,
-      "high": 189.5,
-      "low": 179.0,
-      "close": 180.0,
-      "prevClose": 189.5,
-      "change": -9.5,
-      "changePct": -5.01,
-      "amplitude": 5.54,
-      "volume": 2455000.0,
-      "quoteDate": "2026-09-23"
+      }
     },
     {
       "code": "8996",
@@ -1475,17 +1385,7 @@
         "shortBalance": 3,
         "offsetting": 0,
         "date": "2026-09-23"
-      },
-      "open": 900.0,
-      "high": 902.0,
-      "low": 883.0,
-      "close": 893.0,
-      "prevClose": 888.0,
-      "change": 5.0,
-      "changePct": 0.56,
-      "amplitude": 2.14,
-      "volume": 1246000.0,
-      "quoteDate": "2026-09-23"
+      }
     },
     {
       "code": "2486",
@@ -1546,17 +1446,7 @@
         "shortBalance": 25,
         "offsetting": 4,
         "date": "2026-09-23"
-      },
-      "open": 3190.0,
-      "high": 3350.0,
-      "low": 3020.0,
-      "close": 3305.0,
-      "prevClose": 3110.0,
-      "change": 195.0,
-      "changePct": 6.27,
-      "amplitude": 10.61,
-      "volume": 3246000.0,
-      "quoteDate": "2026-09-23"
+      }
     },
     {
       "code": "6213",
@@ -1851,17 +1741,7 @@
         "shortBalance": 3,
         "offsetting": 1,
         "date": "2026-09-23"
-      },
-      "open": 1040.0,
-      "high": 1070.0,
-      "low": 1015.0,
-      "close": 1050.0,
-      "prevClose": 1035.0,
-      "change": 15.0,
-      "changePct": 1.45,
-      "amplitude": 5.31,
-      "volume": 261000.0,
-      "quoteDate": "2026-09-23"
+      }
     },
     {
       "code": "6446",
@@ -2156,17 +2036,7 @@
         "shortBalance": 777,
         "offsetting": 14,
         "date": "2026-09-23"
-      },
-      "open": 498.0,
-      "high": 502.0,
-      "low": 490.0,
-      "close": 497.0,
-      "prevClose": 491.5,
-      "change": 5.5,
-      "changePct": 1.12,
-      "amplitude": 2.44,
-      "volume": 1893000.0,
-      "quoteDate": "2026-09-23"
+      }
     }
   ]
 }
