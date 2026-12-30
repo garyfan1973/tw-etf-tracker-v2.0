@@ -524,7 +524,17 @@
         "shortBalance": 12,
         "offsetting": 1,
         "date": "2026-08-07"
-      }
+      },
+      "open": 6345.0,
+      "high": 6345.0,
+      "low": 6070.0,
+      "close": 6100.0,
+      "prevClose": 6300.0,
+      "change": -200.0,
+      "changePct": -3.17,
+      "amplitude": 4.37,
+      "volume": 628000.0,
+      "quoteDate": "2026-08-07"
     },
     {
       "code": "3008",
@@ -624,7 +634,17 @@
         "shortBalance": 142,
         "offsetting": 278,
         "date": "2026-08-07"
-      }
+      },
+      "open": 1540.0,
+      "high": 1540.0,
+      "low": 1430.0,
+      "close": 1440.0,
+      "prevClose": 1530.0,
+      "change": -90.0,
+      "changePct": -5.88,
+      "amplitude": 7.19,
+      "volume": 8609000.0,
+      "quoteDate": "2026-08-07"
     },
     {
       "code": "3665",
@@ -1153,7 +1173,17 @@
         "shortBalance": 725,
         "offsetting": 15,
         "date": "2026-08-07"
-      }
+      },
+      "open": 384.5,
+      "high": 394.5,
+      "low": 359.5,
+      "close": 366.0,
+      "prevClose": 382.0,
+      "change": -16.0,
+      "changePct": -4.19,
+      "amplitude": 9.16,
+      "volume": 23497000.0,
+      "quoteDate": "2026-08-07"
     }
   ]
 }
