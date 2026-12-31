@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-31",
+  "fetched_at": "2027-01-01T05:21:21+08:00",
+  "count": 4,
+  "self": {
+    "open": 23.77,
+    "high": 24.55,
+    "low": 23.75,
+    "close": 24.22,
+    "prevClose": 24.69,
+    "change": -0.47,
+    "changePct": -1.9,
+    "amplitude": 3.24,
+    "volume": 263922955.0,
+    "quoteDate": "2026-12-31"
+  },
+  "selfInstitutional": {
+    "foreign": 8873200,
+    "trust": 0,
+    "dealer": -2289924,
+    "total": 6583276,
+    "date": "2026-12-31"
+  },
+  "selfMargin": {
+    "marginBuy": 6810,
+    "marginSell": 18452,
+    "marginCashRedemption": 121,
+    "marginPrevBalance": 370698,
+    "marginBalance": 358935,
+    "shortBuy": 1295,
+    "shortSell": 1671,
+    "shortStockRedemption": 0,
+    "shortPrevBalance": 13451,
+    "shortBalance": 13827,
+    "offsetting": 577,
+    "date": "2026-12-31"
+  },
+  "holdings": [
+    {
+      "code": "FITXN01",
+      "name": "臺股期貨 202701",
+      "market": "TF",
+      "assetType": "future",
+      "weight": 151.07,
+      "quantity": 53800.0,
+      "unit": "口",
+      "amount": null
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "market": "TW",
+      "assetType": "stock",
+      "weight": 34.01,
+      "shares": 43800000,
+      "open": 2140.0,
+      "high": 2165.0,
+      "low": 2135.0,
+      "close": 2150.0,
+      "prevClose": 2175.0,
+      "change": -25.0,
+      "changePct": -1.15,
+      "amplitude": 1.38,
+      "volume": 18205173.0,
+      "quoteDate": "2026-12-31",
+      "inst": {
+        "foreign": -3616962,
+        "trust": 570247,
+        "dealer": 3844,
+        "total": -3042871,
+        "date": "2026-12-31"
+      },
+      "margin": {
+        "marginBuy": 448,
+        "marginSell": 239,
+        "marginCashRedemption": 11,
+        "marginPrevBalance": 26844,
+        "marginBalance": 27042,
+        "shortBuy": 6,
+        "shortSell": 0,
+        "shortStockRedemption": 0,
+        "shortPrevBalance": 7,
+        "shortBalance": 1,
+        "offsetting": 0,
+        "date": "2026-12-31"
+      }
+    },
+    {
+      "code": "FICDFN01",
+      "name": "台積電期貨 202701",
+      "market": "TF",
+      "assetType": "future",
+      "weight": 8.79,
+      "quantity": 5650.0,
+      "unit": "口",
+      "amount": null
+    },
+    {
+      "code": "",
+      "name": "台灣50ETF股票期貨 202701",
+      "market": "",
+      "assetType": "future",
+      "weight": 6.57,
+      "quantity": 20000.0,
+      "unit": "口",
+      "amount": null
+    }
+  ]
+}
